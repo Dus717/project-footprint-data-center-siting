@@ -1,0 +1,7 @@
+{
+  "metric_partitions": 192,
+  "candidate_spacing_m": 250,
+  "common_center_rows": 7857664,
+  "global_pareto_rows": 1744946,
+  "dry_wet_all_identical": false
+}

@@ -1,0 +1,41 @@
+# Credentials and local configuration
+.env
+*.key
+*.token
+cdsapirc*
+
+# Raw and cached data are never committed
+data/raw/
+data/cache/
+cache/
+*.nc
+*.tif
+*.tiff
+*.img
+*.gdb/
+*.zip
+
+# Private or publication materials
+*.docx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+manuscript*/
+figures/
+
+# Python and GIS temporary files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+env/
+*.aux.xml
+*.gpkg-wal
+*.gpkg-shm
+
+# Local outputs
+outputs/figures/
+outputs/tmp/
+logs/
+

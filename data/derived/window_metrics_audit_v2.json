@@ -1,0 +1,7 @@
+{
+  "candidate_spacing_m": 250.0,
+  "partitions": 192,
+  "rows": 23728608,
+  "unique_partition_keys": 192,
+  "expected_partitions": 192
+}

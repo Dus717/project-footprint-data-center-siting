@@ -1,0 +1,35 @@
+analysis:
+  crs: EPSG:5070
+  candidate_grid_spacing_m: 250
+  study_area_radius_km: 50
+  project_areas_ha: [10, 25, 50]
+  cluster_center_distance_m: 750
+  recovery_distances_m: [500, 1000, 2000]
+  random_seed: 20260718
+
+footprints:
+  area_shape_configurations:
+    - [10, 1, 0]
+    - [25, 1, 0]
+    - [50, 1, 0]
+    - [50, 1, 45]
+    - [50, 2, 0]
+    - [50, 2, 45]
+    - [50, 2, 90]
+    - [50, 3, 0]
+    - [50, 3, 45]
+    - [50, 3, 90]
+
+scenarios:
+  development: [newbuild, brownfield]
+  screening_profiles: [strict, baseline, relaxed]
+  heat_exposure: [dry_bulb, wet_bulb]
+  water_risk:
+    - baseline_water_stress
+    - baseline_water_depletion
+    - drought_risk
+
+climate:
+  dry_bulb_threshold_c: 30
+  wet_bulb_threshold_c: 21
+

@@ -1,0 +1,17 @@
+result,expected,observed,unit,status
+common_candidate_centres,984968.0,984968.0,count,pass
+retention_rate_10ha,24.49,24.49,percent,pass
+retention_rate_25ha,22.81,22.81,percent,pass
+retention_rate_50ha,21.33,21.33,percent,pass
+dry_candidate_areas_10ha,82.0,82.0,count,pass
+dry_candidate_areas_25ha,72.0,72.0,count,pass
+dry_candidate_areas_50ha,29.0,29.0,count,pass
+wet_candidate_areas_10ha,38.0,38.0,count,pass
+wet_candidate_areas_25ha,17.0,17.0,count,pass
+wet_candidate_areas_50ha,2.0,2.0,count,pass
+shape_robust_50ha_dry,4.0,4.0,count,pass
+shape_sensitive_50ha_dry,19.0,19.0,count,pass
+compact_only_50ha_dry,6.0,6.0,count,pass
+water_stress_vs_depletion,60.0,60.0,of 120,pass
+water_stress_vs_drought,120.0,120.0,of 120,pass
+water_depletion_vs_drought,120.0,120.0,of 120,pass

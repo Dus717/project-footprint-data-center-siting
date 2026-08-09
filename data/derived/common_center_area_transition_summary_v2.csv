@@ -1,0 +1,3073 @@
+﻿study_area,aspect_ratio,orientation,land_scenario,profile,transition,common_centers_n
+Northern Virginia,1,0,newbuild,strict,0->0->0,110994
+Northern Virginia,1,0,newbuild,strict,1->1->1,4648
+Northern Virginia,1,0,newbuild,strict,1->0->0,3441
+Northern Virginia,1,0,newbuild,strict,1->1->0,2033
+Northern Virginia,1,0,newbuild,strict,0->1->1,698
+Northern Virginia,1,0,newbuild,strict,0->0->1,625
+Northern Virginia,1,0,newbuild,strict,0->1->0,393
+Northern Virginia,1,0,newbuild,strict,1->0->1,289
+Northern Virginia,1,0,newbuild,baseline,0->0->0,77747
+Northern Virginia,1,0,newbuild,baseline,1->1->1,28605
+Northern Virginia,1,0,newbuild,baseline,1->0->0,5407
+Northern Virginia,1,0,newbuild,baseline,1->1->0,4305
+Northern Virginia,1,0,newbuild,baseline,0->1->1,3272
+Northern Virginia,1,0,newbuild,baseline,0->0->1,2352
+Northern Virginia,1,0,newbuild,baseline,0->1->0,797
+Northern Virginia,1,0,newbuild,baseline,1->0->1,636
+Northern Virginia,1,0,newbuild,relaxed,0->0->0,55890
+Northern Virginia,1,0,newbuild,relaxed,1->1->1,51211
+Northern Virginia,1,0,newbuild,relaxed,1->0->0,5010
+Northern Virginia,1,0,newbuild,relaxed,1->1->0,4337
+Northern Virginia,1,0,newbuild,relaxed,0->1->1,3231
+Northern Virginia,1,0,newbuild,relaxed,0->0->1,2304
+Northern Virginia,1,0,newbuild,relaxed,1->0->1,605
+Northern Virginia,1,0,newbuild,relaxed,0->1->0,533
+Northern Virginia,1,0,brownfield,strict,0->0->0,96167
+Northern Virginia,1,0,brownfield,strict,1->1->1,13956
+Northern Virginia,1,0,brownfield,strict,1->0->0,5414
+Northern Virginia,1,0,brownfield,strict,1->1->0,3785
+Northern Virginia,1,0,brownfield,strict,0->1->1,1433
+Northern Virginia,1,0,brownfield,strict,0->0->1,1259
+Northern Virginia,1,0,brownfield,strict,0->1->0,714
+Northern Virginia,1,0,brownfield,strict,1->0->1,393
+Northern Virginia,1,0,brownfield,baseline,1->1->1,53447
+Northern Virginia,1,0,brownfield,baseline,0->0->0,48248
+Northern Virginia,1,0,brownfield,baseline,1->0->0,7359
+Northern Virginia,1,0,brownfield,baseline,1->1->0,6892
+Northern Virginia,1,0,brownfield,baseline,0->1->1,3325
+Northern Virginia,1,0,brownfield,baseline,0->0->1,2565
+Northern Virginia,1,0,brownfield,baseline,0->1->0,656
+Northern Virginia,1,0,brownfield,baseline,1->0->1,629
+Northern Virginia,1,0,brownfield,relaxed,1->1->1,75149
+Northern Virginia,1,0,brownfield,relaxed,0->0->0,29306
+Northern Virginia,1,0,brownfield,relaxed,1->0->0,6470
+Northern Virginia,1,0,brownfield,relaxed,1->1->0,6408
+Northern Virginia,1,0,brownfield,relaxed,0->1->1,2816
+Northern Virginia,1,0,brownfield,relaxed,0->0->1,2063
+Northern Virginia,1,0,brownfield,relaxed,1->0->1,528
+Northern Virginia,1,0,brownfield,relaxed,0->1->0,381
+Northern Virginia,1,45,newbuild,strict,0->0->0,111026
+Northern Virginia,1,45,newbuild,strict,1->1->1,4610
+Northern Virginia,1,45,newbuild,strict,1->0->0,3407
+Northern Virginia,1,45,newbuild,strict,1->1->0,2098
+Northern Virginia,1,45,newbuild,strict,0->1->1,674
+Northern Virginia,1,45,newbuild,strict,0->0->1,637
+Northern Virginia,1,45,newbuild,strict,0->1->0,410
+Northern Virginia,1,45,newbuild,strict,1->0->1,259
+Northern Virginia,1,45,newbuild,baseline,0->0->0,77851
+Northern Virginia,1,45,newbuild,baseline,1->1->1,28445
+Northern Virginia,1,45,newbuild,baseline,1->0->0,5392
+Northern Virginia,1,45,newbuild,baseline,1->1->0,4535
+Northern Virginia,1,45,newbuild,baseline,0->1->1,3240
+Northern Virginia,1,45,newbuild,baseline,0->0->1,2224
+Northern Virginia,1,45,newbuild,baseline,0->1->0,817
+Northern Virginia,1,45,newbuild,baseline,1->0->1,617
+Northern Virginia,1,45,newbuild,relaxed,0->0->0,55904
+Northern Virginia,1,45,newbuild,relaxed,1->1->1,51115
+Northern Virginia,1,45,newbuild,relaxed,1->0->0,5163
+Northern Virginia,1,45,newbuild,relaxed,1->1->0,4510
+Northern Virginia,1,45,newbuild,relaxed,0->1->1,3006
+Northern Virginia,1,45,newbuild,relaxed,0->0->1,2328
+Northern Virginia,1,45,newbuild,relaxed,1->0->1,609
+Northern Virginia,1,45,newbuild,relaxed,0->1->0,486
+Northern Virginia,1,45,brownfield,strict,0->0->0,96134
+Northern Virginia,1,45,brownfield,strict,1->1->1,13898
+Northern Virginia,1,45,brownfield,strict,1->0->0,5527
+Northern Virginia,1,45,brownfield,strict,1->1->0,3812
+Northern Virginia,1,45,brownfield,strict,0->1->1,1380
+Northern Virginia,1,45,brownfield,strict,0->0->1,1302
+Northern Virginia,1,45,brownfield,strict,0->1->0,715
+Northern Virginia,1,45,brownfield,strict,1->0->1,353
+Northern Virginia,1,45,brownfield,baseline,1->1->1,53149
+Northern Virginia,1,45,brownfield,baseline,0->0->0,48272
+Northern Virginia,1,45,brownfield,baseline,1->0->0,7391
+Northern Virginia,1,45,brownfield,baseline,1->1->0,7115
+Northern Virginia,1,45,brownfield,baseline,0->1->1,3353
+Northern Virginia,1,45,brownfield,baseline,0->0->1,2528
+Northern Virginia,1,45,brownfield,baseline,0->1->0,726
+Northern Virginia,1,45,brownfield,baseline,1->0->1,587
+Northern Virginia,1,45,brownfield,relaxed,1->1->1,74869
+Northern Virginia,1,45,brownfield,relaxed,0->0->0,29374
+Northern Virginia,1,45,brownfield,relaxed,1->1->0,6754
+Northern Virginia,1,45,brownfield,relaxed,1->0->0,6476
+Northern Virginia,1,45,brownfield,relaxed,0->1->1,2685
+Northern Virginia,1,45,brownfield,relaxed,0->0->1,2092
+Northern Virginia,1,45,brownfield,relaxed,1->0->1,488
+Northern Virginia,1,45,brownfield,relaxed,0->1->0,383
+Northern Virginia,2,0,newbuild,strict,0->0->0,111037
+Northern Virginia,2,0,newbuild,strict,1->1->1,4416
+Northern Virginia,2,0,newbuild,strict,1->0->0,3452
+Northern Virginia,2,0,newbuild,strict,1->1->0,1961
+Northern Virginia,2,0,newbuild,strict,0->1->1,690
+Northern Virginia,2,0,newbuild,strict,0->0->1,583
+Northern Virginia,2,0,newbuild,strict,0->1->0,431
+Northern Virginia,2,0,newbuild,strict,1->0->1,295
+Northern Virginia,2,0,newbuild,baseline,0->0->0,77808
+Northern Virginia,2,0,newbuild,baseline,1->1->1,27841
+Northern Virginia,2,0,newbuild,baseline,1->0->0,5696
+Northern Virginia,2,0,newbuild,baseline,1->1->0,4247
+Northern Virginia,2,0,newbuild,baseline,0->1->1,3383
+Northern Virginia,2,0,newbuild,baseline,0->0->1,2320
+Northern Virginia,2,0,newbuild,baseline,0->1->0,839
+Northern Virginia,2,0,newbuild,baseline,1->0->1,731
+Northern Virginia,2,0,newbuild,relaxed,0->0->0,55965
+Northern Virginia,2,0,newbuild,relaxed,1->1->1,50264
+Northern Virginia,2,0,newbuild,relaxed,1->0->0,5367
+Northern Virginia,2,0,newbuild,relaxed,1->1->0,4382
+Northern Virginia,2,0,newbuild,relaxed,0->1->1,3268
+Northern Virginia,2,0,newbuild,relaxed,0->0->1,2392
+Northern Virginia,2,0,newbuild,relaxed,1->0->1,717
+Northern Virginia,2,0,newbuild,relaxed,0->1->0,510
+Northern Virginia,2,0,brownfield,strict,0->0->0,96372
+Northern Virginia,2,0,brownfield,strict,1->1->1,13477
+Northern Virginia,2,0,brownfield,strict,1->0->0,5648
+Northern Virginia,2,0,brownfield,strict,1->1->0,3700
+Northern Virginia,2,0,brownfield,strict,0->1->1,1398
+Northern Virginia,2,0,brownfield,strict,0->0->1,1178
+Northern Virginia,2,0,brownfield,strict,0->1->0,696
+Northern Virginia,2,0,brownfield,strict,1->0->1,396
+Northern Virginia,2,0,brownfield,baseline,1->1->1,52255
+Northern Virginia,2,0,brownfield,baseline,0->0->0,48182
+Northern Virginia,2,0,brownfield,baseline,1->0->0,7780
+Northern Virginia,2,0,brownfield,baseline,1->1->0,6912
+Northern Virginia,2,0,brownfield,baseline,0->1->1,3582
+Northern Virginia,2,0,brownfield,baseline,0->0->1,2654
+Northern Virginia,2,0,brownfield,baseline,1->0->1,756
+Northern Virginia,2,0,brownfield,baseline,0->1->0,744
+Northern Virginia,2,0,brownfield,relaxed,1->1->1,74240
+Northern Virginia,2,0,brownfield,relaxed,0->0->0,29322
+Northern Virginia,2,0,brownfield,relaxed,1->0->0,6781
+Northern Virginia,2,0,brownfield,relaxed,1->1->0,6437
+Northern Virginia,2,0,brownfield,relaxed,0->1->1,2882
+Northern Virginia,2,0,brownfield,relaxed,0->0->1,2155
+Northern Virginia,2,0,brownfield,relaxed,1->0->1,660
+Northern Virginia,2,0,brownfield,relaxed,0->1->0,388
+Northern Virginia,2,45,newbuild,strict,0->0->0,111098
+Northern Virginia,2,45,newbuild,strict,1->1->1,4397
+Northern Virginia,2,45,newbuild,strict,1->0->0,3460
+Northern Virginia,2,45,newbuild,strict,1->1->0,1931
+Northern Virginia,2,45,newbuild,strict,0->1->1,667
+Northern Virginia,2,45,newbuild,strict,0->0->1,607
+Northern Virginia,2,45,newbuild,strict,0->1->0,417
+Northern Virginia,2,45,newbuild,strict,1->0->1,288
+Northern Virginia,2,45,newbuild,baseline,0->0->0,78120
+Northern Virginia,2,45,newbuild,baseline,1->1->1,27706
+Northern Virginia,2,45,newbuild,baseline,1->0->0,5642
+Northern Virginia,2,45,newbuild,baseline,1->1->0,4403
+Northern Virginia,2,45,newbuild,baseline,0->1->1,3285
+Northern Virginia,2,45,newbuild,baseline,0->0->1,2244
+Northern Virginia,2,45,newbuild,baseline,0->1->0,790
+Northern Virginia,2,45,newbuild,baseline,1->0->1,675
+Northern Virginia,2,45,newbuild,relaxed,0->0->0,56490
+Northern Virginia,2,45,newbuild,relaxed,1->1->1,49929
+Northern Virginia,2,45,newbuild,relaxed,1->0->0,5516
+Northern Virginia,2,45,newbuild,relaxed,1->1->0,4459
+Northern Virginia,2,45,newbuild,relaxed,0->1->1,3088
+Northern Virginia,2,45,newbuild,relaxed,0->0->1,2270
+Northern Virginia,2,45,newbuild,relaxed,1->0->1,612
+Northern Virginia,2,45,newbuild,relaxed,0->1->0,501
+Northern Virginia,2,45,brownfield,strict,0->0->0,96443
+Northern Virginia,2,45,brownfield,strict,1->1->1,13260
+Northern Virginia,2,45,brownfield,strict,1->0->0,5632
+Northern Virginia,2,45,brownfield,strict,1->1->0,3776
+Northern Virginia,2,45,brownfield,strict,0->1->1,1420
+Northern Virginia,2,45,brownfield,strict,0->0->1,1241
+Northern Virginia,2,45,brownfield,strict,0->1->0,702
+Northern Virginia,2,45,brownfield,strict,1->0->1,391
+Northern Virginia,2,45,brownfield,baseline,1->1->1,51842
+Northern Virginia,2,45,brownfield,baseline,0->0->0,48579
+Northern Virginia,2,45,brownfield,baseline,1->0->0,8002
+Northern Virginia,2,45,brownfield,baseline,1->1->0,7130
+Northern Virginia,2,45,brownfield,baseline,0->1->1,3401
+Northern Virginia,2,45,brownfield,baseline,0->0->1,2549
+Northern Virginia,2,45,brownfield,baseline,0->1->0,728
+Northern Virginia,2,45,brownfield,baseline,1->0->1,634
+Northern Virginia,2,45,brownfield,relaxed,1->1->1,73358
+Northern Virginia,2,45,brownfield,relaxed,0->0->0,29902
+Northern Virginia,2,45,brownfield,relaxed,1->0->0,7199
+Northern Virginia,2,45,brownfield,relaxed,1->1->0,6745
+Northern Virginia,2,45,brownfield,relaxed,0->1->1,2717
+Northern Virginia,2,45,brownfield,relaxed,0->0->1,2045
+Northern Virginia,2,45,brownfield,relaxed,1->0->1,530
+Northern Virginia,2,45,brownfield,relaxed,0->1->0,369
+Northern Virginia,2,90,newbuild,strict,0->0->0,110769
+Northern Virginia,2,90,newbuild,strict,1->1->1,4497
+Northern Virginia,2,90,newbuild,strict,1->0->0,3554
+Northern Virginia,2,90,newbuild,strict,1->1->0,2004
+Northern Virginia,2,90,newbuild,strict,0->1->1,698
+Northern Virginia,2,90,newbuild,strict,0->0->1,628
+Northern Virginia,2,90,newbuild,strict,0->1->0,454
+Northern Virginia,2,90,newbuild,strict,1->0->1,261
+Northern Virginia,2,90,newbuild,baseline,0->0->0,77734
+Northern Virginia,2,90,newbuild,baseline,1->1->1,28119
+Northern Virginia,2,90,newbuild,baseline,1->0->0,5627
+Northern Virginia,2,90,newbuild,baseline,1->1->0,4309
+Northern Virginia,2,90,newbuild,baseline,0->1->1,3397
+Northern Virginia,2,90,newbuild,baseline,0->0->1,2252
+Northern Virginia,2,90,newbuild,baseline,0->1->0,764
+Northern Virginia,2,90,newbuild,baseline,1->0->1,663
+Northern Virginia,2,90,newbuild,relaxed,0->0->0,56096
+Northern Virginia,2,90,newbuild,relaxed,1->1->1,50485
+Northern Virginia,2,90,newbuild,relaxed,1->0->0,5394
+Northern Virginia,2,90,newbuild,relaxed,1->1->0,4326
+Northern Virginia,2,90,newbuild,relaxed,0->1->1,3156
+Northern Virginia,2,90,newbuild,relaxed,0->0->1,2243
+Northern Virginia,2,90,newbuild,relaxed,1->0->1,635
+Northern Virginia,2,90,newbuild,relaxed,0->1->0,530
+Northern Virginia,2,90,brownfield,strict,0->0->0,95967
+Northern Virginia,2,90,brownfield,strict,1->1->1,13688
+Northern Virginia,2,90,brownfield,strict,1->0->0,5646
+Northern Virginia,2,90,brownfield,strict,1->1->0,3718
+Northern Virginia,2,90,brownfield,strict,0->1->1,1436
+Northern Virginia,2,90,brownfield,strict,0->0->1,1302
+Northern Virginia,2,90,brownfield,strict,0->1->0,715
+Northern Virginia,2,90,brownfield,strict,1->0->1,393
+Northern Virginia,2,90,brownfield,baseline,1->1->1,52402
+Northern Virginia,2,90,brownfield,baseline,0->0->0,48240
+Northern Virginia,2,90,brownfield,baseline,1->0->0,7851
+Northern Virginia,2,90,brownfield,baseline,1->1->0,6921
+Northern Virginia,2,90,brownfield,baseline,0->1->1,3473
+Northern Virginia,2,90,brownfield,baseline,0->0->1,2571
+Northern Virginia,2,90,brownfield,baseline,0->1->0,724
+Northern Virginia,2,90,brownfield,baseline,1->0->1,683
+Northern Virginia,2,90,brownfield,relaxed,1->1->1,74062
+Northern Virginia,2,90,brownfield,relaxed,0->0->0,29635
+Northern Virginia,2,90,brownfield,relaxed,1->0->0,7051
+Northern Virginia,2,90,brownfield,relaxed,1->1->0,6510
+Northern Virginia,2,90,brownfield,relaxed,0->1->1,2695
+Northern Virginia,2,90,brownfield,relaxed,0->0->1,2005
+Northern Virginia,2,90,brownfield,relaxed,1->0->1,525
+Northern Virginia,2,90,brownfield,relaxed,0->1->0,382
+Northern Virginia,3,0,newbuild,strict,0->0->0,111374
+Northern Virginia,3,0,newbuild,strict,1->1->1,4117
+Northern Virginia,3,0,newbuild,strict,1->0->0,3147
+Northern Virginia,3,0,newbuild,strict,1->1->0,1906
+Northern Virginia,3,0,newbuild,strict,0->0->1,635
+Northern Virginia,3,0,newbuild,strict,0->1->1,599
+Northern Virginia,3,0,newbuild,strict,0->1->0,417
+Northern Virginia,3,0,newbuild,strict,1->0->1,262
+Northern Virginia,3,0,newbuild,baseline,0->0->0,78451
+Northern Virginia,3,0,newbuild,baseline,1->1->1,26936
+Northern Virginia,3,0,newbuild,baseline,1->0->0,5470
+Northern Virginia,3,0,newbuild,baseline,1->1->0,4421
+Northern Virginia,3,0,newbuild,baseline,0->1->1,3234
+Northern Virginia,3,0,newbuild,baseline,0->0->1,2422
+Northern Virginia,3,0,newbuild,baseline,0->1->0,862
+Northern Virginia,3,0,newbuild,baseline,1->0->1,661
+Northern Virginia,3,0,newbuild,relaxed,0->0->0,56995
+Northern Virginia,3,0,newbuild,relaxed,1->1->1,48719
+Northern Virginia,3,0,newbuild,relaxed,1->0->0,5095
+Northern Virginia,3,0,newbuild,relaxed,1->1->0,4587
+Northern Virginia,3,0,newbuild,relaxed,0->1->1,3392
+Northern Virginia,3,0,newbuild,relaxed,0->0->1,2395
+Northern Virginia,3,0,newbuild,relaxed,1->0->1,658
+Northern Virginia,3,0,newbuild,relaxed,0->1->0,616
+Northern Virginia,3,0,brownfield,strict,0->0->0,97086
+Northern Virginia,3,0,brownfield,strict,1->1->1,12836
+Northern Virginia,3,0,brownfield,strict,1->0->0,5232
+Northern Virginia,3,0,brownfield,strict,1->1->0,3741
+Northern Virginia,3,0,brownfield,strict,0->0->1,1283
+Northern Virginia,3,0,brownfield,strict,0->1->1,1254
+Northern Virginia,3,0,brownfield,strict,0->1->0,649
+Northern Virginia,3,0,brownfield,strict,1->0->1,376
+Northern Virginia,3,0,brownfield,baseline,1->1->1,50899
+Northern Virginia,3,0,brownfield,baseline,0->0->0,49025
+Northern Virginia,3,0,brownfield,baseline,1->0->0,7528
+Northern Virginia,3,0,brownfield,baseline,1->1->0,7326
+Northern Virginia,3,0,brownfield,baseline,0->1->1,3387
+Northern Virginia,3,0,brownfield,baseline,0->0->1,2782
+Northern Virginia,3,0,brownfield,baseline,0->1->0,770
+Northern Virginia,3,0,brownfield,baseline,1->0->1,740
+Northern Virginia,3,0,brownfield,relaxed,1->1->1,72947
+Northern Virginia,3,0,brownfield,relaxed,0->0->0,30134
+Northern Virginia,3,0,brownfield,relaxed,1->1->0,6780
+Northern Virginia,3,0,brownfield,relaxed,1->0->0,6706
+Northern Virginia,3,0,brownfield,relaxed,0->1->1,2745
+Northern Virginia,3,0,brownfield,relaxed,0->0->1,2099
+Northern Virginia,3,0,brownfield,relaxed,1->0->1,607
+Northern Virginia,3,0,brownfield,relaxed,0->1->0,439
+Northern Virginia,3,45,newbuild,strict,0->0->0,111084
+Northern Virginia,3,45,newbuild,strict,1->1->1,4027
+Northern Virginia,3,45,newbuild,strict,1->0->0,3477
+Northern Virginia,3,45,newbuild,strict,1->1->0,1917
+Northern Virginia,3,45,newbuild,strict,0->1->1,651
+Northern Virginia,3,45,newbuild,strict,0->0->1,590
+Northern Virginia,3,45,newbuild,strict,0->1->0,454
+Northern Virginia,3,45,newbuild,strict,1->0->1,257
+Northern Virginia,3,45,newbuild,baseline,0->0->0,78347
+Northern Virginia,3,45,newbuild,baseline,1->1->1,26615
+Northern Virginia,3,45,newbuild,baseline,1->0->0,5964
+Northern Virginia,3,45,newbuild,baseline,1->1->0,4330
+Northern Virginia,3,45,newbuild,baseline,0->1->1,3353
+Northern Virginia,3,45,newbuild,baseline,0->0->1,2219
+Northern Virginia,3,45,newbuild,baseline,0->1->0,888
+Northern Virginia,3,45,newbuild,baseline,1->0->1,741
+Northern Virginia,3,45,newbuild,relaxed,0->0->0,57051
+Northern Virginia,3,45,newbuild,relaxed,1->1->1,48203
+Northern Virginia,3,45,newbuild,relaxed,1->0->0,5755
+Northern Virginia,3,45,newbuild,relaxed,1->1->0,4629
+Northern Virginia,3,45,newbuild,relaxed,0->1->1,3151
+Northern Virginia,3,45,newbuild,relaxed,0->0->1,2386
+Northern Virginia,3,45,newbuild,relaxed,1->0->1,698
+Northern Virginia,3,45,newbuild,relaxed,0->1->0,584
+Northern Virginia,3,45,brownfield,strict,0->0->0,96596
+Northern Virginia,3,45,brownfield,strict,1->1->1,12432
+Northern Virginia,3,45,brownfield,strict,1->0->0,5881
+Northern Virginia,3,45,brownfield,strict,1->1->0,3806
+Northern Virginia,3,45,brownfield,strict,0->1->1,1401
+Northern Virginia,3,45,brownfield,strict,0->0->1,1211
+Northern Virginia,3,45,brownfield,strict,0->1->0,723
+Northern Virginia,3,45,brownfield,strict,1->0->1,407
+Northern Virginia,3,45,brownfield,baseline,1->1->1,50129
+Northern Virginia,3,45,brownfield,baseline,0->0->0,48916
+Northern Virginia,3,45,brownfield,baseline,1->0->0,8498
+Northern Virginia,3,45,brownfield,baseline,1->1->0,7219
+Northern Virginia,3,45,brownfield,baseline,0->1->1,3575
+Northern Virginia,3,45,brownfield,baseline,0->0->1,2493
+Northern Virginia,3,45,brownfield,baseline,0->1->0,840
+Northern Virginia,3,45,brownfield,baseline,1->0->1,787
+Northern Virginia,3,45,brownfield,relaxed,1->1->1,71568
+Northern Virginia,3,45,brownfield,relaxed,0->0->0,30345
+Northern Virginia,3,45,brownfield,relaxed,1->0->0,7568
+Northern Virginia,3,45,brownfield,relaxed,1->1->0,7003
+Northern Virginia,3,45,brownfield,relaxed,0->1->1,2846
+Northern Virginia,3,45,brownfield,relaxed,0->0->1,2011
+Northern Virginia,3,45,brownfield,relaxed,1->0->1,639
+Northern Virginia,3,45,brownfield,relaxed,0->1->0,477
+Northern Virginia,3,90,newbuild,strict,0->0->0,110960
+Northern Virginia,3,90,newbuild,strict,1->1->1,4266
+Northern Virginia,3,90,newbuild,strict,1->0->0,3240
+Northern Virginia,3,90,newbuild,strict,1->1->0,2052
+Northern Virginia,3,90,newbuild,strict,0->0->1,635
+Northern Virginia,3,90,newbuild,strict,0->1->1,612
+Northern Virginia,3,90,newbuild,strict,0->1->0,424
+Northern Virginia,3,90,newbuild,strict,1->0->1,268
+Northern Virginia,3,90,newbuild,baseline,0->0->0,78355
+Northern Virginia,3,90,newbuild,baseline,1->1->1,27211
+Northern Virginia,3,90,newbuild,baseline,1->0->0,5283
+Northern Virginia,3,90,newbuild,baseline,1->1->0,4445
+Northern Virginia,3,90,newbuild,baseline,0->1->1,3359
+Northern Virginia,3,90,newbuild,baseline,0->0->1,2347
+Northern Virginia,3,90,newbuild,baseline,0->1->0,816
+Northern Virginia,3,90,newbuild,baseline,1->0->1,641
+Northern Virginia,3,90,newbuild,relaxed,0->0->0,57209
+Northern Virginia,3,90,newbuild,relaxed,1->1->1,48920
+Northern Virginia,3,90,newbuild,relaxed,1->0->0,4945
+Northern Virginia,3,90,newbuild,relaxed,1->1->0,4634
+Northern Virginia,3,90,newbuild,relaxed,0->1->1,3282
+Northern Virginia,3,90,newbuild,relaxed,0->0->1,2276
+Northern Virginia,3,90,newbuild,relaxed,1->0->1,627
+Northern Virginia,3,90,newbuild,relaxed,0->1->0,564
+Northern Virginia,3,90,brownfield,strict,0->0->0,96382
+Northern Virginia,3,90,brownfield,strict,1->1->1,13140
+Northern Virginia,3,90,brownfield,strict,1->0->0,5370
+Northern Virginia,3,90,brownfield,strict,1->1->0,3835
+Northern Virginia,3,90,brownfield,strict,0->1->1,1353
+Northern Virginia,3,90,brownfield,strict,0->0->1,1307
+Northern Virginia,3,90,brownfield,strict,0->1->0,683
+Northern Virginia,3,90,brownfield,strict,1->0->1,387
+Northern Virginia,3,90,brownfield,baseline,1->1->1,50932
+Northern Virginia,3,90,brownfield,baseline,0->0->0,49407
+Northern Virginia,3,90,brownfield,baseline,1->0->0,7423
+Northern Virginia,3,90,brownfield,baseline,1->1->0,7300
+Northern Virginia,3,90,brownfield,baseline,0->1->1,3479
+Northern Virginia,3,90,brownfield,baseline,0->0->1,2562
+Northern Virginia,3,90,brownfield,baseline,0->1->0,741
+Northern Virginia,3,90,brownfield,baseline,1->0->1,613
+Northern Virginia,3,90,brownfield,relaxed,1->1->1,72343
+Northern Virginia,3,90,brownfield,relaxed,0->0->0,30902
+Northern Virginia,3,90,brownfield,relaxed,1->1->0,7051
+Northern Virginia,3,90,brownfield,relaxed,1->0->0,6650
+Northern Virginia,3,90,brownfield,relaxed,0->1->1,2530
+Northern Virginia,3,90,brownfield,relaxed,0->0->1,2036
+Northern Virginia,3,90,brownfield,relaxed,1->0->1,546
+Northern Virginia,3,90,brownfield,relaxed,0->1->0,399
+Dallas-Fort Worth,1,0,newbuild,strict,0->0->0,107392
+Dallas-Fort Worth,1,0,newbuild,strict,1->1->1,6652
+Dallas-Fort Worth,1,0,newbuild,strict,1->0->0,4367
+Dallas-Fort Worth,1,0,newbuild,strict,1->1->0,2712
+Dallas-Fort Worth,1,0,newbuild,strict,0->1->1,664
+Dallas-Fort Worth,1,0,newbuild,strict,0->0->1,615
+Dallas-Fort Worth,1,0,newbuild,strict,0->1->0,405
+Dallas-Fort Worth,1,0,newbuild,strict,1->0->1,314
+Dallas-Fort Worth,1,0,newbuild,baseline,0->0->0,96525
+Dallas-Fort Worth,1,0,newbuild,baseline,1->1->1,16079
+Dallas-Fort Worth,1,0,newbuild,baseline,1->0->0,4487
+Dallas-Fort Worth,1,0,newbuild,baseline,1->1->0,3084
+Dallas-Fort Worth,1,0,newbuild,baseline,0->1->1,1230
+Dallas-Fort Worth,1,0,newbuild,baseline,0->0->1,955
+Dallas-Fort Worth,1,0,newbuild,baseline,0->1->0,434
+Dallas-Fort Worth,1,0,newbuild,baseline,1->0->1,327
+Dallas-Fort Worth,1,0,newbuild,relaxed,0->0->0,86293
+Dallas-Fort Worth,1,0,newbuild,relaxed,1->1->1,25414
+Dallas-Fort Worth,1,0,newbuild,relaxed,1->0->0,4490
+Dallas-Fort Worth,1,0,newbuild,relaxed,1->1->0,3476
+Dallas-Fort Worth,1,0,newbuild,relaxed,0->1->1,1543
+Dallas-Fort Worth,1,0,newbuild,relaxed,0->0->1,1173
+Dallas-Fort Worth,1,0,newbuild,relaxed,0->1->0,381
+Dallas-Fort Worth,1,0,newbuild,relaxed,1->0->1,351
+Dallas-Fort Worth,1,0,brownfield,strict,0->0->0,77012
+Dallas-Fort Worth,1,0,brownfield,strict,1->1->1,29047
+Dallas-Fort Worth,1,0,brownfield,strict,1->0->0,6032
+Dallas-Fort Worth,1,0,brownfield,strict,1->1->0,4776
+Dallas-Fort Worth,1,0,brownfield,strict,0->1->1,2378
+Dallas-Fort Worth,1,0,brownfield,strict,0->0->1,2332
+Dallas-Fort Worth,1,0,brownfield,strict,0->1->0,850
+Dallas-Fort Worth,1,0,brownfield,strict,1->0->1,694
+Dallas-Fort Worth,1,0,brownfield,baseline,1->1->1,54646
+Dallas-Fort Worth,1,0,brownfield,baseline,0->0->0,47162
+Dallas-Fort Worth,1,0,brownfield,baseline,1->0->0,6077
+Dallas-Fort Worth,1,0,brownfield,baseline,1->1->0,5856
+Dallas-Fort Worth,1,0,brownfield,baseline,0->1->1,4340
+Dallas-Fort Worth,1,0,brownfield,baseline,0->0->1,3483
+Dallas-Fort Worth,1,0,brownfield,baseline,0->1->0,892
+Dallas-Fort Worth,1,0,brownfield,baseline,1->0->1,665
+Dallas-Fort Worth,1,0,brownfield,relaxed,1->1->1,74401
+Dallas-Fort Worth,1,0,brownfield,relaxed,0->0->0,29777
+Dallas-Fort Worth,1,0,brownfield,relaxed,1->1->0,6003
+Dallas-Fort Worth,1,0,brownfield,relaxed,1->0->0,5792
+Dallas-Fort Worth,1,0,brownfield,relaxed,0->1->1,3855
+Dallas-Fort Worth,1,0,brownfield,relaxed,0->0->1,2314
+Dallas-Fort Worth,1,0,brownfield,relaxed,0->1->0,564
+Dallas-Fort Worth,1,0,brownfield,relaxed,1->0->1,415
+Dallas-Fort Worth,1,45,newbuild,strict,0->0->0,107510
+Dallas-Fort Worth,1,45,newbuild,strict,1->1->1,6637
+Dallas-Fort Worth,1,45,newbuild,strict,1->0->0,4280
+Dallas-Fort Worth,1,45,newbuild,strict,1->1->0,2709
+Dallas-Fort Worth,1,45,newbuild,strict,0->1->1,694
+Dallas-Fort Worth,1,45,newbuild,strict,0->0->1,600
+Dallas-Fort Worth,1,45,newbuild,strict,0->1->0,416
+Dallas-Fort Worth,1,45,newbuild,strict,1->0->1,275
+Dallas-Fort Worth,1,45,newbuild,baseline,0->0->0,96554
+Dallas-Fort Worth,1,45,newbuild,baseline,1->1->1,15982
+Dallas-Fort Worth,1,45,newbuild,baseline,1->0->0,4579
+Dallas-Fort Worth,1,45,newbuild,baseline,1->1->0,3158
+Dallas-Fort Worth,1,45,newbuild,baseline,0->1->1,1242
+Dallas-Fort Worth,1,45,newbuild,baseline,0->0->1,915
+Dallas-Fort Worth,1,45,newbuild,baseline,0->1->0,393
+Dallas-Fort Worth,1,45,newbuild,baseline,1->0->1,298
+Dallas-Fort Worth,1,45,newbuild,relaxed,0->0->0,86257
+Dallas-Fort Worth,1,45,newbuild,relaxed,1->1->1,25315
+Dallas-Fort Worth,1,45,newbuild,relaxed,1->0->0,4646
+Dallas-Fort Worth,1,45,newbuild,relaxed,1->1->0,3592
+Dallas-Fort Worth,1,45,newbuild,relaxed,0->1->1,1445
+Dallas-Fort Worth,1,45,newbuild,relaxed,0->0->1,1182
+Dallas-Fort Worth,1,45,newbuild,relaxed,0->1->0,361
+Dallas-Fort Worth,1,45,newbuild,relaxed,1->0->1,323
+Dallas-Fort Worth,1,45,brownfield,strict,0->0->0,77319
+Dallas-Fort Worth,1,45,brownfield,strict,1->1->1,28979
+Dallas-Fort Worth,1,45,brownfield,strict,1->0->0,6023
+Dallas-Fort Worth,1,45,brownfield,strict,1->1->0,4848
+Dallas-Fort Worth,1,45,brownfield,strict,0->1->1,2334
+Dallas-Fort Worth,1,45,brownfield,strict,0->0->1,2200
+Dallas-Fort Worth,1,45,brownfield,strict,0->1->0,782
+Dallas-Fort Worth,1,45,brownfield,strict,1->0->1,636
+Dallas-Fort Worth,1,45,brownfield,baseline,1->1->1,54102
+Dallas-Fort Worth,1,45,brownfield,baseline,0->0->0,47453
+Dallas-Fort Worth,1,45,brownfield,baseline,1->1->0,6283
+Dallas-Fort Worth,1,45,brownfield,baseline,1->0->0,6162
+Dallas-Fort Worth,1,45,brownfield,baseline,0->1->1,4252
+Dallas-Fort Worth,1,45,brownfield,baseline,0->0->1,3382
+Dallas-Fort Worth,1,45,brownfield,baseline,0->1->0,900
+Dallas-Fort Worth,1,45,brownfield,baseline,1->0->1,587
+Dallas-Fort Worth,1,45,brownfield,relaxed,1->1->1,73320
+Dallas-Fort Worth,1,45,brownfield,relaxed,0->0->0,30057
+Dallas-Fort Worth,1,45,brownfield,relaxed,1->1->0,6818
+Dallas-Fort Worth,1,45,brownfield,relaxed,1->0->0,5940
+Dallas-Fort Worth,1,45,brownfield,relaxed,0->1->1,3689
+Dallas-Fort Worth,1,45,brownfield,relaxed,0->0->1,2354
+Dallas-Fort Worth,1,45,brownfield,relaxed,0->1->0,602
+Dallas-Fort Worth,1,45,brownfield,relaxed,1->0->1,341
+Dallas-Fort Worth,2,0,newbuild,strict,0->0->0,107615
+Dallas-Fort Worth,2,0,newbuild,strict,1->1->1,6334
+Dallas-Fort Worth,2,0,newbuild,strict,1->0->0,4426
+Dallas-Fort Worth,2,0,newbuild,strict,1->1->0,2543
+Dallas-Fort Worth,2,0,newbuild,strict,0->1->1,700
+Dallas-Fort Worth,2,0,newbuild,strict,0->0->1,599
+Dallas-Fort Worth,2,0,newbuild,strict,0->1->0,376
+Dallas-Fort Worth,2,0,newbuild,strict,1->0->1,272
+Dallas-Fort Worth,2,0,newbuild,baseline,0->0->0,96726
+Dallas-Fort Worth,2,0,newbuild,baseline,1->1->1,15318
+Dallas-Fort Worth,2,0,newbuild,baseline,1->0->0,4608
+Dallas-Fort Worth,2,0,newbuild,baseline,1->1->0,3135
+Dallas-Fort Worth,2,0,newbuild,baseline,0->1->1,1281
+Dallas-Fort Worth,2,0,newbuild,baseline,0->0->1,970
+Dallas-Fort Worth,2,0,newbuild,baseline,0->1->0,491
+Dallas-Fort Worth,2,0,newbuild,baseline,1->0->1,336
+Dallas-Fort Worth,2,0,newbuild,relaxed,0->0->0,86561
+Dallas-Fort Worth,2,0,newbuild,relaxed,1->1->1,24444
+Dallas-Fort Worth,2,0,newbuild,relaxed,1->0->0,4786
+Dallas-Fort Worth,2,0,newbuild,relaxed,1->1->0,3440
+Dallas-Fort Worth,2,0,newbuild,relaxed,0->1->1,1576
+Dallas-Fort Worth,2,0,newbuild,relaxed,0->0->1,1245
+Dallas-Fort Worth,2,0,newbuild,relaxed,1->0->1,407
+Dallas-Fort Worth,2,0,newbuild,relaxed,0->1->0,406
+Dallas-Fort Worth,2,0,brownfield,strict,0->0->0,77214
+Dallas-Fort Worth,2,0,brownfield,strict,1->1->1,28414
+Dallas-Fort Worth,2,0,brownfield,strict,1->0->0,6299
+Dallas-Fort Worth,2,0,brownfield,strict,1->1->0,4716
+Dallas-Fort Worth,2,0,brownfield,strict,0->1->1,2413
+Dallas-Fort Worth,2,0,brownfield,strict,0->0->1,2259
+Dallas-Fort Worth,2,0,brownfield,strict,0->1->0,822
+Dallas-Fort Worth,2,0,brownfield,strict,1->0->1,728
+Dallas-Fort Worth,2,0,brownfield,baseline,1->1->1,53603
+Dallas-Fort Worth,2,0,brownfield,baseline,0->0->0,47027
+Dallas-Fort Worth,2,0,brownfield,baseline,1->0->0,6542
+Dallas-Fort Worth,2,0,brownfield,baseline,1->1->0,5925
+Dallas-Fort Worth,2,0,brownfield,baseline,0->1->1,4488
+Dallas-Fort Worth,2,0,brownfield,baseline,0->0->1,3535
+Dallas-Fort Worth,2,0,brownfield,baseline,0->1->0,971
+Dallas-Fort Worth,2,0,brownfield,baseline,1->0->1,774
+Dallas-Fort Worth,2,0,brownfield,relaxed,1->1->1,73186
+Dallas-Fort Worth,2,0,brownfield,relaxed,0->0->0,29944
+Dallas-Fort Worth,2,0,brownfield,relaxed,1->0->0,6293
+Dallas-Fort Worth,2,0,brownfield,relaxed,1->1->0,6197
+Dallas-Fort Worth,2,0,brownfield,relaxed,0->1->1,3873
+Dallas-Fort Worth,2,0,brownfield,relaxed,0->0->1,2308
+Dallas-Fort Worth,2,0,brownfield,relaxed,0->1->0,613
+Dallas-Fort Worth,2,0,brownfield,relaxed,1->0->1,451
+Dallas-Fort Worth,2,45,newbuild,strict,0->0->0,107789
+Dallas-Fort Worth,2,45,newbuild,strict,1->1->1,6212
+Dallas-Fort Worth,2,45,newbuild,strict,1->0->0,4352
+Dallas-Fort Worth,2,45,newbuild,strict,1->1->0,2578
+Dallas-Fort Worth,2,45,newbuild,strict,0->1->1,706
+Dallas-Fort Worth,2,45,newbuild,strict,0->0->1,583
+Dallas-Fort Worth,2,45,newbuild,strict,0->1->0,389
+Dallas-Fort Worth,2,45,newbuild,strict,1->0->1,256
+Dallas-Fort Worth,2,45,newbuild,baseline,0->0->0,96898
+Dallas-Fort Worth,2,45,newbuild,baseline,1->1->1,15370
+Dallas-Fort Worth,2,45,newbuild,baseline,1->0->0,4658
+Dallas-Fort Worth,2,45,newbuild,baseline,1->1->0,3063
+Dallas-Fort Worth,2,45,newbuild,baseline,0->1->1,1269
+Dallas-Fort Worth,2,45,newbuild,baseline,0->0->1,878
+Dallas-Fort Worth,2,45,newbuild,baseline,0->1->0,423
+Dallas-Fort Worth,2,45,newbuild,baseline,1->0->1,306
+Dallas-Fort Worth,2,45,newbuild,relaxed,0->0->0,86750
+Dallas-Fort Worth,2,45,newbuild,relaxed,1->1->1,24407
+Dallas-Fort Worth,2,45,newbuild,relaxed,1->0->0,4924
+Dallas-Fort Worth,2,45,newbuild,relaxed,1->1->0,3471
+Dallas-Fort Worth,2,45,newbuild,relaxed,0->1->1,1499
+Dallas-Fort Worth,2,45,newbuild,relaxed,0->0->1,1151
+Dallas-Fort Worth,2,45,newbuild,relaxed,0->1->0,372
+Dallas-Fort Worth,2,45,newbuild,relaxed,1->0->1,291
+Dallas-Fort Worth,2,45,brownfield,strict,0->0->0,77627
+Dallas-Fort Worth,2,45,brownfield,strict,1->1->1,28274
+Dallas-Fort Worth,2,45,brownfield,strict,1->0->0,6315
+Dallas-Fort Worth,2,45,brownfield,strict,1->1->0,4699
+Dallas-Fort Worth,2,45,brownfield,strict,0->1->1,2328
+Dallas-Fort Worth,2,45,brownfield,strict,0->0->1,2190
+Dallas-Fort Worth,2,45,brownfield,strict,0->1->0,795
+Dallas-Fort Worth,2,45,brownfield,strict,1->0->1,637
+Dallas-Fort Worth,2,45,brownfield,baseline,1->1->1,52914
+Dallas-Fort Worth,2,45,brownfield,baseline,0->0->0,47717
+Dallas-Fort Worth,2,45,brownfield,baseline,1->0->0,6841
+Dallas-Fort Worth,2,45,brownfield,baseline,1->1->0,6188
+Dallas-Fort Worth,2,45,brownfield,baseline,0->1->1,4319
+Dallas-Fort Worth,2,45,brownfield,baseline,0->0->1,3357
+Dallas-Fort Worth,2,45,brownfield,baseline,0->1->0,895
+Dallas-Fort Worth,2,45,brownfield,baseline,1->0->1,634
+Dallas-Fort Worth,2,45,brownfield,relaxed,1->1->1,71992
+Dallas-Fort Worth,2,45,brownfield,relaxed,0->0->0,30525
+Dallas-Fort Worth,2,45,brownfield,relaxed,1->0->0,6904
+Dallas-Fort Worth,2,45,brownfield,relaxed,1->1->0,6617
+Dallas-Fort Worth,2,45,brownfield,relaxed,0->1->1,3678
+Dallas-Fort Worth,2,45,brownfield,relaxed,0->0->1,2214
+Dallas-Fort Worth,2,45,brownfield,relaxed,0->1->0,577
+Dallas-Fort Worth,2,45,brownfield,relaxed,1->0->1,358
+Dallas-Fort Worth,2,90,newbuild,strict,0->0->0,107402
+Dallas-Fort Worth,2,90,newbuild,strict,1->1->1,6429
+Dallas-Fort Worth,2,90,newbuild,strict,1->0->0,4385
+Dallas-Fort Worth,2,90,newbuild,strict,1->1->0,2586
+Dallas-Fort Worth,2,90,newbuild,strict,0->1->1,714
+Dallas-Fort Worth,2,90,newbuild,strict,0->0->1,627
+Dallas-Fort Worth,2,90,newbuild,strict,0->1->0,413
+Dallas-Fort Worth,2,90,newbuild,strict,1->0->1,309
+Dallas-Fort Worth,2,90,newbuild,baseline,0->0->0,96558
+Dallas-Fort Worth,2,90,newbuild,baseline,1->1->1,15633
+Dallas-Fort Worth,2,90,newbuild,baseline,1->0->0,4640
+Dallas-Fort Worth,2,90,newbuild,baseline,1->1->0,3004
+Dallas-Fort Worth,2,90,newbuild,baseline,0->1->1,1305
+Dallas-Fort Worth,2,90,newbuild,baseline,0->0->1,891
+Dallas-Fort Worth,2,90,newbuild,baseline,0->1->0,465
+Dallas-Fort Worth,2,90,newbuild,baseline,1->0->1,369
+Dallas-Fort Worth,2,90,newbuild,relaxed,0->0->0,86458
+Dallas-Fort Worth,2,90,newbuild,relaxed,1->1->1,24849
+Dallas-Fort Worth,2,90,newbuild,relaxed,1->0->0,4776
+Dallas-Fort Worth,2,90,newbuild,relaxed,1->1->0,3268
+Dallas-Fort Worth,2,90,newbuild,relaxed,0->1->1,1572
+Dallas-Fort Worth,2,90,newbuild,relaxed,0->0->1,1233
+Dallas-Fort Worth,2,90,newbuild,relaxed,0->1->0,384
+Dallas-Fort Worth,2,90,newbuild,relaxed,1->0->1,325
+Dallas-Fort Worth,2,90,brownfield,strict,0->0->0,76904
+Dallas-Fort Worth,2,90,brownfield,strict,1->1->1,28648
+Dallas-Fort Worth,2,90,brownfield,strict,1->0->0,6374
+Dallas-Fort Worth,2,90,brownfield,strict,1->1->0,4583
+Dallas-Fort Worth,2,90,brownfield,strict,0->1->1,2479
+Dallas-Fort Worth,2,90,brownfield,strict,0->0->1,2295
+Dallas-Fort Worth,2,90,brownfield,strict,0->1->0,858
+Dallas-Fort Worth,2,90,brownfield,strict,1->0->1,724
+Dallas-Fort Worth,2,90,brownfield,baseline,1->1->1,53828
+Dallas-Fort Worth,2,90,brownfield,baseline,0->0->0,47107
+Dallas-Fort Worth,2,90,brownfield,baseline,1->0->0,6636
+Dallas-Fort Worth,2,90,brownfield,baseline,1->1->0,5779
+Dallas-Fort Worth,2,90,brownfield,baseline,0->1->1,4552
+Dallas-Fort Worth,2,90,brownfield,baseline,0->0->1,3267
+Dallas-Fort Worth,2,90,brownfield,baseline,0->1->0,983
+Dallas-Fort Worth,2,90,brownfield,baseline,1->0->1,713
+Dallas-Fort Worth,2,90,brownfield,relaxed,1->1->1,73309
+Dallas-Fort Worth,2,90,brownfield,relaxed,0->0->0,29788
+Dallas-Fort Worth,2,90,brownfield,relaxed,1->0->0,6506
+Dallas-Fort Worth,2,90,brownfield,relaxed,1->1->0,6173
+Dallas-Fort Worth,2,90,brownfield,relaxed,0->1->1,3813
+Dallas-Fort Worth,2,90,brownfield,relaxed,0->0->1,2263
+Dallas-Fort Worth,2,90,brownfield,relaxed,0->1->0,575
+Dallas-Fort Worth,2,90,brownfield,relaxed,1->0->1,438
+Dallas-Fort Worth,3,0,newbuild,strict,0->0->0,108144
+Dallas-Fort Worth,3,0,newbuild,strict,1->1->1,5820
+Dallas-Fort Worth,3,0,newbuild,strict,1->0->0,4011
+Dallas-Fort Worth,3,0,newbuild,strict,1->1->0,2489
+Dallas-Fort Worth,3,0,newbuild,strict,0->1->1,668
+Dallas-Fort Worth,3,0,newbuild,strict,0->0->1,627
+Dallas-Fort Worth,3,0,newbuild,strict,0->1->0,404
+Dallas-Fort Worth,3,0,newbuild,strict,1->0->1,294
+Dallas-Fort Worth,3,0,newbuild,baseline,0->0->0,97575
+Dallas-Fort Worth,3,0,newbuild,baseline,1->1->1,14476
+Dallas-Fort Worth,3,0,newbuild,baseline,1->0->0,4214
+Dallas-Fort Worth,3,0,newbuild,baseline,1->1->0,3194
+Dallas-Fort Worth,3,0,newbuild,baseline,0->1->1,1272
+Dallas-Fort Worth,3,0,newbuild,baseline,0->0->1,940
+Dallas-Fort Worth,3,0,newbuild,baseline,0->1->0,435
+Dallas-Fort Worth,3,0,newbuild,baseline,1->0->1,351
+Dallas-Fort Worth,3,0,newbuild,relaxed,0->0->0,87652
+Dallas-Fort Worth,3,0,newbuild,relaxed,1->1->1,23127
+Dallas-Fort Worth,3,0,newbuild,relaxed,1->0->0,4474
+Dallas-Fort Worth,3,0,newbuild,relaxed,1->1->0,3458
+Dallas-Fort Worth,3,0,newbuild,relaxed,0->1->1,1701
+Dallas-Fort Worth,3,0,newbuild,relaxed,0->0->1,1277
+Dallas-Fort Worth,3,0,newbuild,relaxed,0->1->0,425
+Dallas-Fort Worth,3,0,newbuild,relaxed,1->0->1,343
+Dallas-Fort Worth,3,0,brownfield,strict,0->0->0,77793
+Dallas-Fort Worth,3,0,brownfield,strict,1->1->1,27574
+Dallas-Fort Worth,3,0,brownfield,strict,1->0->0,6130
+Dallas-Fort Worth,3,0,brownfield,strict,1->1->0,4956
+Dallas-Fort Worth,3,0,brownfield,strict,0->1->1,2297
+Dallas-Fort Worth,3,0,brownfield,strict,0->0->1,2216
+Dallas-Fort Worth,3,0,brownfield,strict,0->1->0,828
+Dallas-Fort Worth,3,0,brownfield,strict,1->0->1,663
+Dallas-Fort Worth,3,0,brownfield,baseline,1->1->1,52294
+Dallas-Fort Worth,3,0,brownfield,baseline,0->0->0,47832
+Dallas-Fort Worth,3,0,brownfield,baseline,1->0->0,6517
+Dallas-Fort Worth,3,0,brownfield,baseline,1->1->0,6313
+Dallas-Fort Worth,3,0,brownfield,baseline,0->1->1,4259
+Dallas-Fort Worth,3,0,brownfield,baseline,0->0->1,3454
+Dallas-Fort Worth,3,0,brownfield,baseline,0->1->0,1015
+Dallas-Fort Worth,3,0,brownfield,baseline,1->0->1,773
+Dallas-Fort Worth,3,0,brownfield,relaxed,1->1->1,71646
+Dallas-Fort Worth,3,0,brownfield,relaxed,0->0->0,30890
+Dallas-Fort Worth,3,0,brownfield,relaxed,1->1->0,6713
+Dallas-Fort Worth,3,0,brownfield,relaxed,1->0->0,6442
+Dallas-Fort Worth,3,0,brownfield,relaxed,0->1->1,3522
+Dallas-Fort Worth,3,0,brownfield,relaxed,0->0->1,2193
+Dallas-Fort Worth,3,0,brownfield,relaxed,0->1->0,605
+Dallas-Fort Worth,3,0,brownfield,relaxed,1->0->1,446
+Dallas-Fort Worth,3,45,newbuild,strict,0->0->0,107993
+Dallas-Fort Worth,3,45,newbuild,strict,1->1->1,5702
+Dallas-Fort Worth,3,45,newbuild,strict,1->0->0,4413
+Dallas-Fort Worth,3,45,newbuild,strict,1->1->0,2449
+Dallas-Fort Worth,3,45,newbuild,strict,0->1->1,655
+Dallas-Fort Worth,3,45,newbuild,strict,0->0->1,598
+Dallas-Fort Worth,3,45,newbuild,strict,0->1->0,416
+Dallas-Fort Worth,3,45,newbuild,strict,1->0->1,231
+Dallas-Fort Worth,3,45,newbuild,baseline,0->0->0,97228
+Dallas-Fort Worth,3,45,newbuild,baseline,1->1->1,14504
+Dallas-Fort Worth,3,45,newbuild,baseline,1->0->0,4738
+Dallas-Fort Worth,3,45,newbuild,baseline,1->1->0,3016
+Dallas-Fort Worth,3,45,newbuild,baseline,0->1->1,1266
+Dallas-Fort Worth,3,45,newbuild,baseline,0->0->1,924
+Dallas-Fort Worth,3,45,newbuild,baseline,0->1->0,444
+Dallas-Fort Worth,3,45,newbuild,baseline,1->0->1,337
+Dallas-Fort Worth,3,45,newbuild,relaxed,0->0->0,87436
+Dallas-Fort Worth,3,45,newbuild,relaxed,1->1->1,22955
+Dallas-Fort Worth,3,45,newbuild,relaxed,1->0->0,5068
+Dallas-Fort Worth,3,45,newbuild,relaxed,1->1->0,3490
+Dallas-Fort Worth,3,45,newbuild,relaxed,0->1->1,1508
+Dallas-Fort Worth,3,45,newbuild,relaxed,0->0->1,1205
+Dallas-Fort Worth,3,45,newbuild,relaxed,0->1->0,427
+Dallas-Fort Worth,3,45,newbuild,relaxed,1->0->1,368
+Dallas-Fort Worth,3,45,brownfield,strict,0->0->0,77629
+Dallas-Fort Worth,3,45,brownfield,strict,1->1->1,27154
+Dallas-Fort Worth,3,45,brownfield,strict,1->0->0,6690
+Dallas-Fort Worth,3,45,brownfield,strict,1->1->0,4904
+Dallas-Fort Worth,3,45,brownfield,strict,0->1->1,2379
+Dallas-Fort Worth,3,45,brownfield,strict,0->0->1,2223
+Dallas-Fort Worth,3,45,brownfield,strict,0->1->0,881
+Dallas-Fort Worth,3,45,brownfield,strict,1->0->1,597
+Dallas-Fort Worth,3,45,brownfield,baseline,1->1->1,51360
+Dallas-Fort Worth,3,45,brownfield,baseline,0->0->0,47759
+Dallas-Fort Worth,3,45,brownfield,baseline,1->0->0,7315
+Dallas-Fort Worth,3,45,brownfield,baseline,1->1->0,6514
+Dallas-Fort Worth,3,45,brownfield,baseline,0->1->1,4420
+Dallas-Fort Worth,3,45,brownfield,baseline,0->0->1,3312
+Dallas-Fort Worth,3,45,brownfield,baseline,0->1->0,1051
+Dallas-Fort Worth,3,45,brownfield,baseline,1->0->1,726
+Dallas-Fort Worth,3,45,brownfield,relaxed,1->1->1,70152
+Dallas-Fort Worth,3,45,brownfield,relaxed,0->0->0,31039
+Dallas-Fort Worth,3,45,brownfield,relaxed,1->0->0,7372
+Dallas-Fort Worth,3,45,brownfield,relaxed,1->1->0,7263
+Dallas-Fort Worth,3,45,brownfield,relaxed,0->1->1,3627
+Dallas-Fort Worth,3,45,brownfield,relaxed,0->0->1,1983
+Dallas-Fort Worth,3,45,brownfield,relaxed,0->1->0,605
+Dallas-Fort Worth,3,45,brownfield,relaxed,1->0->1,416
+Dallas-Fort Worth,3,90,newbuild,strict,0->0->0,107879
+Dallas-Fort Worth,3,90,newbuild,strict,1->1->1,6067
+Dallas-Fort Worth,3,90,newbuild,strict,1->0->0,3910
+Dallas-Fort Worth,3,90,newbuild,strict,1->1->0,2599
+Dallas-Fort Worth,3,90,newbuild,strict,0->1->1,710
+Dallas-Fort Worth,3,90,newbuild,strict,0->0->1,625
+Dallas-Fort Worth,3,90,newbuild,strict,0->1->0,408
+Dallas-Fort Worth,3,90,newbuild,strict,1->0->1,259
+Dallas-Fort Worth,3,90,newbuild,baseline,0->0->0,97286
+Dallas-Fort Worth,3,90,newbuild,baseline,1->1->1,14943
+Dallas-Fort Worth,3,90,newbuild,baseline,1->0->0,4213
+Dallas-Fort Worth,3,90,newbuild,baseline,1->1->0,3082
+Dallas-Fort Worth,3,90,newbuild,baseline,0->1->1,1261
+Dallas-Fort Worth,3,90,newbuild,baseline,0->0->1,919
+Dallas-Fort Worth,3,90,newbuild,baseline,0->1->0,430
+Dallas-Fort Worth,3,90,newbuild,baseline,1->0->1,323
+Dallas-Fort Worth,3,90,newbuild,relaxed,0->0->0,87397
+Dallas-Fort Worth,3,90,newbuild,relaxed,1->1->1,23552
+Dallas-Fort Worth,3,90,newbuild,relaxed,1->0->0,4356
+Dallas-Fort Worth,3,90,newbuild,relaxed,1->1->0,3403
+Dallas-Fort Worth,3,90,newbuild,relaxed,0->1->1,1674
+Dallas-Fort Worth,3,90,newbuild,relaxed,0->0->1,1281
+Dallas-Fort Worth,3,90,newbuild,relaxed,0->1->0,405
+Dallas-Fort Worth,3,90,newbuild,relaxed,1->0->1,389
+Dallas-Fort Worth,3,90,brownfield,strict,0->0->0,77488
+Dallas-Fort Worth,3,90,brownfield,strict,1->1->1,27841
+Dallas-Fort Worth,3,90,brownfield,strict,1->0->0,5988
+Dallas-Fort Worth,3,90,brownfield,strict,1->1->0,4866
+Dallas-Fort Worth,3,90,brownfield,strict,0->0->1,2406
+Dallas-Fort Worth,3,90,brownfield,strict,0->1->1,2348
+Dallas-Fort Worth,3,90,brownfield,strict,0->1->0,885
+Dallas-Fort Worth,3,90,brownfield,strict,1->0->1,635
+Dallas-Fort Worth,3,90,brownfield,baseline,1->1->1,52431
+Dallas-Fort Worth,3,90,brownfield,baseline,0->0->0,47928
+Dallas-Fort Worth,3,90,brownfield,baseline,1->1->0,6417
+Dallas-Fort Worth,3,90,brownfield,baseline,1->0->0,6381
+Dallas-Fort Worth,3,90,brownfield,baseline,0->1->1,4146
+Dallas-Fort Worth,3,90,brownfield,baseline,0->0->1,3318
+Dallas-Fort Worth,3,90,brownfield,baseline,0->1->0,1091
+Dallas-Fort Worth,3,90,brownfield,baseline,1->0->1,745
+Dallas-Fort Worth,3,90,brownfield,relaxed,1->1->1,71421
+Dallas-Fort Worth,3,90,brownfield,relaxed,0->0->0,30901
+Dallas-Fort Worth,3,90,brownfield,relaxed,1->1->0,7066
+Dallas-Fort Worth,3,90,brownfield,relaxed,1->0->0,6359
+Dallas-Fort Worth,3,90,brownfield,relaxed,0->1->1,3463
+Dallas-Fort Worth,3,90,brownfield,relaxed,0->0->1,2205
+Dallas-Fort Worth,3,90,brownfield,relaxed,0->1->0,598
+Dallas-Fort Worth,3,90,brownfield,relaxed,1->0->1,444
+Chicago,1,0,newbuild,strict,0->0->0,119247
+Chicago,1,0,newbuild,strict,1->0->0,1664
+Chicago,1,0,newbuild,strict,1->1->1,1182
+Chicago,1,0,newbuild,strict,1->1->0,796
+Chicago,1,0,newbuild,strict,0->1->0,77
+Chicago,1,0,newbuild,strict,0->1->1,61
+Chicago,1,0,newbuild,strict,0->0->1,58
+Chicago,1,0,newbuild,strict,1->0->1,36
+Chicago,1,0,newbuild,baseline,0->0->0,116316
+Chicago,1,0,newbuild,baseline,1->1->1,2890
+Chicago,1,0,newbuild,baseline,1->0->0,2028
+Chicago,1,0,newbuild,baseline,1->1->0,1164
+Chicago,1,0,newbuild,baseline,0->0->1,236
+Chicago,1,0,newbuild,baseline,0->1->1,230
+Chicago,1,0,newbuild,baseline,0->1->0,174
+Chicago,1,0,newbuild,baseline,1->0->1,83
+Chicago,1,0,newbuild,relaxed,0->0->0,111545
+Chicago,1,0,newbuild,relaxed,1->1->1,5801
+Chicago,1,0,newbuild,relaxed,1->0->0,2618
+Chicago,1,0,newbuild,relaxed,1->1->0,1770
+Chicago,1,0,newbuild,relaxed,0->1->1,517
+Chicago,1,0,newbuild,relaxed,0->0->1,445
+Chicago,1,0,newbuild,relaxed,0->1->0,300
+Chicago,1,0,newbuild,relaxed,1->0->1,125
+Chicago,1,0,brownfield,strict,0->0->0,102479
+Chicago,1,0,brownfield,strict,1->1->1,9294
+Chicago,1,0,brownfield,strict,1->0->0,4772
+Chicago,1,0,brownfield,strict,1->1->0,3343
+Chicago,1,0,brownfield,strict,0->0->1,1159
+Chicago,1,0,brownfield,strict,0->1->1,1014
+Chicago,1,0,brownfield,strict,0->1->0,661
+Chicago,1,0,brownfield,strict,1->0->1,399
+Chicago,1,0,brownfield,baseline,0->0->0,78770
+Chicago,1,0,brownfield,baseline,1->1->1,28612
+Chicago,1,0,brownfield,baseline,1->0->0,5191
+Chicago,1,0,brownfield,baseline,1->1->0,4900
+Chicago,1,0,brownfield,baseline,0->1->1,2506
+Chicago,1,0,brownfield,baseline,0->0->1,1892
+Chicago,1,0,brownfield,baseline,0->1->0,700
+Chicago,1,0,brownfield,baseline,1->0->1,550
+Chicago,1,0,brownfield,relaxed,0->0->0,67359
+Chicago,1,0,brownfield,relaxed,1->1->1,39916
+Chicago,1,0,brownfield,relaxed,1->1->0,5448
+Chicago,1,0,brownfield,relaxed,1->0->0,5424
+Chicago,1,0,brownfield,relaxed,0->1->1,2414
+Chicago,1,0,brownfield,relaxed,0->0->1,1724
+Chicago,1,0,brownfield,relaxed,0->1->0,541
+Chicago,1,0,brownfield,relaxed,1->0->1,295
+Chicago,1,45,newbuild,strict,0->0->0,119392
+Chicago,1,45,newbuild,strict,1->0->0,1544
+Chicago,1,45,newbuild,strict,1->1->1,1155
+Chicago,1,45,newbuild,strict,1->1->0,819
+Chicago,1,45,newbuild,strict,0->1->0,72
+Chicago,1,45,newbuild,strict,0->1->1,59
+Chicago,1,45,newbuild,strict,0->0->1,47
+Chicago,1,45,newbuild,strict,1->0->1,33
+Chicago,1,45,newbuild,baseline,0->0->0,116375
+Chicago,1,45,newbuild,baseline,1->1->1,2796
+Chicago,1,45,newbuild,baseline,1->0->0,1990
+Chicago,1,45,newbuild,baseline,1->1->0,1275
+Chicago,1,45,newbuild,baseline,0->1->1,230
+Chicago,1,45,newbuild,baseline,0->0->1,216
+Chicago,1,45,newbuild,baseline,0->1->0,154
+Chicago,1,45,newbuild,baseline,1->0->1,85
+Chicago,1,45,newbuild,relaxed,0->0->0,111579
+Chicago,1,45,newbuild,relaxed,1->1->1,5691
+Chicago,1,45,newbuild,relaxed,1->0->0,2708
+Chicago,1,45,newbuild,relaxed,1->1->0,1899
+Chicago,1,45,newbuild,relaxed,0->1->1,490
+Chicago,1,45,newbuild,relaxed,0->0->1,385
+Chicago,1,45,newbuild,relaxed,0->1->0,259
+Chicago,1,45,newbuild,relaxed,1->0->1,110
+Chicago,1,45,brownfield,strict,0->0->0,102600
+Chicago,1,45,brownfield,strict,1->1->1,9088
+Chicago,1,45,brownfield,strict,1->0->0,4912
+Chicago,1,45,brownfield,strict,1->1->0,3442
+Chicago,1,45,brownfield,strict,0->0->1,1059
+Chicago,1,45,brownfield,strict,0->1->1,1032
+Chicago,1,45,brownfield,strict,0->1->0,629
+Chicago,1,45,brownfield,strict,1->0->1,359
+Chicago,1,45,brownfield,baseline,0->0->0,79118
+Chicago,1,45,brownfield,baseline,1->1->1,27959
+Chicago,1,45,brownfield,baseline,1->0->0,5392
+Chicago,1,45,brownfield,baseline,1->1->0,5290
+Chicago,1,45,brownfield,baseline,0->1->1,2456
+Chicago,1,45,brownfield,baseline,0->0->1,1788
+Chicago,1,45,brownfield,baseline,0->1->0,673
+Chicago,1,45,brownfield,baseline,1->0->1,445
+Chicago,1,45,brownfield,relaxed,0->0->0,67762
+Chicago,1,45,brownfield,relaxed,1->1->1,38798
+Chicago,1,45,brownfield,relaxed,1->1->0,6097
+Chicago,1,45,brownfield,relaxed,1->0->0,5691
+Chicago,1,45,brownfield,relaxed,0->1->1,2341
+Chicago,1,45,brownfield,relaxed,0->0->1,1633
+Chicago,1,45,brownfield,relaxed,0->1->0,525
+Chicago,1,45,brownfield,relaxed,1->0->1,274
+Chicago,2,0,newbuild,strict,0->0->0,119123
+Chicago,2,0,newbuild,strict,1->0->0,1678
+Chicago,2,0,newbuild,strict,1->1->1,1076
+Chicago,2,0,newbuild,strict,1->1->0,742
+Chicago,2,0,newbuild,strict,0->1->0,67
+Chicago,2,0,newbuild,strict,0->0->1,67
+Chicago,2,0,newbuild,strict,0->1->1,66
+Chicago,2,0,newbuild,strict,1->0->1,46
+Chicago,2,0,newbuild,baseline,0->0->0,116252
+Chicago,2,0,newbuild,baseline,1->1->1,2666
+Chicago,2,0,newbuild,baseline,1->0->0,2031
+Chicago,2,0,newbuild,baseline,1->1->0,1212
+Chicago,2,0,newbuild,baseline,0->1->1,226
+Chicago,2,0,newbuild,baseline,0->0->1,213
+Chicago,2,0,newbuild,baseline,0->1->0,172
+Chicago,2,0,newbuild,baseline,1->0->1,93
+Chicago,2,0,newbuild,relaxed,0->0->0,111618
+Chicago,2,0,newbuild,relaxed,1->1->1,5429
+Chicago,2,0,newbuild,relaxed,1->0->0,2669
+Chicago,2,0,newbuild,relaxed,1->1->0,1842
+Chicago,2,0,newbuild,relaxed,0->1->1,494
+Chicago,2,0,newbuild,relaxed,0->0->1,424
+Chicago,2,0,newbuild,relaxed,0->1->0,258
+Chicago,2,0,newbuild,relaxed,1->0->1,131
+Chicago,2,0,brownfield,strict,0->0->0,102332
+Chicago,2,0,brownfield,strict,1->1->1,9017
+Chicago,2,0,brownfield,strict,1->0->0,4925
+Chicago,2,0,brownfield,strict,1->1->0,3241
+Chicago,2,0,brownfield,strict,0->0->1,1116
+Chicago,2,0,brownfield,strict,0->1->1,1083
+Chicago,2,0,brownfield,strict,0->1->0,737
+Chicago,2,0,brownfield,strict,1->0->1,414
+Chicago,2,0,brownfield,baseline,0->0->0,78676
+Chicago,2,0,brownfield,baseline,1->1->1,28001
+Chicago,2,0,brownfield,baseline,1->0->0,5524
+Chicago,2,0,brownfield,baseline,1->1->0,4955
+Chicago,2,0,brownfield,baseline,0->1->1,2564
+Chicago,2,0,brownfield,baseline,0->0->1,1963
+Chicago,2,0,brownfield,baseline,0->1->0,674
+Chicago,2,0,brownfield,baseline,1->0->1,508
+Chicago,2,0,brownfield,relaxed,0->0->0,67303
+Chicago,2,0,brownfield,relaxed,1->1->1,39327
+Chicago,2,0,brownfield,relaxed,1->0->0,5731
+Chicago,2,0,brownfield,relaxed,1->1->0,5405
+Chicago,2,0,brownfield,relaxed,0->1->1,2460
+Chicago,2,0,brownfield,relaxed,0->0->1,1771
+Chicago,2,0,brownfield,relaxed,0->1->0,548
+Chicago,2,0,brownfield,relaxed,1->0->1,320
+Chicago,2,45,newbuild,strict,0->0->0,119335
+Chicago,2,45,newbuild,strict,1->0->0,1536
+Chicago,2,45,newbuild,strict,1->1->1,1063
+Chicago,2,45,newbuild,strict,1->1->0,743
+Chicago,2,45,newbuild,strict,0->1->0,69
+Chicago,2,45,newbuild,strict,0->1->1,49
+Chicago,2,45,newbuild,strict,0->0->1,42
+Chicago,2,45,newbuild,strict,1->0->1,28
+Chicago,2,45,newbuild,baseline,0->0->0,116383
+Chicago,2,45,newbuild,baseline,1->1->1,2629
+Chicago,2,45,newbuild,baseline,1->0->0,2033
+Chicago,2,45,newbuild,baseline,1->1->0,1156
+Chicago,2,45,newbuild,baseline,0->1->1,232
+Chicago,2,45,newbuild,baseline,0->0->1,195
+Chicago,2,45,newbuild,baseline,0->1->0,165
+Chicago,2,45,newbuild,baseline,1->0->1,72
+Chicago,2,45,newbuild,relaxed,0->0->0,111711
+Chicago,2,45,newbuild,relaxed,1->1->1,5356
+Chicago,2,45,newbuild,relaxed,1->0->0,2812
+Chicago,2,45,newbuild,relaxed,1->1->0,1754
+Chicago,2,45,newbuild,relaxed,0->1->1,466
+Chicago,2,45,newbuild,relaxed,0->0->1,391
+Chicago,2,45,newbuild,relaxed,0->1->0,252
+Chicago,2,45,newbuild,relaxed,1->0->1,123
+Chicago,2,45,brownfield,strict,0->0->0,102752
+Chicago,2,45,brownfield,strict,1->1->1,8613
+Chicago,2,45,brownfield,strict,1->0->0,4990
+Chicago,2,45,brownfield,strict,1->1->0,3393
+Chicago,2,45,brownfield,strict,0->0->1,1114
+Chicago,2,45,brownfield,strict,0->1->1,1011
+Chicago,2,45,brownfield,strict,0->1->0,648
+Chicago,2,45,brownfield,strict,1->0->1,344
+Chicago,2,45,brownfield,baseline,0->0->0,79422
+Chicago,2,45,brownfield,baseline,1->1->1,26940
+Chicago,2,45,brownfield,baseline,1->0->0,5952
+Chicago,2,45,brownfield,baseline,1->1->0,5153
+Chicago,2,45,brownfield,baseline,0->1->1,2434
+Chicago,2,45,brownfield,baseline,0->0->1,1764
+Chicago,2,45,brownfield,baseline,0->1->0,705
+Chicago,2,45,brownfield,baseline,1->0->1,495
+Chicago,2,45,brownfield,relaxed,0->0->0,68303
+Chicago,2,45,brownfield,relaxed,1->1->1,37634
+Chicago,2,45,brownfield,relaxed,1->0->0,6512
+Chicago,2,45,brownfield,relaxed,1->1->0,5772
+Chicago,2,45,brownfield,relaxed,0->1->1,2321
+Chicago,2,45,brownfield,relaxed,0->0->1,1531
+Chicago,2,45,brownfield,relaxed,0->1->0,534
+Chicago,2,45,brownfield,relaxed,1->0->1,258
+Chicago,2,90,newbuild,strict,0->0->0,119123
+Chicago,2,90,newbuild,strict,1->0->0,1596
+Chicago,2,90,newbuild,strict,1->1->1,1087
+Chicago,2,90,newbuild,strict,1->1->0,820
+Chicago,2,90,newbuild,strict,0->1->0,73
+Chicago,2,90,newbuild,strict,0->0->1,64
+Chicago,2,90,newbuild,strict,0->1->1,53
+Chicago,2,90,newbuild,strict,1->0->1,49
+Chicago,2,90,newbuild,baseline,0->0->0,116220
+Chicago,2,90,newbuild,baseline,1->1->1,2670
+Chicago,2,90,newbuild,baseline,1->0->0,2075
+Chicago,2,90,newbuild,baseline,1->1->0,1207
+Chicago,2,90,newbuild,baseline,0->1->1,256
+Chicago,2,90,newbuild,baseline,0->0->1,189
+Chicago,2,90,newbuild,baseline,0->1->0,156
+Chicago,2,90,newbuild,baseline,1->0->1,92
+Chicago,2,90,newbuild,relaxed,0->0->0,111415
+Chicago,2,90,newbuild,relaxed,1->1->1,5451
+Chicago,2,90,newbuild,relaxed,1->0->0,2877
+Chicago,2,90,newbuild,relaxed,1->1->0,1735
+Chicago,2,90,newbuild,relaxed,0->1->1,539
+Chicago,2,90,newbuild,relaxed,0->0->1,416
+Chicago,2,90,newbuild,relaxed,0->1->0,291
+Chicago,2,90,newbuild,relaxed,1->0->1,141
+Chicago,2,90,brownfield,strict,0->0->0,102253
+Chicago,2,90,brownfield,strict,1->1->1,8907
+Chicago,2,90,brownfield,strict,1->0->0,5070
+Chicago,2,90,brownfield,strict,1->1->0,3248
+Chicago,2,90,brownfield,strict,0->0->1,1135
+Chicago,2,90,brownfield,strict,0->1->1,1133
+Chicago,2,90,brownfield,strict,0->1->0,736
+Chicago,2,90,brownfield,strict,1->0->1,383
+Chicago,2,90,brownfield,baseline,0->0->0,78851
+Chicago,2,90,brownfield,baseline,1->1->1,27854
+Chicago,2,90,brownfield,baseline,1->0->0,5669
+Chicago,2,90,brownfield,baseline,1->1->0,4980
+Chicago,2,90,brownfield,baseline,0->1->1,2548
+Chicago,2,90,brownfield,baseline,0->0->1,1782
+Chicago,2,90,brownfield,baseline,0->1->0,674
+Chicago,2,90,brownfield,baseline,1->0->1,507
+Chicago,2,90,brownfield,relaxed,0->0->0,67371
+Chicago,2,90,brownfield,relaxed,1->1->1,38821
+Chicago,2,90,brownfield,relaxed,1->0->0,6096
+Chicago,2,90,brownfield,relaxed,1->1->0,5591
+Chicago,2,90,brownfield,relaxed,0->1->1,2422
+Chicago,2,90,brownfield,relaxed,0->0->1,1643
+Chicago,2,90,brownfield,relaxed,0->1->0,587
+Chicago,2,90,brownfield,relaxed,1->0->1,334
+Chicago,3,0,newbuild,strict,0->0->0,119076
+Chicago,3,0,newbuild,strict,1->0->0,1490
+Chicago,3,0,newbuild,strict,1->1->1,982
+Chicago,3,0,newbuild,strict,1->1->0,685
+Chicago,3,0,newbuild,strict,0->1->0,76
+Chicago,3,0,newbuild,strict,0->1->1,73
+Chicago,3,0,newbuild,strict,0->0->1,51
+Chicago,3,0,newbuild,strict,1->0->1,24
+Chicago,3,0,newbuild,baseline,0->0->0,116303
+Chicago,3,0,newbuild,baseline,1->1->1,2435
+Chicago,3,0,newbuild,baseline,1->0->0,1929
+Chicago,3,0,newbuild,baseline,1->1->0,1135
+Chicago,3,0,newbuild,baseline,0->1->1,228
+Chicago,3,0,newbuild,baseline,0->0->1,190
+Chicago,3,0,newbuild,baseline,0->1->0,169
+Chicago,3,0,newbuild,baseline,1->0->1,68
+Chicago,3,0,newbuild,relaxed,0->0->0,111856
+Chicago,3,0,newbuild,relaxed,1->1->1,4969
+Chicago,3,0,newbuild,relaxed,1->0->0,2516
+Chicago,3,0,newbuild,relaxed,1->1->0,1760
+Chicago,3,0,newbuild,relaxed,0->1->1,499
+Chicago,3,0,newbuild,relaxed,0->0->1,443
+Chicago,3,0,newbuild,relaxed,0->1->0,283
+Chicago,3,0,newbuild,relaxed,1->0->1,131
+Chicago,3,0,brownfield,strict,0->0->0,102405
+Chicago,3,0,brownfield,strict,1->1->1,8665
+Chicago,3,0,brownfield,strict,1->0->0,4925
+Chicago,3,0,brownfield,strict,1->1->0,3306
+Chicago,3,0,brownfield,strict,0->0->1,1129
+Chicago,3,0,brownfield,strict,0->1->1,1018
+Chicago,3,0,brownfield,strict,0->1->0,660
+Chicago,3,0,brownfield,strict,1->0->1,349
+Chicago,3,0,brownfield,baseline,0->0->0,79064
+Chicago,3,0,brownfield,baseline,1->1->1,27075
+Chicago,3,0,brownfield,baseline,1->0->0,5631
+Chicago,3,0,brownfield,baseline,1->1->0,5039
+Chicago,3,0,brownfield,baseline,0->1->1,2467
+Chicago,3,0,brownfield,baseline,0->0->1,1904
+Chicago,3,0,brownfield,baseline,0->1->0,731
+Chicago,3,0,brownfield,baseline,1->0->1,546
+Chicago,3,0,brownfield,relaxed,0->0->0,67837
+Chicago,3,0,brownfield,relaxed,1->1->1,38310
+Chicago,3,0,brownfield,relaxed,1->0->0,5915
+Chicago,3,0,brownfield,relaxed,1->1->0,5605
+Chicago,3,0,brownfield,relaxed,0->1->1,2287
+Chicago,3,0,brownfield,relaxed,0->0->1,1703
+Chicago,3,0,brownfield,relaxed,0->1->0,481
+Chicago,3,0,brownfield,relaxed,1->0->1,319
+Chicago,3,45,newbuild,strict,0->0->0,119213
+Chicago,3,45,newbuild,strict,1->0->0,1490
+Chicago,3,45,newbuild,strict,1->1->1,915
+Chicago,3,45,newbuild,strict,1->1->0,662
+Chicago,3,45,newbuild,strict,0->1->0,56
+Chicago,3,45,newbuild,strict,0->1->1,49
+Chicago,3,45,newbuild,strict,0->0->1,40
+Chicago,3,45,newbuild,strict,1->0->1,32
+Chicago,3,45,newbuild,baseline,0->0->0,116351
+Chicago,3,45,newbuild,baseline,1->1->1,2340
+Chicago,3,45,newbuild,baseline,1->0->0,2021
+Chicago,3,45,newbuild,baseline,1->1->0,1081
+Chicago,3,45,newbuild,baseline,0->1->1,248
+Chicago,3,45,newbuild,baseline,0->0->1,190
+Chicago,3,45,newbuild,baseline,0->1->0,150
+Chicago,3,45,newbuild,baseline,1->0->1,76
+Chicago,3,45,newbuild,relaxed,0->0->0,111855
+Chicago,3,45,newbuild,relaxed,1->1->1,4800
+Chicago,3,45,newbuild,relaxed,1->0->0,2832
+Chicago,3,45,newbuild,relaxed,1->1->0,1710
+Chicago,3,45,newbuild,relaxed,0->1->1,469
+Chicago,3,45,newbuild,relaxed,0->0->1,409
+Chicago,3,45,newbuild,relaxed,0->1->0,256
+Chicago,3,45,newbuild,relaxed,1->0->1,126
+Chicago,3,45,brownfield,strict,0->0->0,102658
+Chicago,3,45,brownfield,strict,1->1->1,8103
+Chicago,3,45,brownfield,strict,1->0->0,5222
+Chicago,3,45,brownfield,strict,1->1->0,3274
+Chicago,3,45,brownfield,strict,0->1->1,1080
+Chicago,3,45,brownfield,strict,0->0->1,1063
+Chicago,3,45,brownfield,strict,0->1->0,704
+Chicago,3,45,brownfield,strict,1->0->1,353
+Chicago,3,45,brownfield,baseline,0->0->0,79504
+Chicago,3,45,brownfield,baseline,1->1->1,25895
+Chicago,3,45,brownfield,baseline,1->0->0,6283
+Chicago,3,45,brownfield,baseline,1->1->0,5342
+Chicago,3,45,brownfield,baseline,0->1->1,2466
+Chicago,3,45,brownfield,baseline,0->0->1,1695
+Chicago,3,45,brownfield,baseline,0->1->0,774
+Chicago,3,45,brownfield,baseline,1->0->1,498
+Chicago,3,45,brownfield,relaxed,0->0->0,68508
+Chicago,3,45,brownfield,relaxed,1->1->1,36347
+Chicago,3,45,brownfield,relaxed,1->0->0,6745
+Chicago,3,45,brownfield,relaxed,1->1->0,6165
+Chicago,3,45,brownfield,relaxed,0->1->1,2275
+Chicago,3,45,brownfield,relaxed,0->0->1,1479
+Chicago,3,45,brownfield,relaxed,0->1->0,628
+Chicago,3,45,brownfield,relaxed,1->0->1,310
+Chicago,3,90,newbuild,strict,0->0->0,119098
+Chicago,3,90,newbuild,strict,1->0->0,1421
+Chicago,3,90,newbuild,strict,1->1->1,1016
+Chicago,3,90,newbuild,strict,1->1->0,702
+Chicago,3,90,newbuild,strict,0->1->0,69
+Chicago,3,90,newbuild,strict,0->0->1,60
+Chicago,3,90,newbuild,strict,0->1->1,55
+Chicago,3,90,newbuild,strict,1->0->1,36
+Chicago,3,90,newbuild,baseline,0->0->0,116324
+Chicago,3,90,newbuild,baseline,1->1->1,2458
+Chicago,3,90,newbuild,baseline,1->0->0,1855
+Chicago,3,90,newbuild,baseline,1->1->0,1173
+Chicago,3,90,newbuild,baseline,0->1->1,224
+Chicago,3,90,newbuild,baseline,0->0->1,179
+Chicago,3,90,newbuild,baseline,0->1->0,163
+Chicago,3,90,newbuild,baseline,1->0->1,81
+Chicago,3,90,newbuild,relaxed,0->0->0,111777
+Chicago,3,90,newbuild,relaxed,1->1->1,5002
+Chicago,3,90,newbuild,relaxed,1->0->0,2572
+Chicago,3,90,newbuild,relaxed,1->1->0,1776
+Chicago,3,90,newbuild,relaxed,0->1->1,466
+Chicago,3,90,newbuild,relaxed,0->0->1,425
+Chicago,3,90,newbuild,relaxed,0->1->0,307
+Chicago,3,90,newbuild,relaxed,1->0->1,132
+Chicago,3,90,brownfield,strict,0->0->0,102511
+Chicago,3,90,brownfield,strict,1->1->1,8524
+Chicago,3,90,brownfield,strict,1->0->0,4900
+Chicago,3,90,brownfield,strict,1->1->0,3345
+Chicago,3,90,brownfield,strict,0->0->1,1100
+Chicago,3,90,brownfield,strict,0->1->1,1030
+Chicago,3,90,brownfield,strict,0->1->0,694
+Chicago,3,90,brownfield,strict,1->0->1,353
+Chicago,3,90,brownfield,baseline,0->0->0,79387
+Chicago,3,90,brownfield,baseline,1->1->1,26733
+Chicago,3,90,brownfield,baseline,1->0->0,5483
+Chicago,3,90,brownfield,baseline,1->1->0,5364
+Chicago,3,90,brownfield,baseline,0->1->1,2397
+Chicago,3,90,brownfield,baseline,0->0->1,1861
+Chicago,3,90,brownfield,baseline,0->1->0,725
+Chicago,3,90,brownfield,baseline,1->0->1,507
+Chicago,3,90,brownfield,relaxed,0->0->0,68235
+Chicago,3,90,brownfield,relaxed,1->1->1,37626
+Chicago,3,90,brownfield,relaxed,1->1->0,6071
+Chicago,3,90,brownfield,relaxed,1->0->0,5861
+Chicago,3,90,brownfield,relaxed,0->1->1,2230
+Chicago,3,90,brownfield,relaxed,0->0->1,1612
+Chicago,3,90,brownfield,relaxed,0->1->0,539
+Chicago,3,90,brownfield,relaxed,1->0->1,283
+Phoenix,1,0,newbuild,strict,0->0->0,84230
+Phoenix,1,0,newbuild,strict,1->1->1,29054
+Phoenix,1,0,newbuild,strict,1->0->0,4626
+Phoenix,1,0,newbuild,strict,1->1->0,3731
+Phoenix,1,0,newbuild,strict,0->0->1,531
+Phoenix,1,0,newbuild,strict,0->1->1,521
+Phoenix,1,0,newbuild,strict,1->0->1,229
+Phoenix,1,0,newbuild,strict,0->1->0,199
+Phoenix,1,0,newbuild,baseline,0->0->0,75288
+Phoenix,1,0,newbuild,baseline,1->1->1,38581
+Phoenix,1,0,newbuild,baseline,1->0->0,3999
+Phoenix,1,0,newbuild,baseline,1->1->0,3529
+Phoenix,1,0,newbuild,baseline,0->1->1,728
+Phoenix,1,0,newbuild,baseline,0->0->1,593
+Phoenix,1,0,newbuild,baseline,0->1->0,207
+Phoenix,1,0,newbuild,baseline,1->0->1,196
+Phoenix,1,0,newbuild,relaxed,0->0->0,66967
+Phoenix,1,0,newbuild,relaxed,1->1->1,46812
+Phoenix,1,0,newbuild,relaxed,1->0->0,3551
+Phoenix,1,0,newbuild,relaxed,1->1->0,3161
+Phoenix,1,0,newbuild,relaxed,0->1->1,1115
+Phoenix,1,0,newbuild,relaxed,0->0->1,1016
+Phoenix,1,0,newbuild,relaxed,0->1->0,250
+Phoenix,1,0,newbuild,relaxed,1->0->1,249
+Phoenix,1,0,brownfield,strict,0->0->0,67466
+Phoenix,1,0,brownfield,strict,1->1->1,44105
+Phoenix,1,0,brownfield,strict,1->0->0,4628
+Phoenix,1,0,brownfield,strict,1->1->0,3938
+Phoenix,1,0,brownfield,strict,0->1->1,1179
+Phoenix,1,0,brownfield,strict,0->0->1,1128
+Phoenix,1,0,brownfield,strict,0->1->0,348
+Phoenix,1,0,brownfield,strict,1->0->1,329
+Phoenix,1,0,brownfield,baseline,1->1->1,64486
+Phoenix,1,0,brownfield,baseline,0->0->0,42649
+Phoenix,1,0,brownfield,baseline,1->0->0,4367
+Phoenix,1,0,brownfield,baseline,1->1->0,4025
+Phoenix,1,0,brownfield,baseline,0->1->1,3459
+Phoenix,1,0,brownfield,baseline,0->0->1,2921
+Phoenix,1,0,brownfield,baseline,0->1->0,657
+Phoenix,1,0,brownfield,baseline,1->0->1,557
+Phoenix,1,0,brownfield,relaxed,1->1->1,85898
+Phoenix,1,0,brownfield,relaxed,0->0->0,25586
+Phoenix,1,0,brownfield,relaxed,1->1->0,3566
+Phoenix,1,0,brownfield,relaxed,1->0->0,3333
+Phoenix,1,0,brownfield,relaxed,0->1->1,2594
+Phoenix,1,0,brownfield,relaxed,0->0->1,1606
+Phoenix,1,0,brownfield,relaxed,0->1->0,280
+Phoenix,1,0,brownfield,relaxed,1->0->1,258
+Phoenix,1,45,newbuild,strict,0->0->0,84355
+Phoenix,1,45,newbuild,strict,1->1->1,28890
+Phoenix,1,45,newbuild,strict,1->0->0,4647
+Phoenix,1,45,newbuild,strict,1->1->0,3811
+Phoenix,1,45,newbuild,strict,0->1->1,528
+Phoenix,1,45,newbuild,strict,0->0->1,475
+Phoenix,1,45,newbuild,strict,1->0->1,223
+Phoenix,1,45,newbuild,strict,0->1->0,192
+Phoenix,1,45,newbuild,baseline,0->0->0,75220
+Phoenix,1,45,newbuild,baseline,1->1->1,38564
+Phoenix,1,45,newbuild,baseline,1->0->0,4024
+Phoenix,1,45,newbuild,baseline,1->1->0,3653
+Phoenix,1,45,newbuild,baseline,0->1->1,729
+Phoenix,1,45,newbuild,baseline,0->0->1,573
+Phoenix,1,45,newbuild,baseline,0->1->0,184
+Phoenix,1,45,newbuild,baseline,1->0->1,174
+Phoenix,1,45,newbuild,relaxed,0->0->0,66913
+Phoenix,1,45,newbuild,relaxed,1->1->1,46763
+Phoenix,1,45,newbuild,relaxed,1->0->0,3687
+Phoenix,1,45,newbuild,relaxed,1->1->0,3277
+Phoenix,1,45,newbuild,relaxed,0->1->1,1053
+Phoenix,1,45,newbuild,relaxed,0->0->1,991
+Phoenix,1,45,newbuild,relaxed,1->0->1,220
+Phoenix,1,45,newbuild,relaxed,0->1->0,217
+Phoenix,1,45,brownfield,strict,0->0->0,67451
+Phoenix,1,45,brownfield,strict,1->1->1,44034
+Phoenix,1,45,brownfield,strict,1->0->0,4751
+Phoenix,1,45,brownfield,strict,1->1->0,4056
+Phoenix,1,45,brownfield,strict,0->1->1,1117
+Phoenix,1,45,brownfield,strict,0->0->1,1086
+Phoenix,1,45,brownfield,strict,0->1->0,321
+Phoenix,1,45,brownfield,strict,1->0->1,305
+Phoenix,1,45,brownfield,baseline,1->1->1,64320
+Phoenix,1,45,brownfield,baseline,0->0->0,42915
+Phoenix,1,45,brownfield,baseline,1->0->0,4390
+Phoenix,1,45,brownfield,baseline,1->1->0,4254
+Phoenix,1,45,brownfield,baseline,0->1->1,3289
+Phoenix,1,45,brownfield,baseline,0->0->1,2866
+Phoenix,1,45,brownfield,baseline,0->1->0,567
+Phoenix,1,45,brownfield,baseline,1->0->1,520
+Phoenix,1,45,brownfield,relaxed,1->1->1,85313
+Phoenix,1,45,brownfield,relaxed,0->0->0,25666
+Phoenix,1,45,brownfield,relaxed,1->1->0,3969
+Phoenix,1,45,brownfield,relaxed,1->0->0,3578
+Phoenix,1,45,brownfield,relaxed,0->1->1,2500
+Phoenix,1,45,brownfield,relaxed,0->0->1,1592
+Phoenix,1,45,brownfield,relaxed,0->1->0,289
+Phoenix,1,45,brownfield,relaxed,1->0->1,214
+Phoenix,2,0,newbuild,strict,0->0->0,84354
+Phoenix,2,0,newbuild,strict,1->1->1,28299
+Phoenix,2,0,newbuild,strict,1->0->0,4758
+Phoenix,2,0,newbuild,strict,1->1->0,3936
+Phoenix,2,0,newbuild,strict,0->1->1,613
+Phoenix,2,0,newbuild,strict,0->0->1,467
+Phoenix,2,0,newbuild,strict,1->0->1,241
+Phoenix,2,0,newbuild,strict,0->1->0,197
+Phoenix,2,0,newbuild,baseline,0->0->0,75319
+Phoenix,2,0,newbuild,baseline,1->1->1,37826
+Phoenix,2,0,newbuild,baseline,1->0->0,4274
+Phoenix,2,0,newbuild,baseline,1->1->0,3568
+Phoenix,2,0,newbuild,baseline,0->1->1,818
+Phoenix,2,0,newbuild,baseline,0->0->1,578
+Phoenix,2,0,newbuild,baseline,0->1->0,243
+Phoenix,2,0,newbuild,baseline,1->0->1,239
+Phoenix,2,0,newbuild,relaxed,0->0->0,66969
+Phoenix,2,0,newbuild,relaxed,1->1->1,46077
+Phoenix,2,0,newbuild,relaxed,1->0->0,3915
+Phoenix,2,0,newbuild,relaxed,1->1->0,3264
+Phoenix,2,0,newbuild,relaxed,0->1->1,1177
+Phoenix,2,0,newbuild,relaxed,0->0->1,991
+Phoenix,2,0,newbuild,relaxed,0->1->0,240
+Phoenix,2,0,newbuild,relaxed,1->0->1,232
+Phoenix,2,0,brownfield,strict,0->0->0,67334
+Phoenix,2,0,brownfield,strict,1->1->1,43471
+Phoenix,2,0,brownfield,strict,1->0->0,4887
+Phoenix,2,0,brownfield,strict,1->1->0,3997
+Phoenix,2,0,brownfield,strict,0->1->1,1274
+Phoenix,2,0,brownfield,strict,0->0->1,1146
+Phoenix,2,0,brownfield,strict,0->1->0,381
+Phoenix,2,0,brownfield,strict,1->0->1,375
+Phoenix,2,0,brownfield,baseline,1->1->1,63952
+Phoenix,2,0,brownfield,baseline,0->0->0,42440
+Phoenix,2,0,brownfield,baseline,1->0->0,4650
+Phoenix,2,0,brownfield,baseline,1->1->0,4155
+Phoenix,2,0,brownfield,baseline,0->1->1,3547
+Phoenix,2,0,brownfield,baseline,0->0->1,2891
+Phoenix,2,0,brownfield,baseline,0->1->0,665
+Phoenix,2,0,brownfield,baseline,1->0->1,565
+Phoenix,2,0,brownfield,relaxed,1->1->1,85120
+Phoenix,2,0,brownfield,relaxed,0->0->0,25566
+Phoenix,2,0,brownfield,relaxed,1->1->0,3776
+Phoenix,2,0,brownfield,relaxed,1->0->0,3731
+Phoenix,2,0,brownfield,relaxed,0->1->1,2578
+Phoenix,2,0,brownfield,relaxed,0->0->1,1567
+Phoenix,2,0,brownfield,relaxed,0->1->0,282
+Phoenix,2,0,brownfield,relaxed,1->0->1,245
+Phoenix,2,45,newbuild,strict,0->0->0,84731
+Phoenix,2,45,newbuild,strict,1->1->1,27792
+Phoenix,2,45,newbuild,strict,1->0->0,4973
+Phoenix,2,45,newbuild,strict,1->1->0,3899
+Phoenix,2,45,newbuild,strict,0->1->1,560
+Phoenix,2,45,newbuild,strict,0->0->1,495
+Phoenix,2,45,newbuild,strict,1->0->1,221
+Phoenix,2,45,newbuild,strict,0->1->0,194
+Phoenix,2,45,newbuild,baseline,0->0->0,75526
+Phoenix,2,45,newbuild,baseline,1->1->1,37504
+Phoenix,2,45,newbuild,baseline,1->0->0,4426
+Phoenix,2,45,newbuild,baseline,1->1->0,3620
+Phoenix,2,45,newbuild,baseline,0->1->1,775
+Phoenix,2,45,newbuild,baseline,0->0->1,608
+Phoenix,2,45,newbuild,baseline,0->1->0,205
+Phoenix,2,45,newbuild,baseline,1->0->1,201
+Phoenix,2,45,newbuild,relaxed,0->0->0,67127
+Phoenix,2,45,newbuild,relaxed,1->1->1,45684
+Phoenix,2,45,newbuild,relaxed,1->0->0,4050
+Phoenix,2,45,newbuild,relaxed,1->1->0,3287
+Phoenix,2,45,newbuild,relaxed,0->1->1,1179
+Phoenix,2,45,newbuild,relaxed,0->0->1,1034
+Phoenix,2,45,newbuild,relaxed,1->0->1,255
+Phoenix,2,45,newbuild,relaxed,0->1->0,249
+Phoenix,2,45,brownfield,strict,0->0->0,67768
+Phoenix,2,45,brownfield,strict,1->1->1,42779
+Phoenix,2,45,brownfield,strict,1->0->0,5151
+Phoenix,2,45,brownfield,strict,1->1->0,4190
+Phoenix,2,45,brownfield,strict,0->1->1,1200
+Phoenix,2,45,brownfield,strict,0->0->1,1072
+Phoenix,2,45,brownfield,strict,0->1->0,380
+Phoenix,2,45,brownfield,strict,1->0->1,325
+Phoenix,2,45,brownfield,baseline,1->1->1,63209
+Phoenix,2,45,brownfield,baseline,0->0->0,42897
+Phoenix,2,45,brownfield,baseline,1->0->0,4888
+Phoenix,2,45,brownfield,baseline,1->1->0,4400
+Phoenix,2,45,brownfield,baseline,0->1->1,3504
+Phoenix,2,45,brownfield,baseline,0->0->1,2848
+Phoenix,2,45,brownfield,baseline,0->1->0,587
+Phoenix,2,45,brownfield,baseline,1->0->1,532
+Phoenix,2,45,brownfield,relaxed,1->1->1,84141
+Phoenix,2,45,brownfield,relaxed,0->0->0,25931
+Phoenix,2,45,brownfield,relaxed,1->1->0,4070
+Phoenix,2,45,brownfield,relaxed,1->0->0,4047
+Phoenix,2,45,brownfield,relaxed,0->1->1,2525
+Phoenix,2,45,brownfield,relaxed,0->0->1,1598
+Phoenix,2,45,brownfield,relaxed,0->1->0,303
+Phoenix,2,45,brownfield,relaxed,1->0->1,250
+Phoenix,2,90,newbuild,strict,0->0->0,84374
+Phoenix,2,90,newbuild,strict,1->1->1,28454
+Phoenix,2,90,newbuild,strict,1->0->0,4811
+Phoenix,2,90,newbuild,strict,1->1->0,3732
+Phoenix,2,90,newbuild,strict,0->1->1,571
+Phoenix,2,90,newbuild,strict,0->0->1,467
+Phoenix,2,90,newbuild,strict,1->0->1,263
+Phoenix,2,90,newbuild,strict,0->1->0,193
+Phoenix,2,90,newbuild,baseline,0->0->0,75286
+Phoenix,2,90,newbuild,baseline,1->1->1,37928
+Phoenix,2,90,newbuild,baseline,1->0->0,4264
+Phoenix,2,90,newbuild,baseline,1->1->0,3578
+Phoenix,2,90,newbuild,baseline,0->1->1,742
+Phoenix,2,90,newbuild,baseline,0->0->1,601
+Phoenix,2,90,newbuild,baseline,1->0->1,233
+Phoenix,2,90,newbuild,baseline,0->1->0,233
+Phoenix,2,90,newbuild,relaxed,0->0->0,66975
+Phoenix,2,90,newbuild,relaxed,1->1->1,46091
+Phoenix,2,90,newbuild,relaxed,1->0->0,3879
+Phoenix,2,90,newbuild,relaxed,1->1->0,3136
+Phoenix,2,90,newbuild,relaxed,0->1->1,1229
+Phoenix,2,90,newbuild,relaxed,0->0->1,1004
+Phoenix,2,90,newbuild,relaxed,1->0->1,293
+Phoenix,2,90,newbuild,relaxed,0->1->0,258
+Phoenix,2,90,brownfield,strict,0->0->0,67433
+Phoenix,2,90,brownfield,strict,1->1->1,43498
+Phoenix,2,90,brownfield,strict,1->0->0,4917
+Phoenix,2,90,brownfield,strict,1->1->0,3956
+Phoenix,2,90,brownfield,strict,0->1->1,1192
+Phoenix,2,90,brownfield,strict,0->0->1,1115
+Phoenix,2,90,brownfield,strict,0->1->0,398
+Phoenix,2,90,brownfield,strict,1->0->1,356
+Phoenix,2,90,brownfield,baseline,1->1->1,63974
+Phoenix,2,90,brownfield,baseline,0->0->0,42439
+Phoenix,2,90,brownfield,baseline,1->0->0,4728
+Phoenix,2,90,brownfield,baseline,1->1->0,4205
+Phoenix,2,90,brownfield,baseline,0->1->1,3442
+Phoenix,2,90,brownfield,baseline,0->0->1,2879
+Phoenix,2,90,brownfield,baseline,0->1->0,643
+Phoenix,2,90,brownfield,baseline,1->0->1,555
+Phoenix,2,90,brownfield,relaxed,1->1->1,85231
+Phoenix,2,90,brownfield,relaxed,0->0->0,25394
+Phoenix,2,90,brownfield,relaxed,1->0->0,3710
+Phoenix,2,90,brownfield,relaxed,1->1->0,3632
+Phoenix,2,90,brownfield,relaxed,0->1->1,2650
+Phoenix,2,90,brownfield,relaxed,0->0->1,1683
+Phoenix,2,90,brownfield,relaxed,0->1->0,307
+Phoenix,2,90,brownfield,relaxed,1->0->1,258
+Phoenix,3,0,newbuild,strict,0->0->0,84919
+Phoenix,3,0,newbuild,strict,1->1->1,27444
+Phoenix,3,0,newbuild,strict,1->0->0,4629
+Phoenix,3,0,newbuild,strict,1->1->0,3935
+Phoenix,3,0,newbuild,strict,0->1->1,597
+Phoenix,3,0,newbuild,strict,0->0->1,490
+Phoenix,3,0,newbuild,strict,1->0->1,232
+Phoenix,3,0,newbuild,strict,0->1->0,211
+Phoenix,3,0,newbuild,baseline,0->0->0,75928
+Phoenix,3,0,newbuild,baseline,1->1->1,36799
+Phoenix,3,0,newbuild,baseline,1->0->0,4144
+Phoenix,3,0,newbuild,baseline,1->1->0,3718
+Phoenix,3,0,newbuild,baseline,0->1->1,771
+Phoenix,3,0,newbuild,baseline,0->0->1,655
+Phoenix,3,0,newbuild,baseline,1->0->1,234
+Phoenix,3,0,newbuild,baseline,0->1->0,208
+Phoenix,3,0,newbuild,relaxed,0->0->0,67423
+Phoenix,3,0,newbuild,relaxed,1->1->1,44886
+Phoenix,3,0,newbuild,relaxed,1->0->0,3897
+Phoenix,3,0,newbuild,relaxed,1->1->0,3427
+Phoenix,3,0,newbuild,relaxed,0->1->1,1182
+Phoenix,3,0,newbuild,relaxed,0->0->1,1089
+Phoenix,3,0,newbuild,relaxed,1->0->1,300
+Phoenix,3,0,newbuild,relaxed,0->1->0,253
+Phoenix,3,0,brownfield,strict,0->0->0,67663
+Phoenix,3,0,brownfield,strict,1->1->1,42568
+Phoenix,3,0,brownfield,strict,1->0->0,4933
+Phoenix,3,0,brownfield,strict,1->1->0,4054
+Phoenix,3,0,brownfield,strict,0->1->1,1305
+Phoenix,3,0,brownfield,strict,0->0->1,1196
+Phoenix,3,0,brownfield,strict,0->1->0,393
+Phoenix,3,0,brownfield,strict,1->0->1,345
+Phoenix,3,0,brownfield,baseline,1->1->1,63327
+Phoenix,3,0,brownfield,baseline,0->0->0,42627
+Phoenix,3,0,brownfield,baseline,1->0->0,4665
+Phoenix,3,0,brownfield,baseline,1->1->0,4352
+Phoenix,3,0,brownfield,baseline,0->1->1,3417
+Phoenix,3,0,brownfield,baseline,0->0->1,2868
+Phoenix,3,0,brownfield,baseline,0->1->0,676
+Phoenix,3,0,brownfield,baseline,1->0->1,525
+Phoenix,3,0,brownfield,relaxed,1->1->1,84054
+Phoenix,3,0,brownfield,relaxed,0->0->0,25855
+Phoenix,3,0,brownfield,relaxed,1->1->0,4081
+Phoenix,3,0,brownfield,relaxed,1->0->0,3897
+Phoenix,3,0,brownfield,relaxed,0->1->1,2402
+Phoenix,3,0,brownfield,relaxed,0->0->1,1587
+Phoenix,3,0,brownfield,relaxed,0->1->0,313
+Phoenix,3,0,brownfield,relaxed,1->0->1,268
+Phoenix,3,45,newbuild,strict,0->0->0,85130
+Phoenix,3,45,newbuild,strict,1->1->1,26614
+Phoenix,3,45,newbuild,strict,1->0->0,5155
+Phoenix,3,45,newbuild,strict,1->1->0,3994
+Phoenix,3,45,newbuild,strict,0->1->1,592
+Phoenix,3,45,newbuild,strict,0->0->1,509
+Phoenix,3,45,newbuild,strict,1->0->1,235
+Phoenix,3,45,newbuild,strict,0->1->0,228
+Phoenix,3,45,newbuild,baseline,0->0->0,75934
+Phoenix,3,45,newbuild,baseline,1->1->1,36136
+Phoenix,3,45,newbuild,baseline,1->0->0,4627
+Phoenix,3,45,newbuild,baseline,1->1->0,3770
+Phoenix,3,45,newbuild,baseline,0->1->1,839
+Phoenix,3,45,newbuild,baseline,0->0->1,671
+Phoenix,3,45,newbuild,baseline,0->1->0,252
+Phoenix,3,45,newbuild,baseline,1->0->1,228
+Phoenix,3,45,newbuild,relaxed,0->0->0,67503
+Phoenix,3,45,newbuild,relaxed,1->1->1,44250
+Phoenix,3,45,newbuild,relaxed,1->0->0,4307
+Phoenix,3,45,newbuild,relaxed,1->1->0,3463
+Phoenix,3,45,newbuild,relaxed,0->1->1,1259
+Phoenix,3,45,newbuild,relaxed,0->0->1,1108
+Phoenix,3,45,newbuild,relaxed,1->0->1,309
+Phoenix,3,45,newbuild,relaxed,0->1->0,258
+Phoenix,3,45,brownfield,strict,0->0->0,67986
+Phoenix,3,45,brownfield,strict,1->1->1,41536
+Phoenix,3,45,brownfield,strict,1->0->0,5379
+Phoenix,3,45,brownfield,strict,1->1->0,4320
+Phoenix,3,45,brownfield,strict,0->1->1,1260
+Phoenix,3,45,brownfield,strict,0->0->1,1163
+Phoenix,3,45,brownfield,strict,0->1->0,432
+Phoenix,3,45,brownfield,strict,1->0->1,381
+Phoenix,3,45,brownfield,baseline,1->1->1,62165
+Phoenix,3,45,brownfield,baseline,0->0->0,42635
+Phoenix,3,45,brownfield,baseline,1->0->0,5182
+Phoenix,3,45,brownfield,baseline,1->1->0,4593
+Phoenix,3,45,brownfield,baseline,0->1->1,3641
+Phoenix,3,45,brownfield,baseline,0->0->1,2885
+Phoenix,3,45,brownfield,baseline,0->1->0,753
+Phoenix,3,45,brownfield,baseline,1->0->1,603
+Phoenix,3,45,brownfield,relaxed,1->1->1,82913
+Phoenix,3,45,brownfield,relaxed,0->0->0,26019
+Phoenix,3,45,brownfield,relaxed,1->1->0,4441
+Phoenix,3,45,brownfield,relaxed,1->0->0,4321
+Phoenix,3,45,brownfield,relaxed,0->1->1,2607
+Phoenix,3,45,brownfield,relaxed,0->0->1,1517
+Phoenix,3,45,brownfield,relaxed,0->1->0,325
+Phoenix,3,45,brownfield,relaxed,1->0->1,314
+Phoenix,3,90,newbuild,strict,0->0->0,85122
+Phoenix,3,90,newbuild,strict,1->1->1,27546
+Phoenix,3,90,newbuild,strict,1->0->0,4508
+Phoenix,3,90,newbuild,strict,1->1->0,3852
+Phoenix,3,90,newbuild,strict,0->1->1,529
+Phoenix,3,90,newbuild,strict,0->0->1,464
+Phoenix,3,90,newbuild,strict,1->0->1,227
+Phoenix,3,90,newbuild,strict,0->1->0,209
+Phoenix,3,90,newbuild,baseline,0->0->0,75942
+Phoenix,3,90,newbuild,baseline,1->1->1,36806
+Phoenix,3,90,newbuild,baseline,1->0->0,4052
+Phoenix,3,90,newbuild,baseline,1->1->0,3733
+Phoenix,3,90,newbuild,baseline,0->1->1,779
+Phoenix,3,90,newbuild,baseline,0->0->1,685
+Phoenix,3,90,newbuild,baseline,1->0->1,243
+Phoenix,3,90,newbuild,baseline,0->1->0,217
+Phoenix,3,90,newbuild,relaxed,0->0->0,67614
+Phoenix,3,90,newbuild,relaxed,1->1->1,44854
+Phoenix,3,90,newbuild,relaxed,1->0->0,3700
+Phoenix,3,90,newbuild,relaxed,1->1->0,3413
+Phoenix,3,90,newbuild,relaxed,0->1->1,1256
+Phoenix,3,90,newbuild,relaxed,0->0->1,1064
+Phoenix,3,90,newbuild,relaxed,0->1->0,286
+Phoenix,3,90,newbuild,relaxed,1->0->1,270
+Phoenix,3,90,brownfield,strict,0->0->0,67984
+Phoenix,3,90,brownfield,strict,1->1->1,42461
+Phoenix,3,90,brownfield,strict,1->0->0,4729
+Phoenix,3,90,brownfield,strict,1->1->0,4264
+Phoenix,3,90,brownfield,strict,0->1->1,1211
+Phoenix,3,90,brownfield,strict,0->0->1,1118
+Phoenix,3,90,brownfield,strict,0->1->0,365
+Phoenix,3,90,brownfield,strict,1->0->1,325
+Phoenix,3,90,brownfield,baseline,1->1->1,63286
+Phoenix,3,90,brownfield,baseline,0->0->0,42718
+Phoenix,3,90,brownfield,baseline,1->0->0,4547
+Phoenix,3,90,brownfield,baseline,1->1->0,4481
+Phoenix,3,90,brownfield,baseline,0->1->1,3224
+Phoenix,3,90,brownfield,baseline,0->0->1,2950
+Phoenix,3,90,brownfield,baseline,0->1->0,669
+Phoenix,3,90,brownfield,baseline,1->0->1,582
+Phoenix,3,90,brownfield,relaxed,1->1->1,84160
+Phoenix,3,90,brownfield,relaxed,0->0->0,25913
+Phoenix,3,90,brownfield,relaxed,1->1->0,4127
+Phoenix,3,90,brownfield,relaxed,1->0->0,3546
+Phoenix,3,90,brownfield,relaxed,0->1->1,2478
+Phoenix,3,90,brownfield,relaxed,0->0->1,1653
+Phoenix,3,90,brownfield,relaxed,0->1->0,296
+Phoenix,3,90,brownfield,relaxed,1->0->1,284
+Atlanta,1,0,newbuild,strict,0->0->0,120156
+Atlanta,1,0,newbuild,strict,1->0->0,1397
+Atlanta,1,0,newbuild,strict,1->1->1,592
+Atlanta,1,0,newbuild,strict,1->1->0,573
+Atlanta,1,0,newbuild,strict,0->1->0,164
+Atlanta,1,0,newbuild,strict,0->1->1,104
+Atlanta,1,0,newbuild,strict,0->0->1,96
+Atlanta,1,0,newbuild,strict,1->0->1,39
+Atlanta,1,0,newbuild,baseline,0->0->0,94990
+Atlanta,1,0,newbuild,baseline,1->1->1,14163
+Atlanta,1,0,newbuild,baseline,1->0->0,5139
+Atlanta,1,0,newbuild,baseline,1->1->0,3596
+Atlanta,1,0,newbuild,baseline,0->1->1,2207
+Atlanta,1,0,newbuild,baseline,0->0->1,1755
+Atlanta,1,0,newbuild,baseline,0->1->0,787
+Atlanta,1,0,newbuild,baseline,1->0->1,484
+Atlanta,1,0,newbuild,relaxed,0->0->0,74685
+Atlanta,1,0,newbuild,relaxed,1->1->1,31972
+Atlanta,1,0,newbuild,relaxed,1->0->0,5792
+Atlanta,1,0,newbuild,relaxed,1->1->0,4223
+Atlanta,1,0,newbuild,relaxed,0->1->1,2778
+Atlanta,1,0,newbuild,relaxed,0->0->1,2372
+Atlanta,1,0,newbuild,relaxed,1->0->1,676
+Atlanta,1,0,newbuild,relaxed,0->1->0,623
+Atlanta,1,0,brownfield,strict,0->0->0,103765
+Atlanta,1,0,brownfield,strict,1->1->1,8349
+Atlanta,1,0,brownfield,strict,1->0->0,4439
+Atlanta,1,0,brownfield,strict,1->1->0,2779
+Atlanta,1,0,brownfield,strict,0->1->1,1357
+Atlanta,1,0,brownfield,strict,0->0->1,1313
+Atlanta,1,0,brownfield,strict,0->1->0,711
+Atlanta,1,0,brownfield,strict,1->0->1,408
+Atlanta,1,0,brownfield,baseline,1->1->1,61890
+Atlanta,1,0,brownfield,baseline,0->0->0,37507
+Atlanta,1,0,brownfield,baseline,1->0->0,7138
+Atlanta,1,0,brownfield,baseline,1->1->0,6556
+Atlanta,1,0,brownfield,baseline,0->1->1,4882
+Atlanta,1,0,brownfield,baseline,0->0->1,3475
+Atlanta,1,0,brownfield,baseline,0->1->0,865
+Atlanta,1,0,brownfield,baseline,1->0->1,808
+Atlanta,1,0,brownfield,relaxed,1->1->1,84454
+Atlanta,1,0,brownfield,relaxed,0->0->0,21407
+Atlanta,1,0,brownfield,relaxed,1->0->0,6145
+Atlanta,1,0,brownfield,relaxed,1->1->0,6018
+Atlanta,1,0,brownfield,relaxed,0->1->1,2555
+Atlanta,1,0,brownfield,relaxed,0->0->1,1769
+Atlanta,1,0,brownfield,relaxed,1->0->1,466
+Atlanta,1,0,brownfield,relaxed,0->1->0,307
+Atlanta,1,45,newbuild,strict,0->0->0,120139
+Atlanta,1,45,newbuild,strict,1->0->0,1405
+Atlanta,1,45,newbuild,strict,1->1->1,577
+Atlanta,1,45,newbuild,strict,1->1->0,573
+Atlanta,1,45,newbuild,strict,0->1->0,171
+Atlanta,1,45,newbuild,strict,0->0->1,109
+Atlanta,1,45,newbuild,strict,0->1->1,99
+Atlanta,1,45,newbuild,strict,1->0->1,48
+Atlanta,1,45,newbuild,baseline,0->0->0,94872
+Atlanta,1,45,newbuild,baseline,1->1->1,14248
+Atlanta,1,45,newbuild,baseline,1->0->0,5224
+Atlanta,1,45,newbuild,baseline,1->1->0,3598
+Atlanta,1,45,newbuild,baseline,0->1->1,2202
+Atlanta,1,45,newbuild,baseline,0->0->1,1694
+Atlanta,1,45,newbuild,baseline,0->1->0,781
+Atlanta,1,45,newbuild,baseline,1->0->1,502
+Atlanta,1,45,newbuild,relaxed,0->0->0,74739
+Atlanta,1,45,newbuild,relaxed,1->1->1,31928
+Atlanta,1,45,newbuild,relaxed,1->0->0,5836
+Atlanta,1,45,newbuild,relaxed,1->1->0,4382
+Atlanta,1,45,newbuild,relaxed,0->1->1,2612
+Atlanta,1,45,newbuild,relaxed,0->0->1,2306
+Atlanta,1,45,newbuild,relaxed,1->0->1,699
+Atlanta,1,45,newbuild,relaxed,0->1->0,619
+Atlanta,1,45,brownfield,strict,0->0->0,103767
+Atlanta,1,45,brownfield,strict,1->1->1,8220
+Atlanta,1,45,brownfield,strict,1->0->0,4452
+Atlanta,1,45,brownfield,strict,1->1->0,2906
+Atlanta,1,45,brownfield,strict,0->1->1,1367
+Atlanta,1,45,brownfield,strict,0->0->1,1316
+Atlanta,1,45,brownfield,strict,0->1->0,721
+Atlanta,1,45,brownfield,strict,1->0->1,372
+Atlanta,1,45,brownfield,baseline,1->1->1,61626
+Atlanta,1,45,brownfield,baseline,0->0->0,37286
+Atlanta,1,45,brownfield,baseline,1->0->0,7265
+Atlanta,1,45,brownfield,baseline,1->1->0,6859
+Atlanta,1,45,brownfield,baseline,0->1->1,4900
+Atlanta,1,45,brownfield,baseline,0->0->1,3418
+Atlanta,1,45,brownfield,baseline,0->1->0,888
+Atlanta,1,45,brownfield,baseline,1->0->1,879
+Atlanta,1,45,brownfield,relaxed,1->1->1,84141
+Atlanta,1,45,brownfield,relaxed,0->0->0,21235
+Atlanta,1,45,brownfield,relaxed,1->1->0,6426
+Atlanta,1,45,brownfield,relaxed,1->0->0,6183
+Atlanta,1,45,brownfield,relaxed,0->1->1,2528
+Atlanta,1,45,brownfield,relaxed,0->0->1,1755
+Atlanta,1,45,brownfield,relaxed,1->0->1,510
+Atlanta,1,45,brownfield,relaxed,0->1->0,343
+Atlanta,2,0,newbuild,strict,0->0->0,119999
+Atlanta,2,0,newbuild,strict,1->0->0,1401
+Atlanta,2,0,newbuild,strict,1->1->0,540
+Atlanta,2,0,newbuild,strict,1->1->1,514
+Atlanta,2,0,newbuild,strict,0->1->0,160
+Atlanta,2,0,newbuild,strict,0->0->1,112
+Atlanta,2,0,newbuild,strict,0->1->1,94
+Atlanta,2,0,newbuild,strict,1->0->1,45
+Atlanta,2,0,newbuild,baseline,0->0->0,94959
+Atlanta,2,0,newbuild,baseline,1->1->1,13617
+Atlanta,2,0,newbuild,baseline,1->0->0,5285
+Atlanta,2,0,newbuild,baseline,1->1->0,3536
+Atlanta,2,0,newbuild,baseline,0->1->1,2320
+Atlanta,2,0,newbuild,baseline,0->0->1,1824
+Atlanta,2,0,newbuild,baseline,0->1->0,804
+Atlanta,2,0,newbuild,baseline,1->0->1,520
+Atlanta,2,0,newbuild,relaxed,0->0->0,74917
+Atlanta,2,0,newbuild,relaxed,1->1->1,30949
+Atlanta,2,0,newbuild,relaxed,1->0->0,5931
+Atlanta,2,0,newbuild,relaxed,1->1->0,4256
+Atlanta,2,0,newbuild,relaxed,0->1->1,2865
+Atlanta,2,0,newbuild,relaxed,0->0->1,2455
+Atlanta,2,0,newbuild,relaxed,1->0->1,766
+Atlanta,2,0,newbuild,relaxed,0->1->0,726
+Atlanta,2,0,brownfield,strict,0->0->0,103817
+Atlanta,2,0,brownfield,strict,1->1->1,7945
+Atlanta,2,0,brownfield,strict,1->0->0,4601
+Atlanta,2,0,brownfield,strict,1->1->0,2791
+Atlanta,2,0,brownfield,strict,0->0->1,1310
+Atlanta,2,0,brownfield,strict,0->1->1,1275
+Atlanta,2,0,brownfield,strict,0->1->0,748
+Atlanta,2,0,brownfield,strict,1->0->1,378
+Atlanta,2,0,brownfield,baseline,1->1->1,60748
+Atlanta,2,0,brownfield,baseline,0->0->0,37557
+Atlanta,2,0,brownfield,baseline,1->0->0,7403
+Atlanta,2,0,brownfield,baseline,1->1->0,6855
+Atlanta,2,0,brownfield,baseline,0->1->1,4999
+Atlanta,2,0,brownfield,baseline,0->0->1,3450
+Atlanta,2,0,brownfield,baseline,1->0->1,934
+Atlanta,2,0,brownfield,baseline,0->1->0,919
+Atlanta,2,0,brownfield,relaxed,1->1->1,83287
+Atlanta,2,0,brownfield,relaxed,0->0->0,21640
+Atlanta,2,0,brownfield,relaxed,1->0->0,6491
+Atlanta,2,0,brownfield,relaxed,1->1->0,6155
+Atlanta,2,0,brownfield,relaxed,0->1->1,2632
+Atlanta,2,0,brownfield,relaxed,0->0->1,1770
+Atlanta,2,0,brownfield,relaxed,1->0->1,552
+Atlanta,2,0,brownfield,relaxed,0->1->0,338
+Atlanta,2,45,newbuild,strict,0->0->0,120091
+Atlanta,2,45,newbuild,strict,1->0->0,1349
+Atlanta,2,45,newbuild,strict,1->1->0,530
+Atlanta,2,45,newbuild,strict,1->1->1,507
+Atlanta,2,45,newbuild,strict,0->1->0,137
+Atlanta,2,45,newbuild,strict,0->0->1,110
+Atlanta,2,45,newbuild,strict,0->1->1,99
+Atlanta,2,45,newbuild,strict,1->0->1,42
+Atlanta,2,45,newbuild,baseline,0->0->0,95011
+Atlanta,2,45,newbuild,baseline,1->1->1,13584
+Atlanta,2,45,newbuild,baseline,1->0->0,5472
+Atlanta,2,45,newbuild,baseline,1->1->0,3605
+Atlanta,2,45,newbuild,baseline,0->1->1,2222
+Atlanta,2,45,newbuild,baseline,0->0->1,1726
+Atlanta,2,45,newbuild,baseline,0->1->0,715
+Atlanta,2,45,newbuild,baseline,1->0->1,530
+Atlanta,2,45,newbuild,relaxed,0->0->0,74979
+Atlanta,2,45,newbuild,relaxed,1->1->1,30822
+Atlanta,2,45,newbuild,relaxed,1->0->0,6250
+Atlanta,2,45,newbuild,relaxed,1->1->0,4364
+Atlanta,2,45,newbuild,relaxed,0->1->1,2737
+Atlanta,2,45,newbuild,relaxed,0->0->1,2341
+Atlanta,2,45,newbuild,relaxed,0->1->0,705
+Atlanta,2,45,newbuild,relaxed,1->0->1,667
+Atlanta,2,45,brownfield,strict,0->0->0,103820
+Atlanta,2,45,brownfield,strict,1->1->1,7628
+Atlanta,2,45,brownfield,strict,1->0->0,4673
+Atlanta,2,45,brownfield,strict,1->1->0,2920
+Atlanta,2,45,brownfield,strict,0->1->1,1361
+Atlanta,2,45,brownfield,strict,0->0->1,1294
+Atlanta,2,45,brownfield,strict,0->1->0,777
+Atlanta,2,45,brownfield,strict,1->0->1,392
+Atlanta,2,45,brownfield,baseline,1->1->1,60291
+Atlanta,2,45,brownfield,baseline,0->0->0,37674
+Atlanta,2,45,brownfield,baseline,1->0->0,7772
+Atlanta,2,45,brownfield,baseline,1->1->0,6992
+Atlanta,2,45,brownfield,baseline,0->1->1,4867
+Atlanta,2,45,brownfield,baseline,0->0->1,3460
+Atlanta,2,45,brownfield,baseline,1->0->1,924
+Atlanta,2,45,brownfield,baseline,0->1->0,885
+Atlanta,2,45,brownfield,relaxed,1->1->1,82655
+Atlanta,2,45,brownfield,relaxed,0->0->0,21712
+Atlanta,2,45,brownfield,relaxed,1->0->0,6815
+Atlanta,2,45,brownfield,relaxed,1->1->0,6388
+Atlanta,2,45,brownfield,relaxed,0->1->1,2658
+Atlanta,2,45,brownfield,relaxed,0->0->1,1781
+Atlanta,2,45,brownfield,relaxed,1->0->1,515
+Atlanta,2,45,brownfield,relaxed,0->1->0,341
+Atlanta,2,90,newbuild,strict,0->0->0,119951
+Atlanta,2,90,newbuild,strict,1->0->0,1433
+Atlanta,2,90,newbuild,strict,1->1->1,539
+Atlanta,2,90,newbuild,strict,1->1->0,534
+Atlanta,2,90,newbuild,strict,0->1->0,178
+Atlanta,2,90,newbuild,strict,0->0->1,100
+Atlanta,2,90,newbuild,strict,0->1->1,94
+Atlanta,2,90,newbuild,strict,1->0->1,36
+Atlanta,2,90,newbuild,baseline,0->0->0,94957
+Atlanta,2,90,newbuild,baseline,1->1->1,13772
+Atlanta,2,90,newbuild,baseline,1->0->0,5340
+Atlanta,2,90,newbuild,baseline,1->1->0,3564
+Atlanta,2,90,newbuild,baseline,0->1->1,2228
+Atlanta,2,90,newbuild,baseline,0->0->1,1726
+Atlanta,2,90,newbuild,baseline,0->1->0,765
+Atlanta,2,90,newbuild,baseline,1->0->1,513
+Atlanta,2,90,newbuild,relaxed,0->0->0,74813
+Atlanta,2,90,newbuild,relaxed,1->1->1,31080
+Atlanta,2,90,newbuild,relaxed,1->0->0,6075
+Atlanta,2,90,newbuild,relaxed,1->1->0,4331
+Atlanta,2,90,newbuild,relaxed,0->1->1,2796
+Atlanta,2,90,newbuild,relaxed,0->0->1,2352
+Atlanta,2,90,newbuild,relaxed,0->1->0,716
+Atlanta,2,90,newbuild,relaxed,1->0->1,702
+Atlanta,2,90,brownfield,strict,0->0->0,103711
+Atlanta,2,90,brownfield,strict,1->1->1,7801
+Atlanta,2,90,brownfield,strict,1->0->0,4651
+Atlanta,2,90,brownfield,strict,1->1->0,2824
+Atlanta,2,90,brownfield,strict,0->1->1,1424
+Atlanta,2,90,brownfield,strict,0->0->1,1275
+Atlanta,2,90,brownfield,strict,0->1->0,757
+Atlanta,2,90,brownfield,strict,1->0->1,422
+Atlanta,2,90,brownfield,baseline,1->1->1,60618
+Atlanta,2,90,brownfield,baseline,0->0->0,37587
+Atlanta,2,90,brownfield,baseline,1->0->0,7626
+Atlanta,2,90,brownfield,baseline,1->1->0,6884
+Atlanta,2,90,brownfield,baseline,0->1->1,4995
+Atlanta,2,90,brownfield,baseline,0->0->1,3377
+Atlanta,2,90,brownfield,baseline,1->0->1,904
+Atlanta,2,90,brownfield,baseline,0->1->0,874
+Atlanta,2,90,brownfield,relaxed,1->1->1,83300
+Atlanta,2,90,brownfield,relaxed,0->0->0,21545
+Atlanta,2,90,brownfield,relaxed,1->0->0,6655
+Atlanta,2,90,brownfield,relaxed,1->1->0,6204
+Atlanta,2,90,brownfield,relaxed,0->1->1,2538
+Atlanta,2,90,brownfield,relaxed,0->0->1,1754
+Atlanta,2,90,brownfield,relaxed,1->0->1,541
+Atlanta,2,90,brownfield,relaxed,0->1->0,328
+Atlanta,3,0,newbuild,strict,0->0->0,119899
+Atlanta,3,0,newbuild,strict,1->0->0,1241
+Atlanta,3,0,newbuild,strict,1->1->0,491
+Atlanta,3,0,newbuild,strict,1->1->1,442
+Atlanta,3,0,newbuild,strict,0->1->0,147
+Atlanta,3,0,newbuild,strict,0->0->1,123
+Atlanta,3,0,newbuild,strict,0->1->1,81
+Atlanta,3,0,newbuild,strict,1->0->1,33
+Atlanta,3,0,newbuild,baseline,0->0->0,95701
+Atlanta,3,0,newbuild,baseline,1->1->1,13040
+Atlanta,3,0,newbuild,baseline,1->0->0,4844
+Atlanta,3,0,newbuild,baseline,1->1->0,3511
+Atlanta,3,0,newbuild,baseline,0->1->1,2200
+Atlanta,3,0,newbuild,baseline,0->0->1,1853
+Atlanta,3,0,newbuild,baseline,0->1->0,808
+Atlanta,3,0,newbuild,baseline,1->0->1,500
+Atlanta,3,0,newbuild,relaxed,0->0->0,76278
+Atlanta,3,0,newbuild,relaxed,1->1->1,29356
+Atlanta,3,0,newbuild,relaxed,1->0->0,5402
+Atlanta,3,0,newbuild,relaxed,1->1->0,4323
+Atlanta,3,0,newbuild,relaxed,0->1->1,2999
+Atlanta,3,0,newbuild,relaxed,0->0->1,2635
+Atlanta,3,0,newbuild,relaxed,0->1->0,788
+Atlanta,3,0,newbuild,relaxed,1->0->1,676
+Atlanta,3,0,brownfield,strict,0->0->0,104230
+Atlanta,3,0,brownfield,strict,1->1->1,7467
+Atlanta,3,0,brownfield,strict,1->0->0,4391
+Atlanta,3,0,brownfield,strict,1->1->0,2893
+Atlanta,3,0,brownfield,strict,0->0->1,1228
+Atlanta,3,0,brownfield,strict,0->1->1,1194
+Atlanta,3,0,brownfield,strict,0->1->0,698
+Atlanta,3,0,brownfield,strict,1->0->1,356
+Atlanta,3,0,brownfield,baseline,1->1->1,59586
+Atlanta,3,0,brownfield,baseline,0->0->0,38385
+Atlanta,3,0,brownfield,baseline,1->0->0,7191
+Atlanta,3,0,brownfield,baseline,1->1->0,7138
+Atlanta,3,0,brownfield,baseline,0->1->1,4761
+Atlanta,3,0,brownfield,baseline,0->0->1,3511
+Atlanta,3,0,brownfield,baseline,1->0->1,961
+Atlanta,3,0,brownfield,baseline,0->1->0,924
+Atlanta,3,0,brownfield,relaxed,1->1->1,81716
+Atlanta,3,0,brownfield,relaxed,0->0->0,22612
+Atlanta,3,0,brownfield,relaxed,1->1->0,6549
+Atlanta,3,0,brownfield,relaxed,1->0->0,6338
+Atlanta,3,0,brownfield,relaxed,0->1->1,2549
+Atlanta,3,0,brownfield,relaxed,0->0->1,1823
+Atlanta,3,0,brownfield,relaxed,1->0->1,499
+Atlanta,3,0,brownfield,relaxed,0->1->0,371
+Atlanta,3,45,newbuild,strict,0->0->0,119869
+Atlanta,3,45,newbuild,strict,1->0->0,1295
+Atlanta,3,45,newbuild,strict,1->1->0,495
+Atlanta,3,45,newbuild,strict,1->1->1,428
+Atlanta,3,45,newbuild,strict,0->1->0,145
+Atlanta,3,45,newbuild,strict,0->1->1,101
+Atlanta,3,45,newbuild,strict,0->0->1,87
+Atlanta,3,45,newbuild,strict,1->0->1,37
+Atlanta,3,45,newbuild,baseline,0->0->0,95387
+Atlanta,3,45,newbuild,baseline,1->1->1,12726
+Atlanta,3,45,newbuild,baseline,1->0->0,5540
+Atlanta,3,45,newbuild,baseline,1->1->0,3419
+Atlanta,3,45,newbuild,baseline,0->1->1,2274
+Atlanta,3,45,newbuild,baseline,0->0->1,1780
+Atlanta,3,45,newbuild,baseline,0->1->0,806
+Atlanta,3,45,newbuild,baseline,1->0->1,525
+Atlanta,3,45,newbuild,relaxed,0->0->0,75905
+Atlanta,3,45,newbuild,relaxed,1->1->1,29005
+Atlanta,3,45,newbuild,relaxed,1->0->0,6334
+Atlanta,3,45,newbuild,relaxed,1->1->0,4380
+Atlanta,3,45,newbuild,relaxed,0->1->1,2789
+Atlanta,3,45,newbuild,relaxed,0->0->1,2511
+Atlanta,3,45,newbuild,relaxed,1->0->1,785
+Atlanta,3,45,newbuild,relaxed,0->1->0,748
+Atlanta,3,45,brownfield,strict,0->0->0,103830
+Atlanta,3,45,brownfield,strict,1->1->1,7156
+Atlanta,3,45,brownfield,strict,1->0->0,4820
+Atlanta,3,45,brownfield,strict,1->1->0,2876
+Atlanta,3,45,brownfield,strict,0->1->1,1365
+Atlanta,3,45,brownfield,strict,0->0->1,1227
+Atlanta,3,45,brownfield,strict,0->1->0,775
+Atlanta,3,45,brownfield,strict,1->0->1,408
+Atlanta,3,45,brownfield,baseline,1->1->1,58582
+Atlanta,3,45,brownfield,baseline,0->0->0,38012
+Atlanta,3,45,brownfield,baseline,1->0->0,8208
+Atlanta,3,45,brownfield,baseline,1->1->0,7337
+Atlanta,3,45,brownfield,baseline,0->1->1,4979
+Atlanta,3,45,brownfield,baseline,0->0->1,3361
+Atlanta,3,45,brownfield,baseline,0->1->0,1006
+Atlanta,3,45,brownfield,baseline,1->0->1,972
+Atlanta,3,45,brownfield,relaxed,1->1->1,80716
+Atlanta,3,45,brownfield,relaxed,0->0->0,22330
+Atlanta,3,45,brownfield,relaxed,1->0->0,7155
+Atlanta,3,45,brownfield,relaxed,1->1->0,6668
+Atlanta,3,45,brownfield,relaxed,0->1->1,2773
+Atlanta,3,45,brownfield,relaxed,0->0->1,1758
+Atlanta,3,45,brownfield,relaxed,1->0->1,650
+Atlanta,3,45,brownfield,relaxed,0->1->0,407
+Atlanta,3,90,newbuild,strict,0->0->0,119802
+Atlanta,3,90,newbuild,strict,1->0->0,1302
+Atlanta,3,90,newbuild,strict,1->1->0,515
+Atlanta,3,90,newbuild,strict,1->1->1,471
+Atlanta,3,90,newbuild,strict,0->1->0,150
+Atlanta,3,90,newbuild,strict,0->1->1,97
+Atlanta,3,90,newbuild,strict,0->0->1,88
+Atlanta,3,90,newbuild,strict,1->0->1,32
+Atlanta,3,90,newbuild,baseline,0->0->0,95622
+Atlanta,3,90,newbuild,baseline,1->1->1,13112
+Atlanta,3,90,newbuild,baseline,1->0->0,4862
+Atlanta,3,90,newbuild,baseline,1->1->0,3616
+Atlanta,3,90,newbuild,baseline,0->1->1,2180
+Atlanta,3,90,newbuild,baseline,0->0->1,1767
+Atlanta,3,90,newbuild,baseline,0->1->0,833
+Atlanta,3,90,newbuild,baseline,1->0->1,465
+Atlanta,3,90,newbuild,relaxed,0->0->0,76188
+Atlanta,3,90,newbuild,relaxed,1->1->1,29409
+Atlanta,3,90,newbuild,relaxed,1->0->0,5476
+Atlanta,3,90,newbuild,relaxed,1->1->0,4524
+Atlanta,3,90,newbuild,relaxed,0->1->1,2892
+Atlanta,3,90,newbuild,relaxed,0->0->1,2590
+Atlanta,3,90,newbuild,relaxed,0->1->0,754
+Atlanta,3,90,newbuild,relaxed,1->0->1,624
+Atlanta,3,90,brownfield,strict,0->0->0,104060
+Atlanta,3,90,brownfield,strict,1->1->1,7425
+Atlanta,3,90,brownfield,strict,1->0->0,4455
+Atlanta,3,90,brownfield,strict,1->1->0,2772
+Atlanta,3,90,brownfield,strict,0->0->1,1299
+Atlanta,3,90,brownfield,strict,0->1->1,1295
+Atlanta,3,90,brownfield,strict,0->1->0,736
+Atlanta,3,90,brownfield,strict,1->0->1,415
+Atlanta,3,90,brownfield,baseline,1->1->1,59335
+Atlanta,3,90,brownfield,baseline,0->0->0,38403
+Atlanta,3,90,brownfield,baseline,1->1->0,7474
+Atlanta,3,90,brownfield,baseline,1->0->0,7307
+Atlanta,3,90,brownfield,baseline,0->1->1,4703
+Atlanta,3,90,brownfield,baseline,0->0->1,3489
+Atlanta,3,90,brownfield,baseline,0->1->0,876
+Atlanta,3,90,brownfield,baseline,1->0->1,870
+Atlanta,3,90,brownfield,relaxed,1->1->1,81448
+Atlanta,3,90,brownfield,relaxed,0->0->0,22642
+Atlanta,3,90,brownfield,relaxed,1->1->0,6904
+Atlanta,3,90,brownfield,relaxed,1->0->0,6305
+Atlanta,3,90,brownfield,relaxed,0->1->1,2416
+Atlanta,3,90,brownfield,relaxed,0->0->1,1886
+Atlanta,3,90,brownfield,relaxed,1->0->1,514
+Atlanta,3,90,brownfield,relaxed,0->1->0,342
+Silicon Valley,1,0,newbuild,strict,0->0->0,120965
+Silicon Valley,1,0,newbuild,strict,1->1->1,1279
+Silicon Valley,1,0,newbuild,strict,1->0->0,526
+Silicon Valley,1,0,newbuild,strict,1->1->0,292
+Silicon Valley,1,0,newbuild,strict,0->1->0,24
+Silicon Valley,1,0,newbuild,strict,0->1->1,23
+Silicon Valley,1,0,newbuild,strict,0->0->1,10
+Silicon Valley,1,0,newbuild,strict,1->0->1,2
+Silicon Valley,1,0,newbuild,baseline,0->0->0,118998
+Silicon Valley,1,0,newbuild,baseline,1->1->1,2139
+Silicon Valley,1,0,newbuild,baseline,1->0->0,981
+Silicon Valley,1,0,newbuild,baseline,1->1->0,649
+Silicon Valley,1,0,newbuild,baseline,0->0->1,138
+Silicon Valley,1,0,newbuild,baseline,0->1->1,104
+Silicon Valley,1,0,newbuild,baseline,0->1->0,77
+Silicon Valley,1,0,newbuild,baseline,1->0->1,35
+Silicon Valley,1,0,newbuild,relaxed,0->0->0,114887
+Silicon Valley,1,0,newbuild,relaxed,1->1->1,4404
+Silicon Valley,1,0,newbuild,relaxed,1->0->0,1742
+Silicon Valley,1,0,newbuild,relaxed,1->1->0,1090
+Silicon Valley,1,0,newbuild,relaxed,0->1->1,433
+Silicon Valley,1,0,newbuild,relaxed,0->0->1,342
+Silicon Valley,1,0,newbuild,relaxed,0->1->0,136
+Silicon Valley,1,0,newbuild,relaxed,1->0->1,87
+Silicon Valley,1,0,brownfield,strict,0->0->0,118660
+Silicon Valley,1,0,brownfield,strict,1->1->1,2544
+Silicon Valley,1,0,brownfield,strict,1->0->0,1001
+Silicon Valley,1,0,brownfield,strict,1->1->0,620
+Silicon Valley,1,0,brownfield,strict,0->1->1,110
+Silicon Valley,1,0,brownfield,strict,0->0->1,84
+Silicon Valley,1,0,brownfield,strict,0->1->0,71
+Silicon Valley,1,0,brownfield,strict,1->0->1,31
+Silicon Valley,1,0,brownfield,baseline,0->0->0,111794
+Silicon Valley,1,0,brownfield,baseline,1->1->1,6098
+Silicon Valley,1,0,brownfield,baseline,1->0->0,1997
+Silicon Valley,1,0,brownfield,baseline,1->1->0,1423
+Silicon Valley,1,0,brownfield,baseline,0->1->1,759
+Silicon Valley,1,0,brownfield,baseline,0->0->1,663
+Silicon Valley,1,0,brownfield,baseline,0->1->0,270
+Silicon Valley,1,0,brownfield,baseline,1->0->1,117
+Silicon Valley,1,0,brownfield,relaxed,0->0->0,99144
+Silicon Valley,1,0,brownfield,relaxed,1->1->1,15809
+Silicon Valley,1,0,brownfield,relaxed,1->0->0,2863
+Silicon Valley,1,0,brownfield,relaxed,1->1->0,2314
+Silicon Valley,1,0,brownfield,relaxed,0->1->1,1438
+Silicon Valley,1,0,brownfield,relaxed,0->0->1,1125
+Silicon Valley,1,0,brownfield,relaxed,0->1->0,279
+Silicon Valley,1,0,brownfield,relaxed,1->0->1,149
+Silicon Valley,1,45,newbuild,strict,0->0->0,120979
+Silicon Valley,1,45,newbuild,strict,1->1->1,1244
+Silicon Valley,1,45,newbuild,strict,1->0->0,535
+Silicon Valley,1,45,newbuild,strict,1->1->0,302
+Silicon Valley,1,45,newbuild,strict,0->1->1,23
+Silicon Valley,1,45,newbuild,strict,0->1->0,20
+Silicon Valley,1,45,newbuild,strict,0->0->1,12
+Silicon Valley,1,45,newbuild,strict,1->0->1,6
+Silicon Valley,1,45,newbuild,baseline,0->0->0,119008
+Silicon Valley,1,45,newbuild,baseline,1->1->1,2115
+Silicon Valley,1,45,newbuild,baseline,1->0->0,969
+Silicon Valley,1,45,newbuild,baseline,1->1->0,684
+Silicon Valley,1,45,newbuild,baseline,0->1->1,116
+Silicon Valley,1,45,newbuild,baseline,0->0->1,108
+Silicon Valley,1,45,newbuild,baseline,0->1->0,86
+Silicon Valley,1,45,newbuild,baseline,1->0->1,35
+Silicon Valley,1,45,newbuild,relaxed,0->0->0,114944
+Silicon Valley,1,45,newbuild,relaxed,1->1->1,4365
+Silicon Valley,1,45,newbuild,relaxed,1->0->0,1744
+Silicon Valley,1,45,newbuild,relaxed,1->1->0,1099
+Silicon Valley,1,45,newbuild,relaxed,0->1->1,410
+Silicon Valley,1,45,newbuild,relaxed,0->0->1,349
+Silicon Valley,1,45,newbuild,relaxed,0->1->0,142
+Silicon Valley,1,45,newbuild,relaxed,1->0->1,68
+Silicon Valley,1,45,brownfield,strict,0->0->0,118657
+Silicon Valley,1,45,brownfield,strict,1->1->1,2511
+Silicon Valley,1,45,brownfield,strict,1->0->0,1039
+Silicon Valley,1,45,brownfield,strict,1->1->0,637
+Silicon Valley,1,45,brownfield,strict,0->1->1,102
+Silicon Valley,1,45,brownfield,strict,0->0->1,92
+Silicon Valley,1,45,brownfield,strict,0->1->0,62
+Silicon Valley,1,45,brownfield,strict,1->0->1,21
+Silicon Valley,1,45,brownfield,baseline,0->0->0,111789
+Silicon Valley,1,45,brownfield,baseline,1->1->1,6019
+Silicon Valley,1,45,brownfield,baseline,1->0->0,2028
+Silicon Valley,1,45,brownfield,baseline,1->1->0,1495
+Silicon Valley,1,45,brownfield,baseline,0->1->1,708
+Silicon Valley,1,45,brownfield,baseline,0->0->1,635
+Silicon Valley,1,45,brownfield,baseline,0->1->0,323
+Silicon Valley,1,45,brownfield,baseline,1->0->1,124
+Silicon Valley,1,45,brownfield,relaxed,0->0->0,99188
+Silicon Valley,1,45,brownfield,relaxed,1->1->1,15614
+Silicon Valley,1,45,brownfield,relaxed,1->0->0,2889
+Silicon Valley,1,45,brownfield,relaxed,1->1->0,2426
+Silicon Valley,1,45,brownfield,relaxed,0->1->1,1442
+Silicon Valley,1,45,brownfield,relaxed,0->0->1,1106
+Silicon Valley,1,45,brownfield,relaxed,0->1->0,304
+Silicon Valley,1,45,brownfield,relaxed,1->0->1,152
+Silicon Valley,2,0,newbuild,strict,0->0->0,120825
+Silicon Valley,2,0,newbuild,strict,1->1->1,1151
+Silicon Valley,2,0,newbuild,strict,1->0->0,541
+Silicon Valley,2,0,newbuild,strict,1->1->0,284
+Silicon Valley,2,0,newbuild,strict,0->1->0,21
+Silicon Valley,2,0,newbuild,strict,0->1->1,19
+Silicon Valley,2,0,newbuild,strict,0->0->1,14
+Silicon Valley,2,0,newbuild,strict,1->0->1,10
+Silicon Valley,2,0,newbuild,baseline,0->0->0,118938
+Silicon Valley,2,0,newbuild,baseline,1->1->1,1971
+Silicon Valley,2,0,newbuild,baseline,1->0->0,1026
+Silicon Valley,2,0,newbuild,baseline,1->1->0,595
+Silicon Valley,2,0,newbuild,baseline,0->0->1,117
+Silicon Valley,2,0,newbuild,baseline,0->1->1,108
+Silicon Valley,2,0,newbuild,baseline,0->1->0,79
+Silicon Valley,2,0,newbuild,baseline,1->0->1,31
+Silicon Valley,2,0,newbuild,relaxed,0->0->0,114997
+Silicon Valley,2,0,newbuild,relaxed,1->1->1,4120
+Silicon Valley,2,0,newbuild,relaxed,1->0->0,1668
+Silicon Valley,2,0,newbuild,relaxed,1->1->0,1058
+Silicon Valley,2,0,newbuild,relaxed,0->1->1,396
+Silicon Valley,2,0,newbuild,relaxed,0->0->1,374
+Silicon Valley,2,0,newbuild,relaxed,0->1->0,170
+Silicon Valley,2,0,newbuild,relaxed,1->0->1,82
+Silicon Valley,2,0,brownfield,strict,0->0->0,118595
+Silicon Valley,2,0,brownfield,strict,1->1->1,2341
+Silicon Valley,2,0,brownfield,strict,1->0->0,1040
+Silicon Valley,2,0,brownfield,strict,1->1->0,603
+Silicon Valley,2,0,brownfield,strict,0->0->1,104
+Silicon Valley,2,0,brownfield,strict,0->1->1,101
+Silicon Valley,2,0,brownfield,strict,0->1->0,52
+Silicon Valley,2,0,brownfield,strict,1->0->1,29
+Silicon Valley,2,0,brownfield,baseline,0->0->0,111720
+Silicon Valley,2,0,brownfield,baseline,1->1->1,5732
+Silicon Valley,2,0,brownfield,baseline,1->0->0,2124
+Silicon Valley,2,0,brownfield,baseline,1->1->0,1421
+Silicon Valley,2,0,brownfield,baseline,0->1->1,760
+Silicon Valley,2,0,brownfield,baseline,0->0->1,661
+Silicon Valley,2,0,brownfield,baseline,0->1->0,320
+Silicon Valley,2,0,brownfield,baseline,1->0->1,127
+Silicon Valley,2,0,brownfield,relaxed,0->0->0,99242
+Silicon Valley,2,0,brownfield,relaxed,1->1->1,15264
+Silicon Valley,2,0,brownfield,relaxed,1->0->0,2959
+Silicon Valley,2,0,brownfield,relaxed,1->1->0,2351
+Silicon Valley,2,0,brownfield,relaxed,0->1->1,1475
+Silicon Valley,2,0,brownfield,relaxed,0->0->1,1088
+Silicon Valley,2,0,brownfield,relaxed,0->1->0,339
+Silicon Valley,2,0,brownfield,relaxed,1->0->1,147
+Silicon Valley,2,45,newbuild,strict,0->0->0,120840
+Silicon Valley,2,45,newbuild,strict,1->1->1,1169
+Silicon Valley,2,45,newbuild,strict,1->0->0,539
+Silicon Valley,2,45,newbuild,strict,1->1->0,252
+Silicon Valley,2,45,newbuild,strict,0->1->0,25
+Silicon Valley,2,45,newbuild,strict,0->1->1,22
+Silicon Valley,2,45,newbuild,strict,0->0->1,11
+Silicon Valley,2,45,newbuild,strict,1->0->1,7
+Silicon Valley,2,45,newbuild,baseline,0->0->0,118999
+Silicon Valley,2,45,newbuild,baseline,1->1->1,1958
+Silicon Valley,2,45,newbuild,baseline,1->0->0,966
+Silicon Valley,2,45,newbuild,baseline,1->1->0,604
+Silicon Valley,2,45,newbuild,baseline,0->0->1,119
+Silicon Valley,2,45,newbuild,baseline,0->1->1,111
+Silicon Valley,2,45,newbuild,baseline,0->1->0,78
+Silicon Valley,2,45,newbuild,baseline,1->0->1,30
+Silicon Valley,2,45,newbuild,relaxed,0->0->0,115006
+Silicon Valley,2,45,newbuild,relaxed,1->1->1,3994
+Silicon Valley,2,45,newbuild,relaxed,1->0->0,1737
+Silicon Valley,2,45,newbuild,relaxed,1->1->0,1090
+Silicon Valley,2,45,newbuild,relaxed,0->1->1,431
+Silicon Valley,2,45,newbuild,relaxed,0->0->1,362
+Silicon Valley,2,45,newbuild,relaxed,0->1->0,166
+Silicon Valley,2,45,newbuild,relaxed,1->0->1,79
+Silicon Valley,2,45,brownfield,strict,0->0->0,118619
+Silicon Valley,2,45,brownfield,strict,1->1->1,2327
+Silicon Valley,2,45,brownfield,strict,1->0->0,1034
+Silicon Valley,2,45,brownfield,strict,1->1->0,608
+Silicon Valley,2,45,brownfield,strict,0->1->1,101
+Silicon Valley,2,45,brownfield,strict,0->0->1,85
+Silicon Valley,2,45,brownfield,strict,0->1->0,71
+Silicon Valley,2,45,brownfield,strict,1->0->1,20
+Silicon Valley,2,45,brownfield,baseline,0->0->0,111849
+Silicon Valley,2,45,brownfield,baseline,1->1->1,5675
+Silicon Valley,2,45,brownfield,baseline,1->0->0,2110
+Silicon Valley,2,45,brownfield,baseline,1->1->0,1429
+Silicon Valley,2,45,brownfield,baseline,0->1->1,704
+Silicon Valley,2,45,brownfield,baseline,0->0->1,676
+Silicon Valley,2,45,brownfield,baseline,0->1->0,311
+Silicon Valley,2,45,brownfield,baseline,1->0->1,111
+Silicon Valley,2,45,brownfield,relaxed,0->0->0,99417
+Silicon Valley,2,45,brownfield,relaxed,1->1->1,14886
+Silicon Valley,2,45,brownfield,relaxed,1->0->0,3080
+Silicon Valley,2,45,brownfield,relaxed,1->1->0,2477
+Silicon Valley,2,45,brownfield,relaxed,0->1->1,1458
+Silicon Valley,2,45,brownfield,relaxed,0->0->1,1053
+Silicon Valley,2,45,brownfield,relaxed,0->1->0,359
+Silicon Valley,2,45,brownfield,relaxed,1->0->1,135
+Silicon Valley,2,90,newbuild,strict,0->0->0,120749
+Silicon Valley,2,90,newbuild,strict,1->1->1,1265
+Silicon Valley,2,90,newbuild,strict,1->0->0,540
+Silicon Valley,2,90,newbuild,strict,1->1->0,255
+Silicon Valley,2,90,newbuild,strict,0->1->0,21
+Silicon Valley,2,90,newbuild,strict,0->1->1,16
+Silicon Valley,2,90,newbuild,strict,0->0->1,11
+Silicon Valley,2,90,newbuild,strict,1->0->1,8
+Silicon Valley,2,90,newbuild,baseline,0->0->0,118791
+Silicon Valley,2,90,newbuild,baseline,1->1->1,2128
+Silicon Valley,2,90,newbuild,baseline,1->0->0,1044
+Silicon Valley,2,90,newbuild,baseline,1->1->0,555
+Silicon Valley,2,90,newbuild,baseline,0->1->1,122
+Silicon Valley,2,90,newbuild,baseline,0->0->1,113
+Silicon Valley,2,90,newbuild,baseline,0->1->0,80
+Silicon Valley,2,90,newbuild,baseline,1->0->1,32
+Silicon Valley,2,90,newbuild,relaxed,0->0->0,114709
+Silicon Valley,2,90,newbuild,relaxed,1->1->1,4319
+Silicon Valley,2,90,newbuild,relaxed,1->0->0,1739
+Silicon Valley,2,90,newbuild,relaxed,1->1->0,1067
+Silicon Valley,2,90,newbuild,relaxed,0->1->1,446
+Silicon Valley,2,90,newbuild,relaxed,0->0->1,342
+Silicon Valley,2,90,newbuild,relaxed,0->1->0,160
+Silicon Valley,2,90,newbuild,relaxed,1->0->1,83
+Silicon Valley,2,90,brownfield,strict,0->0->0,118437
+Silicon Valley,2,90,brownfield,strict,1->1->1,2563
+Silicon Valley,2,90,brownfield,strict,1->0->0,1025
+Silicon Valley,2,90,brownfield,strict,1->1->0,565
+Silicon Valley,2,90,brownfield,strict,0->1->1,96
+Silicon Valley,2,90,brownfield,strict,0->0->1,84
+Silicon Valley,2,90,brownfield,strict,0->1->0,64
+Silicon Valley,2,90,brownfield,strict,1->0->1,31
+Silicon Valley,2,90,brownfield,baseline,0->0->0,111503
+Silicon Valley,2,90,brownfield,baseline,1->1->1,6090
+Silicon Valley,2,90,brownfield,baseline,1->0->0,2097
+Silicon Valley,2,90,brownfield,baseline,1->1->0,1365
+Silicon Valley,2,90,brownfield,baseline,0->1->1,757
+Silicon Valley,2,90,brownfield,baseline,0->0->1,654
+Silicon Valley,2,90,brownfield,baseline,0->1->0,277
+Silicon Valley,2,90,brownfield,baseline,1->0->1,122
+Silicon Valley,2,90,brownfield,relaxed,0->0->0,98894
+Silicon Valley,2,90,brownfield,relaxed,1->1->1,15693
+Silicon Valley,2,90,brownfield,relaxed,1->0->0,2982
+Silicon Valley,2,90,brownfield,relaxed,1->1->0,2258
+Silicon Valley,2,90,brownfield,relaxed,0->1->1,1518
+Silicon Valley,2,90,brownfield,relaxed,0->0->1,1057
+Silicon Valley,2,90,brownfield,relaxed,0->1->0,318
+Silicon Valley,2,90,brownfield,relaxed,1->0->1,145
+Silicon Valley,3,0,newbuild,strict,0->0->0,120631
+Silicon Valley,3,0,newbuild,strict,1->1->1,1030
+Silicon Valley,3,0,newbuild,strict,1->0->0,473
+Silicon Valley,3,0,newbuild,strict,1->1->0,275
+Silicon Valley,3,0,newbuild,strict,0->1->1,19
+Silicon Valley,3,0,newbuild,strict,0->1->0,18
+Silicon Valley,3,0,newbuild,strict,0->0->1,8
+Silicon Valley,3,0,newbuild,strict,1->0->1,3
+Silicon Valley,3,0,newbuild,baseline,0->0->0,118892
+Silicon Valley,3,0,newbuild,baseline,1->1->1,1789
+Silicon Valley,3,0,newbuild,baseline,1->0->0,892
+Silicon Valley,3,0,newbuild,baseline,1->1->0,556
+Silicon Valley,3,0,newbuild,baseline,0->0->1,114
+Silicon Valley,3,0,newbuild,baseline,0->1->1,106
+Silicon Valley,3,0,newbuild,baseline,0->1->0,88
+Silicon Valley,3,0,newbuild,baseline,1->0->1,20
+Silicon Valley,3,0,newbuild,relaxed,0->0->0,115082
+Silicon Valley,3,0,newbuild,relaxed,1->1->1,3737
+Silicon Valley,3,0,newbuild,relaxed,1->0->0,1503
+Silicon Valley,3,0,newbuild,relaxed,1->1->0,1063
+Silicon Valley,3,0,newbuild,relaxed,0->1->1,417
+Silicon Valley,3,0,newbuild,relaxed,0->0->1,399
+Silicon Valley,3,0,newbuild,relaxed,0->1->0,184
+Silicon Valley,3,0,newbuild,relaxed,1->0->1,72
+Silicon Valley,3,0,brownfield,strict,0->0->0,118548
+Silicon Valley,3,0,brownfield,strict,1->1->1,2159
+Silicon Valley,3,0,brownfield,strict,1->0->0,906
+Silicon Valley,3,0,brownfield,strict,1->1->0,602
+Silicon Valley,3,0,brownfield,strict,0->1->1,93
+Silicon Valley,3,0,brownfield,strict,0->0->1,81
+Silicon Valley,3,0,brownfield,strict,0->1->0,48
+Silicon Valley,3,0,brownfield,strict,1->0->1,20
+Silicon Valley,3,0,brownfield,baseline,0->0->0,111793
+Silicon Valley,3,0,brownfield,baseline,1->1->1,5411
+Silicon Valley,3,0,brownfield,baseline,1->0->0,1984
+Silicon Valley,3,0,brownfield,baseline,1->1->0,1447
+Silicon Valley,3,0,brownfield,baseline,0->0->1,713
+Silicon Valley,3,0,brownfield,baseline,0->1->1,681
+Silicon Valley,3,0,brownfield,baseline,0->1->0,310
+Silicon Valley,3,0,brownfield,baseline,1->0->1,118
+Silicon Valley,3,0,brownfield,relaxed,0->0->0,99498
+Silicon Valley,3,0,brownfield,relaxed,1->1->1,14738
+Silicon Valley,3,0,brownfield,relaxed,1->0->0,2839
+Silicon Valley,3,0,brownfield,relaxed,1->1->0,2492
+Silicon Valley,3,0,brownfield,relaxed,0->1->1,1357
+Silicon Valley,3,0,brownfield,relaxed,0->0->1,1043
+Silicon Valley,3,0,brownfield,relaxed,0->1->0,355
+Silicon Valley,3,0,brownfield,relaxed,1->0->1,135
+Silicon Valley,3,45,newbuild,strict,0->0->0,120575
+Silicon Valley,3,45,newbuild,strict,1->1->1,1059
+Silicon Valley,3,45,newbuild,strict,1->0->0,533
+Silicon Valley,3,45,newbuild,strict,1->1->0,227
+Silicon Valley,3,45,newbuild,strict,0->1->0,22
+Silicon Valley,3,45,newbuild,strict,0->1->1,21
+Silicon Valley,3,45,newbuild,strict,0->0->1,14
+Silicon Valley,3,45,newbuild,strict,1->0->1,6
+Silicon Valley,3,45,newbuild,baseline,0->0->0,118783
+Silicon Valley,3,45,newbuild,baseline,1->1->1,1778
+Silicon Valley,3,45,newbuild,baseline,1->0->0,988
+Silicon Valley,3,45,newbuild,baseline,1->1->0,552
+Silicon Valley,3,45,newbuild,baseline,0->1->1,116
+Silicon Valley,3,45,newbuild,baseline,0->0->1,112
+Silicon Valley,3,45,newbuild,baseline,0->1->0,87
+Silicon Valley,3,45,newbuild,baseline,1->0->1,41
+Silicon Valley,3,45,newbuild,relaxed,0->0->0,114980
+Silicon Valley,3,45,newbuild,relaxed,1->1->1,3659
+Silicon Valley,3,45,newbuild,relaxed,1->0->0,1701
+Silicon Valley,3,45,newbuild,relaxed,1->1->0,1073
+Silicon Valley,3,45,newbuild,relaxed,0->1->1,416
+Silicon Valley,3,45,newbuild,relaxed,0->0->1,346
+Silicon Valley,3,45,newbuild,relaxed,0->1->0,180
+Silicon Valley,3,45,newbuild,relaxed,1->0->1,102
+Silicon Valley,3,45,brownfield,strict,0->0->0,118463
+Silicon Valley,3,45,brownfield,strict,1->1->1,2116
+Silicon Valley,3,45,brownfield,strict,1->0->0,1020
+Silicon Valley,3,45,brownfield,strict,1->1->0,582
+Silicon Valley,3,45,brownfield,strict,0->1->1,94
+Silicon Valley,3,45,brownfield,strict,0->0->1,79
+Silicon Valley,3,45,brownfield,strict,0->1->0,74
+Silicon Valley,3,45,brownfield,strict,1->0->1,29
+Silicon Valley,3,45,brownfield,baseline,0->0->0,111654
+Silicon Valley,3,45,brownfield,baseline,1->1->1,5257
+Silicon Valley,3,45,brownfield,baseline,1->0->0,2236
+Silicon Valley,3,45,brownfield,baseline,1->1->0,1437
+Silicon Valley,3,45,brownfield,baseline,0->1->1,731
+Silicon Valley,3,45,brownfield,baseline,0->0->1,676
+Silicon Valley,3,45,brownfield,baseline,0->1->0,338
+Silicon Valley,3,45,brownfield,baseline,1->0->1,128
+Silicon Valley,3,45,brownfield,relaxed,0->0->0,99405
+Silicon Valley,3,45,brownfield,relaxed,1->1->1,14178
+Silicon Valley,3,45,brownfield,relaxed,1->0->0,3191
+Silicon Valley,3,45,brownfield,relaxed,1->1->0,2622
+Silicon Valley,3,45,brownfield,relaxed,0->1->1,1483
+Silicon Valley,3,45,brownfield,relaxed,0->0->1,1026
+Silicon Valley,3,45,brownfield,relaxed,0->1->0,394
+Silicon Valley,3,45,brownfield,relaxed,1->0->1,158
+Silicon Valley,3,90,newbuild,strict,0->0->0,120508
+Silicon Valley,3,90,newbuild,strict,1->1->1,1173
+Silicon Valley,3,90,newbuild,strict,1->0->0,464
+Silicon Valley,3,90,newbuild,strict,1->1->0,253
+Silicon Valley,3,90,newbuild,strict,0->1->0,24
+Silicon Valley,3,90,newbuild,strict,0->0->1,15
+Silicon Valley,3,90,newbuild,strict,0->1->1,13
+Silicon Valley,3,90,newbuild,strict,1->0->1,7
+Silicon Valley,3,90,newbuild,baseline,0->0->0,118622
+Silicon Valley,3,90,newbuild,baseline,1->1->1,2000
+Silicon Valley,3,90,newbuild,baseline,1->0->0,932
+Silicon Valley,3,90,newbuild,baseline,1->1->0,588
+Silicon Valley,3,90,newbuild,baseline,0->0->1,107
+Silicon Valley,3,90,newbuild,baseline,0->1->1,98
+Silicon Valley,3,90,newbuild,baseline,0->1->0,78
+Silicon Valley,3,90,newbuild,baseline,1->0->1,32
+Silicon Valley,3,90,newbuild,relaxed,0->0->0,114708
+Silicon Valley,3,90,newbuild,relaxed,1->1->1,4059
+Silicon Valley,3,90,newbuild,relaxed,1->0->0,1571
+Silicon Valley,3,90,newbuild,relaxed,1->1->0,1066
+Silicon Valley,3,90,newbuild,relaxed,0->1->1,437
+Silicon Valley,3,90,newbuild,relaxed,0->0->1,357
+Silicon Valley,3,90,newbuild,relaxed,0->1->0,166
+Silicon Valley,3,90,newbuild,relaxed,1->0->1,93
+Silicon Valley,3,90,brownfield,strict,0->0->0,118269
+Silicon Valley,3,90,brownfield,strict,1->1->1,2445
+Silicon Valley,3,90,brownfield,strict,1->0->0,912
+Silicon Valley,3,90,brownfield,strict,1->1->0,552
+Silicon Valley,3,90,brownfield,strict,0->0->1,104
+Silicon Valley,3,90,brownfield,strict,0->1->1,85
+Silicon Valley,3,90,brownfield,strict,0->1->0,55
+Silicon Valley,3,90,brownfield,strict,1->0->1,35
+Silicon Valley,3,90,brownfield,baseline,0->0->0,111444
+Silicon Valley,3,90,brownfield,baseline,1->1->1,5890
+Silicon Valley,3,90,brownfield,baseline,1->0->0,1902
+Silicon Valley,3,90,brownfield,baseline,1->1->0,1437
+Silicon Valley,3,90,brownfield,baseline,0->1->1,701
+Silicon Valley,3,90,brownfield,baseline,0->0->1,677
+Silicon Valley,3,90,brownfield,baseline,0->1->0,293
+Silicon Valley,3,90,brownfield,baseline,1->0->1,113
+Silicon Valley,3,90,brownfield,relaxed,0->0->0,99008
+Silicon Valley,3,90,brownfield,relaxed,1->1->1,15348
+Silicon Valley,3,90,brownfield,relaxed,1->0->0,2720
+Silicon Valley,3,90,brownfield,relaxed,1->1->0,2461
+Silicon Valley,3,90,brownfield,relaxed,0->1->1,1410
+Silicon Valley,3,90,brownfield,relaxed,0->0->1,1031
+Silicon Valley,3,90,brownfield,relaxed,0->1->0,371
+Silicon Valley,3,90,brownfield,relaxed,1->0->1,108
+Hillsboro-Portland,1,0,newbuild,strict,0->0->0,112559
+Hillsboro-Portland,1,0,newbuild,strict,1->1->1,4186
+Hillsboro-Portland,1,0,newbuild,strict,1->0->0,3325
+Hillsboro-Portland,1,0,newbuild,strict,1->1->0,2052
+Hillsboro-Portland,1,0,newbuild,strict,0->0->1,308
+Hillsboro-Portland,1,0,newbuild,strict,0->1->1,277
+Hillsboro-Portland,1,0,newbuild,strict,0->1->0,252
+Hillsboro-Portland,1,0,newbuild,strict,1->0->1,162
+Hillsboro-Portland,1,0,newbuild,baseline,0->0->0,99846
+Hillsboro-Portland,1,0,newbuild,baseline,1->1->1,12857
+Hillsboro-Portland,1,0,newbuild,baseline,1->0->0,3929
+Hillsboro-Portland,1,0,newbuild,baseline,1->1->0,2924
+Hillsboro-Portland,1,0,newbuild,baseline,0->1->1,1426
+Hillsboro-Portland,1,0,newbuild,baseline,0->0->1,1231
+Hillsboro-Portland,1,0,newbuild,baseline,0->1->0,536
+Hillsboro-Portland,1,0,newbuild,baseline,1->0->1,372
+Hillsboro-Portland,1,0,newbuild,relaxed,0->0->0,81620
+Hillsboro-Portland,1,0,newbuild,relaxed,1->1->1,27543
+Hillsboro-Portland,1,0,newbuild,relaxed,1->0->0,4791
+Hillsboro-Portland,1,0,newbuild,relaxed,1->1->0,3559
+Hillsboro-Portland,1,0,newbuild,relaxed,0->1->1,2506
+Hillsboro-Portland,1,0,newbuild,relaxed,0->0->1,2132
+Hillsboro-Portland,1,0,newbuild,relaxed,1->0->1,499
+Hillsboro-Portland,1,0,newbuild,relaxed,0->1->0,471
+Hillsboro-Portland,1,0,brownfield,strict,0->0->0,103212
+Hillsboro-Portland,1,0,brownfield,strict,1->1->1,11520
+Hillsboro-Portland,1,0,brownfield,strict,1->0->0,3969
+Hillsboro-Portland,1,0,brownfield,strict,1->1->0,2990
+Hillsboro-Portland,1,0,brownfield,strict,0->1->1,520
+Hillsboro-Portland,1,0,brownfield,strict,0->0->1,508
+Hillsboro-Portland,1,0,brownfield,strict,0->1->0,222
+Hillsboro-Portland,1,0,brownfield,strict,1->0->1,180
+Hillsboro-Portland,1,0,brownfield,baseline,0->0->0,84829
+Hillsboro-Portland,1,0,brownfield,baseline,1->1->1,24493
+Hillsboro-Portland,1,0,brownfield,baseline,1->0->0,5057
+Hillsboro-Portland,1,0,brownfield,baseline,1->1->0,4299
+Hillsboro-Portland,1,0,brownfield,baseline,0->1->1,1938
+Hillsboro-Portland,1,0,brownfield,baseline,0->0->1,1609
+Hillsboro-Portland,1,0,brownfield,baseline,0->1->0,507
+Hillsboro-Portland,1,0,brownfield,baseline,1->0->1,389
+Hillsboro-Portland,1,0,brownfield,relaxed,0->0->0,65346
+Hillsboro-Portland,1,0,brownfield,relaxed,1->1->1,41558
+Hillsboro-Portland,1,0,brownfield,relaxed,1->0->0,5803
+Hillsboro-Portland,1,0,brownfield,relaxed,1->1->0,4745
+Hillsboro-Portland,1,0,brownfield,relaxed,0->1->1,2513
+Hillsboro-Portland,1,0,brownfield,relaxed,0->0->1,2265
+Hillsboro-Portland,1,0,brownfield,relaxed,1->0->1,448
+Hillsboro-Portland,1,0,brownfield,relaxed,0->1->0,443
+Hillsboro-Portland,1,45,newbuild,strict,0->0->0,112526
+Hillsboro-Portland,1,45,newbuild,strict,1->1->1,4154
+Hillsboro-Portland,1,45,newbuild,strict,1->0->0,3274
+Hillsboro-Portland,1,45,newbuild,strict,1->1->0,2168
+Hillsboro-Portland,1,45,newbuild,strict,0->0->1,322
+Hillsboro-Portland,1,45,newbuild,strict,0->1->1,262
+Hillsboro-Portland,1,45,newbuild,strict,0->1->0,232
+Hillsboro-Portland,1,45,newbuild,strict,1->0->1,183
+Hillsboro-Portland,1,45,newbuild,baseline,0->0->0,99852
+Hillsboro-Portland,1,45,newbuild,baseline,1->1->1,12943
+Hillsboro-Portland,1,45,newbuild,baseline,1->0->0,3864
+Hillsboro-Portland,1,45,newbuild,baseline,1->1->0,2923
+Hillsboro-Portland,1,45,newbuild,baseline,0->1->1,1437
+Hillsboro-Portland,1,45,newbuild,baseline,0->0->1,1226
+Hillsboro-Portland,1,45,newbuild,baseline,0->1->0,520
+Hillsboro-Portland,1,45,newbuild,baseline,1->0->1,356
+Hillsboro-Portland,1,45,newbuild,relaxed,0->0->0,81470
+Hillsboro-Portland,1,45,newbuild,relaxed,1->1->1,27518
+Hillsboro-Portland,1,45,newbuild,relaxed,1->0->0,4775
+Hillsboro-Portland,1,45,newbuild,relaxed,1->1->0,3714
+Hillsboro-Portland,1,45,newbuild,relaxed,0->1->1,2456
+Hillsboro-Portland,1,45,newbuild,relaxed,0->0->1,2158
+Hillsboro-Portland,1,45,newbuild,relaxed,1->0->1,518
+Hillsboro-Portland,1,45,newbuild,relaxed,0->1->0,512
+Hillsboro-Portland,1,45,brownfield,strict,0->0->0,103114
+Hillsboro-Portland,1,45,brownfield,strict,1->1->1,11540
+Hillsboro-Portland,1,45,brownfield,strict,1->0->0,3977
+Hillsboro-Portland,1,45,brownfield,strict,1->1->0,3015
+Hillsboro-Portland,1,45,brownfield,strict,0->1->1,528
+Hillsboro-Portland,1,45,brownfield,strict,0->0->1,528
+Hillsboro-Portland,1,45,brownfield,strict,0->1->0,230
+Hillsboro-Portland,1,45,brownfield,strict,1->0->1,189
+Hillsboro-Portland,1,45,brownfield,baseline,0->0->0,84768
+Hillsboro-Portland,1,45,brownfield,baseline,1->1->1,24586
+Hillsboro-Portland,1,45,brownfield,baseline,1->0->0,5020
+Hillsboro-Portland,1,45,brownfield,baseline,1->1->0,4288
+Hillsboro-Portland,1,45,brownfield,baseline,0->1->1,1944
+Hillsboro-Portland,1,45,brownfield,baseline,0->0->1,1643
+Hillsboro-Portland,1,45,brownfield,baseline,0->1->0,529
+Hillsboro-Portland,1,45,brownfield,baseline,1->0->1,343
+Hillsboro-Portland,1,45,brownfield,relaxed,0->0->0,65192
+Hillsboro-Portland,1,45,brownfield,relaxed,1->1->1,41440
+Hillsboro-Portland,1,45,brownfield,relaxed,1->0->0,5752
+Hillsboro-Portland,1,45,brownfield,relaxed,1->1->0,4953
+Hillsboro-Portland,1,45,brownfield,relaxed,0->1->1,2614
+Hillsboro-Portland,1,45,brownfield,relaxed,0->0->1,2232
+Hillsboro-Portland,1,45,brownfield,relaxed,0->1->0,500
+Hillsboro-Portland,1,45,brownfield,relaxed,1->0->1,438
+Hillsboro-Portland,2,0,newbuild,strict,0->0->0,112492
+Hillsboro-Portland,2,0,newbuild,strict,1->1->1,3940
+Hillsboro-Portland,2,0,newbuild,strict,1->0->0,3332
+Hillsboro-Portland,2,0,newbuild,strict,1->1->0,2093
+Hillsboro-Portland,2,0,newbuild,strict,0->0->1,299
+Hillsboro-Portland,2,0,newbuild,strict,0->1->1,278
+Hillsboro-Portland,2,0,newbuild,strict,0->1->0,253
+Hillsboro-Portland,2,0,newbuild,strict,1->0->1,178
+Hillsboro-Portland,2,0,newbuild,baseline,0->0->0,99855
+Hillsboro-Portland,2,0,newbuild,baseline,1->1->1,12355
+Hillsboro-Portland,2,0,newbuild,baseline,1->0->0,4142
+Hillsboro-Portland,2,0,newbuild,baseline,1->1->0,2858
+Hillsboro-Portland,2,0,newbuild,baseline,0->1->1,1472
+Hillsboro-Portland,2,0,newbuild,baseline,0->0->1,1236
+Hillsboro-Portland,2,0,newbuild,baseline,0->1->0,547
+Hillsboro-Portland,2,0,newbuild,baseline,1->0->1,400
+Hillsboro-Portland,2,0,newbuild,relaxed,0->0->0,81651
+Hillsboro-Portland,2,0,newbuild,relaxed,1->1->1,26737
+Hillsboro-Portland,2,0,newbuild,relaxed,1->0->0,4987
+Hillsboro-Portland,2,0,newbuild,relaxed,1->1->0,3641
+Hillsboro-Portland,2,0,newbuild,relaxed,0->1->1,2646
+Hillsboro-Portland,2,0,newbuild,relaxed,0->0->1,2142
+Hillsboro-Portland,2,0,newbuild,relaxed,0->1->0,538
+Hillsboro-Portland,2,0,newbuild,relaxed,1->0->1,523
+Hillsboro-Portland,2,0,brownfield,strict,0->0->0,103157
+Hillsboro-Portland,2,0,brownfield,strict,1->1->1,11006
+Hillsboro-Portland,2,0,brownfield,strict,1->0->0,4222
+Hillsboro-Portland,2,0,brownfield,strict,1->1->0,2989
+Hillsboro-Portland,2,0,brownfield,strict,0->1->1,530
+Hillsboro-Portland,2,0,brownfield,strict,0->0->1,525
+Hillsboro-Portland,2,0,brownfield,strict,0->1->0,243
+Hillsboro-Portland,2,0,brownfield,strict,1->0->1,193
+Hillsboro-Portland,2,0,brownfield,baseline,0->0->0,84892
+Hillsboro-Portland,2,0,brownfield,baseline,1->1->1,23794
+Hillsboro-Portland,2,0,brownfield,baseline,1->0->0,5400
+Hillsboro-Portland,2,0,brownfield,baseline,1->1->0,4164
+Hillsboro-Portland,2,0,brownfield,baseline,0->1->1,1979
+Hillsboro-Portland,2,0,brownfield,baseline,0->0->1,1618
+Hillsboro-Portland,2,0,brownfield,baseline,0->1->0,603
+Hillsboro-Portland,2,0,brownfield,baseline,1->0->1,415
+Hillsboro-Portland,2,0,brownfield,relaxed,0->0->0,65392
+Hillsboro-Portland,2,0,brownfield,relaxed,1->1->1,40618
+Hillsboro-Portland,2,0,brownfield,relaxed,1->0->0,6027
+Hillsboro-Portland,2,0,brownfield,relaxed,1->1->0,4885
+Hillsboro-Portland,2,0,brownfield,relaxed,0->1->1,2671
+Hillsboro-Portland,2,0,brownfield,relaxed,0->0->1,2247
+Hillsboro-Portland,2,0,brownfield,relaxed,0->1->0,543
+Hillsboro-Portland,2,0,brownfield,relaxed,1->0->1,482
+Hillsboro-Portland,2,45,newbuild,strict,0->0->0,112458
+Hillsboro-Portland,2,45,newbuild,strict,1->1->1,4030
+Hillsboro-Portland,2,45,newbuild,strict,1->0->0,3354
+Hillsboro-Portland,2,45,newbuild,strict,1->1->0,1985
+Hillsboro-Portland,2,45,newbuild,strict,0->0->1,314
+Hillsboro-Portland,2,45,newbuild,strict,0->1->1,274
+Hillsboro-Portland,2,45,newbuild,strict,0->1->0,254
+Hillsboro-Portland,2,45,newbuild,strict,1->0->1,196
+Hillsboro-Portland,2,45,newbuild,baseline,0->0->0,99813
+Hillsboro-Portland,2,45,newbuild,baseline,1->1->1,12596
+Hillsboro-Portland,2,45,newbuild,baseline,1->0->0,3990
+Hillsboro-Portland,2,45,newbuild,baseline,1->1->0,2764
+Hillsboro-Portland,2,45,newbuild,baseline,0->1->1,1526
+Hillsboro-Portland,2,45,newbuild,baseline,0->0->1,1235
+Hillsboro-Portland,2,45,newbuild,baseline,0->1->0,559
+Hillsboro-Portland,2,45,newbuild,baseline,1->0->1,382
+Hillsboro-Portland,2,45,newbuild,relaxed,0->0->0,81724
+Hillsboro-Portland,2,45,newbuild,relaxed,1->1->1,26995
+Hillsboro-Portland,2,45,newbuild,relaxed,1->0->0,4854
+Hillsboro-Portland,2,45,newbuild,relaxed,1->1->0,3646
+Hillsboro-Portland,2,45,newbuild,relaxed,0->1->1,2578
+Hillsboro-Portland,2,45,newbuild,relaxed,0->0->1,2035
+Hillsboro-Portland,2,45,newbuild,relaxed,0->1->0,529
+Hillsboro-Portland,2,45,newbuild,relaxed,1->0->1,504
+Hillsboro-Portland,2,45,brownfield,strict,0->0->0,103157
+Hillsboro-Portland,2,45,brownfield,strict,1->1->1,11241
+Hillsboro-Portland,2,45,brownfield,strict,1->0->0,4112
+Hillsboro-Portland,2,45,brownfield,strict,1->1->0,2913
+Hillsboro-Portland,2,45,brownfield,strict,0->1->1,514
+Hillsboro-Portland,2,45,brownfield,strict,0->0->1,508
+Hillsboro-Portland,2,45,brownfield,strict,0->1->0,226
+Hillsboro-Portland,2,45,brownfield,strict,1->0->1,194
+Hillsboro-Portland,2,45,brownfield,baseline,0->0->0,84822
+Hillsboro-Portland,2,45,brownfield,baseline,1->1->1,23922
+Hillsboro-Portland,2,45,brownfield,baseline,1->0->0,5231
+Hillsboro-Portland,2,45,brownfield,baseline,1->1->0,4244
+Hillsboro-Portland,2,45,brownfield,baseline,0->1->1,2046
+Hillsboro-Portland,2,45,brownfield,baseline,0->0->1,1611
+Hillsboro-Portland,2,45,brownfield,baseline,0->1->0,577
+Hillsboro-Portland,2,45,brownfield,baseline,1->0->1,412
+Hillsboro-Portland,2,45,brownfield,relaxed,0->0->0,65439
+Hillsboro-Portland,2,45,brownfield,relaxed,1->1->1,40765
+Hillsboro-Portland,2,45,brownfield,relaxed,1->0->0,5969
+Hillsboro-Portland,2,45,brownfield,relaxed,1->1->0,4860
+Hillsboro-Portland,2,45,brownfield,relaxed,0->1->1,2690
+Hillsboro-Portland,2,45,brownfield,relaxed,0->0->1,2121
+Hillsboro-Portland,2,45,brownfield,relaxed,0->1->0,533
+Hillsboro-Portland,2,45,brownfield,relaxed,1->0->1,488
+Hillsboro-Portland,2,90,newbuild,strict,0->0->0,112504
+Hillsboro-Portland,2,90,newbuild,strict,1->1->1,3972
+Hillsboro-Portland,2,90,newbuild,strict,1->0->0,3344
+Hillsboro-Portland,2,90,newbuild,strict,1->1->0,2026
+Hillsboro-Portland,2,90,newbuild,strict,0->0->1,300
+Hillsboro-Portland,2,90,newbuild,strict,0->1->1,289
+Hillsboro-Portland,2,90,newbuild,strict,0->1->0,255
+Hillsboro-Portland,2,90,newbuild,strict,1->0->1,175
+Hillsboro-Portland,2,90,newbuild,baseline,0->0->0,99832
+Hillsboro-Portland,2,90,newbuild,baseline,1->1->1,12563
+Hillsboro-Portland,2,90,newbuild,baseline,1->0->0,3993
+Hillsboro-Portland,2,90,newbuild,baseline,1->1->0,2738
+Hillsboro-Portland,2,90,newbuild,baseline,0->1->1,1583
+Hillsboro-Portland,2,90,newbuild,baseline,0->0->1,1183
+Hillsboro-Portland,2,90,newbuild,baseline,0->1->0,556
+Hillsboro-Portland,2,90,newbuild,baseline,1->0->1,417
+Hillsboro-Portland,2,90,newbuild,relaxed,0->0->0,81634
+Hillsboro-Portland,2,90,newbuild,relaxed,1->1->1,26942
+Hillsboro-Portland,2,90,newbuild,relaxed,1->0->0,4905
+Hillsboro-Portland,2,90,newbuild,relaxed,1->1->0,3577
+Hillsboro-Portland,2,90,newbuild,relaxed,0->1->1,2641
+Hillsboro-Portland,2,90,newbuild,relaxed,0->0->1,2087
+Hillsboro-Portland,2,90,newbuild,relaxed,1->0->1,559
+Hillsboro-Portland,2,90,newbuild,relaxed,0->1->0,520
+Hillsboro-Portland,2,90,brownfield,strict,0->0->0,103131
+Hillsboro-Portland,2,90,brownfield,strict,1->1->1,11209
+Hillsboro-Portland,2,90,brownfield,strict,1->0->0,4110
+Hillsboro-Portland,2,90,brownfield,strict,1->1->0,2935
+Hillsboro-Portland,2,90,brownfield,strict,0->1->1,537
+Hillsboro-Portland,2,90,brownfield,strict,0->0->1,496
+Hillsboro-Portland,2,90,brownfield,strict,0->1->0,250
+Hillsboro-Portland,2,90,brownfield,strict,1->0->1,197
+Hillsboro-Portland,2,90,brownfield,baseline,0->0->0,84671
+Hillsboro-Portland,2,90,brownfield,baseline,1->1->1,24095
+Hillsboro-Portland,2,90,brownfield,baseline,1->0->0,5204
+Hillsboro-Portland,2,90,brownfield,baseline,1->1->0,4123
+Hillsboro-Portland,2,90,brownfield,baseline,0->1->1,2114
+Hillsboro-Portland,2,90,brownfield,baseline,0->0->1,1639
+Hillsboro-Portland,2,90,brownfield,baseline,0->1->0,606
+Hillsboro-Portland,2,90,brownfield,baseline,1->0->1,413
+Hillsboro-Portland,2,90,brownfield,relaxed,0->0->0,65223
+Hillsboro-Portland,2,90,brownfield,relaxed,1->1->1,40903
+Hillsboro-Portland,2,90,brownfield,relaxed,1->0->0,5950
+Hillsboro-Portland,2,90,brownfield,relaxed,1->1->0,4799
+Hillsboro-Portland,2,90,brownfield,relaxed,0->1->1,2720
+Hillsboro-Portland,2,90,brownfield,relaxed,0->0->1,2153
+Hillsboro-Portland,2,90,brownfield,relaxed,1->0->1,563
+Hillsboro-Portland,2,90,brownfield,relaxed,0->1->0,554
+Hillsboro-Portland,3,0,newbuild,strict,0->0->0,112713
+Hillsboro-Portland,3,0,newbuild,strict,1->1->1,3654
+Hillsboro-Portland,3,0,newbuild,strict,1->0->0,3116
+Hillsboro-Portland,3,0,newbuild,strict,1->1->0,1978
+Hillsboro-Portland,3,0,newbuild,strict,0->0->1,306
+Hillsboro-Portland,3,0,newbuild,strict,0->1->1,297
+Hillsboro-Portland,3,0,newbuild,strict,0->1->0,245
+Hillsboro-Portland,3,0,newbuild,strict,1->0->1,148
+Hillsboro-Portland,3,0,newbuild,baseline,0->0->0,100279
+Hillsboro-Portland,3,0,newbuild,baseline,1->1->1,11821
+Hillsboro-Portland,3,0,newbuild,baseline,1->0->0,3810
+Hillsboro-Portland,3,0,newbuild,baseline,1->1->0,2882
+Hillsboro-Portland,3,0,newbuild,baseline,0->1->1,1446
+Hillsboro-Portland,3,0,newbuild,baseline,0->0->1,1276
+Hillsboro-Portland,3,0,newbuild,baseline,0->1->0,548
+Hillsboro-Portland,3,0,newbuild,baseline,1->0->1,395
+Hillsboro-Portland,3,0,newbuild,relaxed,0->0->0,82492
+Hillsboro-Portland,3,0,newbuild,relaxed,1->1->1,25568
+Hillsboro-Portland,3,0,newbuild,relaxed,1->0->0,4561
+Hillsboro-Portland,3,0,newbuild,relaxed,1->1->0,3787
+Hillsboro-Portland,3,0,newbuild,relaxed,0->1->1,2694
+Hillsboro-Portland,3,0,newbuild,relaxed,0->0->1,2226
+Hillsboro-Portland,3,0,newbuild,relaxed,0->1->0,568
+Hillsboro-Portland,3,0,newbuild,relaxed,1->0->1,561
+Hillsboro-Portland,3,0,brownfield,strict,0->0->0,103608
+Hillsboro-Portland,3,0,brownfield,strict,1->1->1,10447
+Hillsboro-Portland,3,0,brownfield,strict,1->0->0,3973
+Hillsboro-Portland,3,0,brownfield,strict,1->1->0,2945
+Hillsboro-Portland,3,0,brownfield,strict,0->0->1,537
+Hillsboro-Portland,3,0,brownfield,strict,0->1->1,513
+Hillsboro-Portland,3,0,brownfield,strict,0->1->0,241
+Hillsboro-Portland,3,0,brownfield,strict,1->0->1,193
+Hillsboro-Portland,3,0,brownfield,baseline,0->0->0,85437
+Hillsboro-Portland,3,0,brownfield,baseline,1->1->1,23001
+Hillsboro-Portland,3,0,brownfield,baseline,1->0->0,5095
+Hillsboro-Portland,3,0,brownfield,baseline,1->1->0,4323
+Hillsboro-Portland,3,0,brownfield,baseline,0->1->1,1947
+Hillsboro-Portland,3,0,brownfield,baseline,0->0->1,1681
+Hillsboro-Portland,3,0,brownfield,baseline,0->1->0,581
+Hillsboro-Portland,3,0,brownfield,baseline,1->0->1,392
+Hillsboro-Portland,3,0,brownfield,relaxed,0->0->0,66155
+Hillsboro-Portland,3,0,brownfield,relaxed,1->1->1,39668
+Hillsboro-Portland,3,0,brownfield,relaxed,1->0->0,5660
+Hillsboro-Portland,3,0,brownfield,relaxed,1->1->0,5088
+Hillsboro-Portland,3,0,brownfield,relaxed,0->1->1,2534
+Hillsboro-Portland,3,0,brownfield,relaxed,0->0->1,2263
+Hillsboro-Portland,3,0,brownfield,relaxed,0->1->0,579
+Hillsboro-Portland,3,0,brownfield,relaxed,1->0->1,510
+Hillsboro-Portland,3,45,newbuild,strict,0->0->0,112505
+Hillsboro-Portland,3,45,newbuild,strict,1->1->1,3746
+Hillsboro-Portland,3,45,newbuild,strict,1->0->0,3289
+Hillsboro-Portland,3,45,newbuild,strict,1->1->0,1906
+Hillsboro-Portland,3,45,newbuild,strict,0->0->1,300
+Hillsboro-Portland,3,45,newbuild,strict,0->1->1,262
+Hillsboro-Portland,3,45,newbuild,strict,0->1->0,256
+Hillsboro-Portland,3,45,newbuild,strict,1->0->1,193
+Hillsboro-Portland,3,45,newbuild,baseline,0->0->0,99820
+Hillsboro-Portland,3,45,newbuild,baseline,1->1->1,11989
+Hillsboro-Portland,3,45,newbuild,baseline,1->0->0,4057
+Hillsboro-Portland,3,45,newbuild,baseline,1->1->0,2667
+Hillsboro-Portland,3,45,newbuild,baseline,0->1->1,1623
+Hillsboro-Portland,3,45,newbuild,baseline,0->0->1,1269
+Hillsboro-Portland,3,45,newbuild,baseline,0->1->0,616
+Hillsboro-Portland,3,45,newbuild,baseline,1->0->1,416
+Hillsboro-Portland,3,45,newbuild,relaxed,0->0->0,82117
+Hillsboro-Portland,3,45,newbuild,relaxed,1->1->1,25819
+Hillsboro-Portland,3,45,newbuild,relaxed,1->0->0,4992
+Hillsboro-Portland,3,45,newbuild,relaxed,1->1->0,3618
+Hillsboro-Portland,3,45,newbuild,relaxed,0->1->1,2666
+Hillsboro-Portland,3,45,newbuild,relaxed,0->0->1,2134
+Hillsboro-Portland,3,45,newbuild,relaxed,0->1->0,567
+Hillsboro-Portland,3,45,newbuild,relaxed,1->0->1,544
+Hillsboro-Portland,3,45,brownfield,strict,0->0->0,103246
+Hillsboro-Portland,3,45,brownfield,strict,1->1->1,10632
+Hillsboro-Portland,3,45,brownfield,strict,1->0->0,4299
+Hillsboro-Portland,3,45,brownfield,strict,1->1->0,2814
+Hillsboro-Portland,3,45,brownfield,strict,0->1->1,521
+Hillsboro-Portland,3,45,brownfield,strict,0->0->1,487
+Hillsboro-Portland,3,45,brownfield,strict,0->1->0,248
+Hillsboro-Portland,3,45,brownfield,strict,1->0->1,210
+Hillsboro-Portland,3,45,brownfield,baseline,0->0->0,84771
+Hillsboro-Portland,3,45,brownfield,baseline,1->1->1,23124
+Hillsboro-Portland,3,45,brownfield,baseline,1->0->0,5389
+Hillsboro-Portland,3,45,brownfield,baseline,1->1->0,4164
+Hillsboro-Portland,3,45,brownfield,baseline,0->1->1,2173
+Hillsboro-Portland,3,45,brownfield,baseline,0->0->1,1695
+Hillsboro-Portland,3,45,brownfield,baseline,0->1->0,653
+Hillsboro-Portland,3,45,brownfield,baseline,1->0->1,488
+Hillsboro-Portland,3,45,brownfield,relaxed,0->0->0,65595
+Hillsboro-Portland,3,45,brownfield,relaxed,1->1->1,39692
+Hillsboro-Portland,3,45,brownfield,relaxed,1->0->0,6151
+Hillsboro-Portland,3,45,brownfield,relaxed,1->1->0,4914
+Hillsboro-Portland,3,45,brownfield,relaxed,0->1->1,2805
+Hillsboro-Portland,3,45,brownfield,relaxed,0->0->1,2122
+Hillsboro-Portland,3,45,brownfield,relaxed,0->1->0,623
+Hillsboro-Portland,3,45,brownfield,relaxed,1->0->1,555
+Hillsboro-Portland,3,90,newbuild,strict,0->0->0,112701
+Hillsboro-Portland,3,90,newbuild,strict,1->1->1,3695
+Hillsboro-Portland,3,90,newbuild,strict,1->0->0,3057
+Hillsboro-Portland,3,90,newbuild,strict,1->1->0,1955
+Hillsboro-Portland,3,90,newbuild,strict,0->0->1,349
+Hillsboro-Portland,3,90,newbuild,strict,0->1->1,303
+Hillsboro-Portland,3,90,newbuild,strict,0->1->0,231
+Hillsboro-Portland,3,90,newbuild,strict,1->0->1,166
+Hillsboro-Portland,3,90,newbuild,baseline,0->0->0,100225
+Hillsboro-Portland,3,90,newbuild,baseline,1->1->1,12034
+Hillsboro-Portland,3,90,newbuild,baseline,1->0->0,3663
+Hillsboro-Portland,3,90,newbuild,baseline,1->1->0,2809
+Hillsboro-Portland,3,90,newbuild,baseline,0->1->1,1540
+Hillsboro-Portland,3,90,newbuild,baseline,0->0->1,1248
+Hillsboro-Portland,3,90,newbuild,baseline,0->1->0,554
+Hillsboro-Portland,3,90,newbuild,baseline,1->0->1,384
+Hillsboro-Portland,3,90,newbuild,relaxed,0->0->0,82384
+Hillsboro-Portland,3,90,newbuild,relaxed,1->1->1,25894
+Hillsboro-Portland,3,90,newbuild,relaxed,1->0->0,4553
+Hillsboro-Portland,3,90,newbuild,relaxed,1->1->0,3674
+Hillsboro-Portland,3,90,newbuild,relaxed,0->1->1,2754
+Hillsboro-Portland,3,90,newbuild,relaxed,0->0->1,2135
+Hillsboro-Portland,3,90,newbuild,relaxed,0->1->0,578
+Hillsboro-Portland,3,90,newbuild,relaxed,1->0->1,485
+Hillsboro-Portland,3,90,brownfield,strict,0->0->0,103486
+Hillsboro-Portland,3,90,brownfield,strict,1->1->1,10642
+Hillsboro-Portland,3,90,brownfield,strict,1->0->0,3839
+Hillsboro-Portland,3,90,brownfield,strict,1->1->0,2985
+Hillsboro-Portland,3,90,brownfield,strict,0->0->1,540
+Hillsboro-Portland,3,90,brownfield,strict,0->1->1,522
+Hillsboro-Portland,3,90,brownfield,strict,0->1->0,228
+Hillsboro-Portland,3,90,brownfield,strict,1->0->1,215
+Hillsboro-Portland,3,90,brownfield,baseline,0->0->0,85188
+Hillsboro-Portland,3,90,brownfield,baseline,1->1->1,23499
+Hillsboro-Portland,3,90,brownfield,baseline,1->0->0,4887
+Hillsboro-Portland,3,90,brownfield,baseline,1->1->0,4197
+Hillsboro-Portland,3,90,brownfield,baseline,0->1->1,1959
+Hillsboro-Portland,3,90,brownfield,baseline,0->0->1,1741
+Hillsboro-Portland,3,90,brownfield,baseline,0->1->0,589
+Hillsboro-Portland,3,90,brownfield,baseline,1->0->1,397
+Hillsboro-Portland,3,90,brownfield,relaxed,0->0->0,65908
+Hillsboro-Portland,3,90,brownfield,relaxed,1->1->1,40067
+Hillsboro-Portland,3,90,brownfield,relaxed,1->0->0,5529
+Hillsboro-Portland,3,90,brownfield,relaxed,1->1->0,5117
+Hillsboro-Portland,3,90,brownfield,relaxed,0->1->1,2610
+Hillsboro-Portland,3,90,brownfield,relaxed,0->0->1,2188
+Hillsboro-Portland,3,90,brownfield,relaxed,0->1->0,568
+Hillsboro-Portland,3,90,brownfield,relaxed,1->0->1,470
+Columbus,1,0,newbuild,strict,0->0->0,62718
+Columbus,1,0,newbuild,strict,1->1->1,38621
+Columbus,1,0,newbuild,strict,1->0->0,8113
+Columbus,1,0,newbuild,strict,1->1->0,6552
+Columbus,1,0,newbuild,strict,0->1->1,2499
+Columbus,1,0,newbuild,strict,0->0->1,2385
+Columbus,1,0,newbuild,strict,1->0->1,1374
+Columbus,1,0,newbuild,strict,0->1->0,859
+Columbus,1,0,newbuild,baseline,1->1->1,69498
+Columbus,1,0,newbuild,baseline,0->0->0,38072
+Columbus,1,0,newbuild,baseline,1->0->0,4374
+Columbus,1,0,newbuild,baseline,1->1->0,4040
+Columbus,1,0,newbuild,baseline,0->1->1,3946
+Columbus,1,0,newbuild,baseline,0->0->1,2122
+Columbus,1,0,newbuild,baseline,1->0->1,670
+Columbus,1,0,newbuild,baseline,0->1->0,399
+Columbus,1,0,newbuild,relaxed,1->1->1,81512
+Columbus,1,0,newbuild,relaxed,0->0->0,30466
+Columbus,1,0,newbuild,relaxed,1->0->0,3958
+Columbus,1,0,newbuild,relaxed,1->1->0,3711
+Columbus,1,0,newbuild,relaxed,0->1->1,1937
+Columbus,1,0,newbuild,relaxed,0->0->1,1020
+Columbus,1,0,newbuild,relaxed,1->0->1,302
+Columbus,1,0,newbuild,relaxed,0->1->0,215
+Columbus,1,0,brownfield,strict,1->1->1,71401
+Columbus,1,0,brownfield,strict,0->0->0,33496
+Columbus,1,0,brownfield,strict,1->0->0,6000
+Columbus,1,0,brownfield,strict,1->1->0,5544
+Columbus,1,0,brownfield,strict,0->1->1,2589
+Columbus,1,0,brownfield,strict,0->0->1,2558
+Columbus,1,0,brownfield,strict,1->0->1,998
+Columbus,1,0,brownfield,strict,0->1->0,535
+Columbus,1,0,brownfield,baseline,1->1->1,91820
+Columbus,1,0,brownfield,baseline,0->0->0,17094
+Columbus,1,0,brownfield,baseline,1->1->0,4870
+Columbus,1,0,brownfield,baseline,1->0->0,4723
+Columbus,1,0,brownfield,baseline,0->1->1,2389
+Columbus,1,0,brownfield,baseline,0->0->1,1449
+Columbus,1,0,brownfield,baseline,1->0->1,466
+Columbus,1,0,brownfield,baseline,0->1->0,310
+Columbus,1,0,brownfield,relaxed,1->1->1,98991
+Columbus,1,0,brownfield,relaxed,0->0->0,12324
+Columbus,1,0,brownfield,relaxed,1->1->0,4735
+Columbus,1,0,brownfield,relaxed,1->0->0,4416
+Columbus,1,0,brownfield,relaxed,0->1->1,1427
+Columbus,1,0,brownfield,relaxed,0->0->1,850
+Columbus,1,0,brownfield,relaxed,1->0->1,220
+Columbus,1,0,brownfield,relaxed,0->1->0,158
+Columbus,1,45,newbuild,strict,0->0->0,62804
+Columbus,1,45,newbuild,strict,1->1->1,38677
+Columbus,1,45,newbuild,strict,1->0->0,8001
+Columbus,1,45,newbuild,strict,1->1->0,6586
+Columbus,1,45,newbuild,strict,0->1->1,2468
+Columbus,1,45,newbuild,strict,0->0->1,2347
+Columbus,1,45,newbuild,strict,1->0->1,1346
+Columbus,1,45,newbuild,strict,0->1->0,892
+Columbus,1,45,newbuild,baseline,1->1->1,69334
+Columbus,1,45,newbuild,baseline,0->0->0,38061
+Columbus,1,45,newbuild,baseline,1->0->0,4331
+Columbus,1,45,newbuild,baseline,1->1->0,4262
+Columbus,1,45,newbuild,baseline,0->1->1,3897
+Columbus,1,45,newbuild,baseline,0->0->1,2143
+Columbus,1,45,newbuild,baseline,1->0->1,682
+Columbus,1,45,newbuild,baseline,0->1->0,411
+Columbus,1,45,newbuild,relaxed,1->1->1,81372
+Columbus,1,45,newbuild,relaxed,0->0->0,30457
+Columbus,1,45,newbuild,relaxed,1->1->0,4000
+Columbus,1,45,newbuild,relaxed,1->0->0,3938
+Columbus,1,45,newbuild,relaxed,0->1->1,1822
+Columbus,1,45,newbuild,relaxed,0->0->1,995
+Columbus,1,45,newbuild,relaxed,1->0->1,293
+Columbus,1,45,newbuild,relaxed,0->1->0,244
+Columbus,1,45,brownfield,strict,1->1->1,71219
+Columbus,1,45,brownfield,strict,0->0->0,33505
+Columbus,1,45,brownfield,strict,1->0->0,6035
+Columbus,1,45,brownfield,strict,1->1->0,5770
+Columbus,1,45,brownfield,strict,0->1->1,2607
+Columbus,1,45,brownfield,strict,0->0->1,2472
+Columbus,1,45,brownfield,strict,1->0->1,968
+Columbus,1,45,brownfield,strict,0->1->0,545
+Columbus,1,45,brownfield,baseline,1->1->1,91392
+Columbus,1,45,brownfield,baseline,0->0->0,17197
+Columbus,1,45,brownfield,baseline,1->1->0,5301
+Columbus,1,45,brownfield,baseline,1->0->0,4674
+Columbus,1,45,brownfield,baseline,0->1->1,2311
+Columbus,1,45,brownfield,baseline,0->0->1,1462
+Columbus,1,45,brownfield,baseline,1->0->1,462
+Columbus,1,45,brownfield,baseline,0->1->0,322
+Columbus,1,45,brownfield,relaxed,1->1->1,98459
+Columbus,1,45,brownfield,relaxed,0->0->0,12445
+Columbus,1,45,brownfield,relaxed,1->1->0,5148
+Columbus,1,45,brownfield,relaxed,1->0->0,4472
+Columbus,1,45,brownfield,relaxed,0->1->1,1419
+Columbus,1,45,brownfield,relaxed,0->0->1,791
+Columbus,1,45,brownfield,relaxed,1->0->1,195
+Columbus,1,45,brownfield,relaxed,0->1->0,192
+Columbus,2,0,newbuild,strict,0->0->0,62560
+Columbus,2,0,newbuild,strict,1->1->1,37863
+Columbus,2,0,newbuild,strict,1->0->0,8464
+Columbus,2,0,newbuild,strict,1->1->0,6480
+Columbus,2,0,newbuild,strict,0->1->1,2671
+Columbus,2,0,newbuild,strict,0->0->1,2549
+Columbus,2,0,newbuild,strict,1->0->1,1396
+Columbus,2,0,newbuild,strict,0->1->0,882
+Columbus,2,0,newbuild,baseline,1->1->1,68724
+Columbus,2,0,newbuild,baseline,0->0->0,38100
+Columbus,2,0,newbuild,baseline,1->0->0,4470
+Columbus,2,0,newbuild,baseline,1->1->0,4220
+Columbus,2,0,newbuild,baseline,0->1->1,4036
+Columbus,2,0,newbuild,baseline,0->0->1,2136
+Columbus,2,0,newbuild,baseline,1->0->1,724
+Columbus,2,0,newbuild,baseline,0->1->0,455
+Columbus,2,0,newbuild,relaxed,1->1->1,80645
+Columbus,2,0,newbuild,relaxed,0->0->0,30695
+Columbus,2,0,newbuild,relaxed,1->0->0,4042
+Columbus,2,0,newbuild,relaxed,1->1->0,3935
+Columbus,2,0,newbuild,relaxed,0->1->1,1963
+Columbus,2,0,newbuild,relaxed,0->0->1,993
+Columbus,2,0,newbuild,relaxed,1->0->1,332
+Columbus,2,0,newbuild,relaxed,0->1->0,260
+Columbus,2,0,brownfield,strict,1->1->1,70590
+Columbus,2,0,brownfield,strict,0->0->0,33465
+Columbus,2,0,brownfield,strict,1->0->0,6270
+Columbus,2,0,brownfield,strict,1->1->0,5680
+Columbus,2,0,brownfield,strict,0->1->1,2710
+Columbus,2,0,brownfield,strict,0->0->1,2512
+Columbus,2,0,brownfield,strict,1->0->1,1013
+Columbus,2,0,brownfield,strict,0->1->0,625
+Columbus,2,0,brownfield,baseline,1->1->1,90888
+Columbus,2,0,brownfield,baseline,0->0->0,17215
+Columbus,2,0,brownfield,baseline,1->1->0,5148
+Columbus,2,0,brownfield,baseline,1->0->0,4838
+Columbus,2,0,brownfield,baseline,0->1->1,2525
+Columbus,2,0,brownfield,baseline,0->0->1,1434
+Columbus,2,0,brownfield,baseline,1->0->1,493
+Columbus,2,0,brownfield,baseline,0->1->0,324
+Columbus,2,0,brownfield,relaxed,1->1->1,98233
+Columbus,2,0,brownfield,relaxed,0->0->0,12569
+Columbus,2,0,brownfield,relaxed,1->1->0,4921
+Columbus,2,0,brownfield,relaxed,1->0->0,4473
+Columbus,2,0,brownfield,relaxed,0->1->1,1478
+Columbus,2,0,brownfield,relaxed,0->0->1,756
+Columbus,2,0,brownfield,relaxed,1->0->1,227
+Columbus,2,0,brownfield,relaxed,0->1->0,208
+Columbus,2,45,newbuild,strict,0->0->0,62735
+Columbus,2,45,newbuild,strict,1->1->1,38131
+Columbus,2,45,newbuild,strict,1->0->0,8235
+Columbus,2,45,newbuild,strict,1->1->0,6393
+Columbus,2,45,newbuild,strict,0->1->1,2577
+Columbus,2,45,newbuild,strict,0->0->1,2528
+Columbus,2,45,newbuild,strict,1->0->1,1334
+Columbus,2,45,newbuild,strict,0->1->0,932
+Columbus,2,45,newbuild,baseline,1->1->1,69096
+Columbus,2,45,newbuild,baseline,0->0->0,37931
+Columbus,2,45,newbuild,baseline,1->0->0,4562
+Columbus,2,45,newbuild,baseline,1->1->0,4095
+Columbus,2,45,newbuild,baseline,0->1->1,3992
+Columbus,2,45,newbuild,baseline,0->0->1,2094
+Columbus,2,45,newbuild,baseline,1->0->1,685
+Columbus,2,45,newbuild,baseline,0->1->0,410
+Columbus,2,45,newbuild,relaxed,1->1->1,80918
+Columbus,2,45,newbuild,relaxed,0->0->0,30502
+Columbus,2,45,newbuild,relaxed,1->0->0,4113
+Columbus,2,45,newbuild,relaxed,1->1->0,3858
+Columbus,2,45,newbuild,relaxed,0->1->1,1884
+Columbus,2,45,newbuild,relaxed,0->0->1,1030
+Columbus,2,45,newbuild,relaxed,1->0->1,301
+Columbus,2,45,newbuild,relaxed,0->1->0,259
+Columbus,2,45,brownfield,strict,1->1->1,71015
+Columbus,2,45,brownfield,strict,0->0->0,33300
+Columbus,2,45,brownfield,strict,1->0->0,6296
+Columbus,2,45,brownfield,strict,1->1->0,5571
+Columbus,2,45,brownfield,strict,0->1->1,2631
+Columbus,2,45,brownfield,strict,0->0->1,2523
+Columbus,2,45,brownfield,strict,1->0->1,952
+Columbus,2,45,brownfield,strict,0->1->0,577
+Columbus,2,45,brownfield,baseline,1->1->1,90890
+Columbus,2,45,brownfield,baseline,0->0->0,17181
+Columbus,2,45,brownfield,baseline,1->1->0,5105
+Columbus,2,45,brownfield,baseline,1->0->0,5083
+Columbus,2,45,brownfield,baseline,0->1->1,2468
+Columbus,2,45,brownfield,baseline,0->0->1,1388
+Columbus,2,45,brownfield,baseline,1->0->1,466
+Columbus,2,45,brownfield,baseline,0->1->0,284
+Columbus,2,45,brownfield,relaxed,1->1->1,97962
+Columbus,2,45,brownfield,relaxed,0->0->0,12507
+Columbus,2,45,brownfield,relaxed,1->1->0,4998
+Columbus,2,45,brownfield,relaxed,1->0->0,4839
+Columbus,2,45,brownfield,relaxed,0->1->1,1388
+Columbus,2,45,brownfield,relaxed,0->0->1,759
+Columbus,2,45,brownfield,relaxed,1->0->1,212
+Columbus,2,45,brownfield,relaxed,0->1->0,200
+Columbus,2,90,newbuild,strict,0->0->0,62950
+Columbus,2,90,newbuild,strict,1->1->1,37819
+Columbus,2,90,newbuild,strict,1->0->0,8314
+Columbus,2,90,newbuild,strict,1->1->0,6451
+Columbus,2,90,newbuild,strict,0->1->1,2651
+Columbus,2,90,newbuild,strict,0->0->1,2414
+Columbus,2,90,newbuild,strict,1->0->1,1383
+Columbus,2,90,newbuild,strict,0->1->0,883
+Columbus,2,90,newbuild,baseline,1->1->1,68570
+Columbus,2,90,newbuild,baseline,0->0->0,38342
+Columbus,2,90,newbuild,baseline,1->0->0,4645
+Columbus,2,90,newbuild,baseline,1->1->0,4141
+Columbus,2,90,newbuild,baseline,0->1->1,3968
+Columbus,2,90,newbuild,baseline,0->0->1,2055
+Columbus,2,90,newbuild,baseline,1->0->1,712
+Columbus,2,90,newbuild,baseline,0->1->0,432
+Columbus,2,90,newbuild,relaxed,1->1->1,80387
+Columbus,2,90,newbuild,relaxed,0->0->0,30831
+Columbus,2,90,newbuild,relaxed,1->0->0,4200
+Columbus,2,90,newbuild,relaxed,1->1->0,3896
+Columbus,2,90,newbuild,relaxed,0->1->1,1912
+Columbus,2,90,newbuild,relaxed,0->0->1,1068
+Columbus,2,90,newbuild,relaxed,1->0->1,300
+Columbus,2,90,newbuild,relaxed,0->1->0,271
+Columbus,2,90,brownfield,strict,1->1->1,70681
+Columbus,2,90,brownfield,strict,0->0->0,33665
+Columbus,2,90,brownfield,strict,1->0->0,6350
+Columbus,2,90,brownfield,strict,1->1->0,5498
+Columbus,2,90,brownfield,strict,0->1->1,2699
+Columbus,2,90,brownfield,strict,0->0->1,2438
+Columbus,2,90,brownfield,strict,1->0->1,969
+Columbus,2,90,brownfield,strict,0->1->0,565
+Columbus,2,90,brownfield,baseline,1->1->1,90775
+Columbus,2,90,brownfield,baseline,0->0->0,17383
+Columbus,2,90,brownfield,baseline,1->0->0,5073
+Columbus,2,90,brownfield,baseline,1->1->0,5042
+Columbus,2,90,brownfield,baseline,0->1->1,2411
+Columbus,2,90,brownfield,baseline,0->0->1,1409
+Columbus,2,90,brownfield,baseline,1->0->1,464
+Columbus,2,90,brownfield,baseline,0->1->0,308
+Columbus,2,90,brownfield,relaxed,1->1->1,97815
+Columbus,2,90,brownfield,relaxed,0->0->0,12731
+Columbus,2,90,brownfield,relaxed,1->1->0,4966
+Columbus,2,90,brownfield,relaxed,1->0->0,4808
+Columbus,2,90,brownfield,relaxed,0->1->1,1392
+Columbus,2,90,brownfield,relaxed,0->0->1,778
+Columbus,2,90,brownfield,relaxed,1->0->1,188
+Columbus,2,90,brownfield,relaxed,0->1->0,187
+Columbus,3,0,newbuild,strict,0->0->0,63288
+Columbus,3,0,newbuild,strict,1->1->1,37050
+Columbus,3,0,newbuild,strict,1->0->0,8007
+Columbus,3,0,newbuild,strict,1->1->0,6530
+Columbus,3,0,newbuild,strict,0->1->1,2685
+Columbus,3,0,newbuild,strict,0->0->1,2586
+Columbus,3,0,newbuild,strict,1->0->1,1395
+Columbus,3,0,newbuild,strict,0->1->0,916
+Columbus,3,0,newbuild,baseline,1->1->1,67651
+Columbus,3,0,newbuild,baseline,0->0->0,38630
+Columbus,3,0,newbuild,baseline,1->0->0,4398
+Columbus,3,0,newbuild,baseline,1->1->0,4358
+Columbus,3,0,newbuild,baseline,0->1->1,4080
+Columbus,3,0,newbuild,baseline,0->0->1,2186
+Columbus,3,0,newbuild,baseline,1->0->1,734
+Columbus,3,0,newbuild,baseline,0->1->0,420
+Columbus,3,0,newbuild,relaxed,1->1->1,78980
+Columbus,3,0,newbuild,relaxed,0->0->0,31318
+Columbus,3,0,newbuild,relaxed,1->1->0,4106
+Columbus,3,0,newbuild,relaxed,1->0->0,4049
+Columbus,3,0,newbuild,relaxed,0->1->1,2250
+Columbus,3,0,newbuild,relaxed,0->0->1,1137
+Columbus,3,0,newbuild,relaxed,1->0->1,313
+Columbus,3,0,newbuild,relaxed,0->1->0,304
+Columbus,3,0,brownfield,strict,1->1->1,69757
+Columbus,3,0,brownfield,strict,0->0->0,33888
+Columbus,3,0,brownfield,strict,1->0->0,6217
+Columbus,3,0,brownfield,strict,1->1->0,5822
+Columbus,3,0,brownfield,strict,0->1->1,2634
+Columbus,3,0,brownfield,strict,0->0->1,2542
+Columbus,3,0,brownfield,strict,1->0->1,995
+Columbus,3,0,brownfield,strict,0->1->0,602
+Columbus,3,0,brownfield,baseline,1->1->1,89700
+Columbus,3,0,brownfield,baseline,0->0->0,17759
+Columbus,3,0,brownfield,baseline,1->1->0,5383
+Columbus,3,0,brownfield,baseline,1->0->0,4875
+Columbus,3,0,brownfield,baseline,0->1->1,2444
+Columbus,3,0,brownfield,baseline,0->0->1,1478
+Columbus,3,0,brownfield,baseline,1->0->1,496
+Columbus,3,0,brownfield,baseline,0->1->0,322
+Columbus,3,0,brownfield,relaxed,1->1->1,97074
+Columbus,3,0,brownfield,relaxed,0->0->0,13115
+Columbus,3,0,brownfield,relaxed,1->1->0,5169
+Columbus,3,0,brownfield,relaxed,1->0->0,4593
+Columbus,3,0,brownfield,relaxed,0->1->1,1414
+Columbus,3,0,brownfield,relaxed,0->0->1,697
+Columbus,3,0,brownfield,relaxed,1->0->1,218
+Columbus,3,0,brownfield,relaxed,0->1->0,177
+Columbus,3,45,newbuild,strict,0->0->0,63029
+Columbus,3,45,newbuild,strict,1->1->1,36829
+Columbus,3,45,newbuild,strict,1->0->0,8432
+Columbus,3,45,newbuild,strict,1->1->0,6318
+Columbus,3,45,newbuild,strict,0->1->1,2906
+Columbus,3,45,newbuild,strict,0->0->1,2553
+Columbus,3,45,newbuild,strict,1->0->1,1464
+Columbus,3,45,newbuild,strict,0->1->0,926
+Columbus,3,45,newbuild,baseline,1->1->1,68423
+Columbus,3,45,newbuild,baseline,0->0->0,38051
+Columbus,3,45,newbuild,baseline,1->0->0,4725
+Columbus,3,45,newbuild,baseline,1->1->0,4094
+Columbus,3,45,newbuild,baseline,0->1->1,3988
+Columbus,3,45,newbuild,baseline,0->0->1,2012
+Columbus,3,45,newbuild,baseline,1->0->1,676
+Columbus,3,45,newbuild,baseline,0->1->0,488
+Columbus,3,45,newbuild,relaxed,1->1->1,79512
+Columbus,3,45,newbuild,relaxed,0->0->0,30861
+Columbus,3,45,newbuild,relaxed,1->0->0,4280
+Columbus,3,45,newbuild,relaxed,1->1->0,3941
+Columbus,3,45,newbuild,relaxed,0->1->1,1991
+Columbus,3,45,newbuild,relaxed,0->0->1,1197
+Columbus,3,45,newbuild,relaxed,1->0->1,390
+Columbus,3,45,newbuild,relaxed,0->1->0,285
+Columbus,3,45,brownfield,strict,1->1->1,70032
+Columbus,3,45,brownfield,strict,0->0->0,33239
+Columbus,3,45,brownfield,strict,1->0->0,6496
+Columbus,3,45,brownfield,strict,1->1->0,5725
+Columbus,3,45,brownfield,strict,0->1->1,2764
+Columbus,3,45,brownfield,strict,0->0->1,2551
+Columbus,3,45,brownfield,strict,1->0->1,1022
+Columbus,3,45,brownfield,strict,0->1->0,628
+Columbus,3,45,brownfield,baseline,1->1->1,89948
+Columbus,3,45,brownfield,baseline,0->0->0,17300
+Columbus,3,45,brownfield,baseline,1->1->0,5258
+Columbus,3,45,brownfield,baseline,1->0->0,5256
+Columbus,3,45,brownfield,baseline,0->1->1,2576
+Columbus,3,45,brownfield,baseline,0->0->1,1289
+Columbus,3,45,brownfield,baseline,1->0->1,504
+Columbus,3,45,brownfield,baseline,0->1->0,326
+Columbus,3,45,brownfield,relaxed,1->1->1,96950
+Columbus,3,45,brownfield,relaxed,0->0->0,12755
+Columbus,3,45,brownfield,relaxed,1->1->0,5179
+Columbus,3,45,brownfield,relaxed,1->0->0,4997
+Columbus,3,45,brownfield,relaxed,0->1->1,1372
+Columbus,3,45,brownfield,relaxed,0->0->1,755
+Columbus,3,45,brownfield,relaxed,1->0->1,234
+Columbus,3,45,brownfield,relaxed,0->1->0,215
+Columbus,3,90,newbuild,strict,0->0->0,63548
+Columbus,3,90,newbuild,strict,1->1->1,36738
+Columbus,3,90,newbuild,strict,1->0->0,8074
+Columbus,3,90,newbuild,strict,1->1->0,6525
+Columbus,3,90,newbuild,strict,0->1->1,2710
+Columbus,3,90,newbuild,strict,0->0->1,2622
+Columbus,3,90,newbuild,strict,1->0->1,1345
+Columbus,3,90,newbuild,strict,0->1->0,895
+Columbus,3,90,newbuild,baseline,1->1->1,67245
+Columbus,3,90,newbuild,baseline,0->0->0,39035
+Columbus,3,90,newbuild,baseline,1->0->0,4560
+Columbus,3,90,newbuild,baseline,1->1->0,4462
+Columbus,3,90,newbuild,baseline,0->1->1,3880
+Columbus,3,90,newbuild,baseline,0->0->1,2133
+Columbus,3,90,newbuild,baseline,1->0->1,676
+Columbus,3,90,newbuild,baseline,0->1->0,466
+Columbus,3,90,newbuild,relaxed,1->1->1,78293
+Columbus,3,90,newbuild,relaxed,0->0->0,31779
+Columbus,3,90,newbuild,relaxed,1->1->0,4285
+Columbus,3,90,newbuild,relaxed,1->0->0,4060
+Columbus,3,90,newbuild,relaxed,0->1->1,2230
+Columbus,3,90,newbuild,relaxed,0->0->1,1177
+Columbus,3,90,newbuild,relaxed,1->0->1,329
+Columbus,3,90,newbuild,relaxed,0->1->0,304
+Columbus,3,90,brownfield,strict,1->1->1,69686
+Columbus,3,90,brownfield,strict,0->0->0,34204
+Columbus,3,90,brownfield,strict,1->0->0,6209
+Columbus,3,90,brownfield,strict,1->1->0,5775
+Columbus,3,90,brownfield,strict,0->1->1,2572
+Columbus,3,90,brownfield,strict,0->0->1,2489
+Columbus,3,90,brownfield,strict,1->0->1,963
+Columbus,3,90,brownfield,strict,0->1->0,559
+Columbus,3,90,brownfield,baseline,1->1->1,89257
+Columbus,3,90,brownfield,baseline,0->0->0,18151
+Columbus,3,90,brownfield,baseline,1->1->0,5533
+Columbus,3,90,brownfield,baseline,1->0->0,5028
+Columbus,3,90,brownfield,baseline,0->1->1,2346
+Columbus,3,90,brownfield,baseline,0->0->1,1440
+Columbus,3,90,brownfield,baseline,1->0->1,399
+Columbus,3,90,brownfield,baseline,0->1->0,303
+Columbus,3,90,brownfield,relaxed,1->1->1,96058
+Columbus,3,90,brownfield,relaxed,0->0->0,13655
+Columbus,3,90,brownfield,relaxed,1->1->0,5515
+Columbus,3,90,brownfield,relaxed,1->0->0,4742
+Columbus,3,90,brownfield,relaxed,0->1->1,1362
+Columbus,3,90,brownfield,relaxed,0->0->1,721
+Columbus,3,90,brownfield,relaxed,1->0->1,229
+Columbus,3,90,brownfield,relaxed,0->1->0,175
