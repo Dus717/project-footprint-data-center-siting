@@ -1,13 +1,13 @@
 {
   "cluster_distance_m": 750.0,
   "recovery_distance_m": 1000.0,
-  "pareto_membership_rows_n": 1744946,
-  "pareto_window_ids_unique_n": 409383,
-  "candidate_regions_n": 63033,
-  "baseline_regions_audited_n": 8132,
+  "pareto_membership_rows_n": 1746118,
+  "pareto_window_ids_unique_n": 409980,
+  "candidate_regions_n": 62559,
+  "baseline_regions_audited_n": 8099,
   "shape_categories": {
-    "shape_robust": 4770,
-    "aspect_or_orientation_sensitive": 3089,
-    "compact_only": 273
+    "shape_robust": 4755,
+    "aspect_or_orientation_sensitive": 3086,
+    "compact_only": 258
   }
 }

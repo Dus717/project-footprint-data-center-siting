@@ -1,12 +1,12 @@
 # Project-footprint data center siting reproducibility package
 
-This repository contains code, frozen configuration, public-data acquisition instructions, minimal derived audit tables, and automated checks for a project-footprint spatial screening workflow for early-stage data center siting.
+This repository contains frozen configuration, public-data acquisition instructions, compact derived audit tables, and automated checks for a project-footprint spatial screening workflow for early-stage data center siting. The current audit release corresponds to the exact building–footprint intersection results reported in the manuscript.
 
 The repository is designed for reviewer reproducibility. It does not include manuscripts, publication figures, author information, restricted project documents, credentials, or large raw datasets.
 
 ## Reproducibility levels
 
-1. **Audit reproduction**: verify the reported numerical results from the included minimal derived tables.
+1. **Audit reproduction**: recalculate and verify the reported numerical results from the included compact derived tables.
 2. **Figure reproduction**: regenerate figures locally after the required public source data and derived spatial files are placed as described in `data/README.md`. Generated figures are intentionally not committed.
 3. **Full spatial reproduction**: download the public source datasets, build the 250 m candidate lattice and project footprints, calculate land, climate and water indicators, run Pareto comparison, and cluster candidate areas.
 
@@ -35,34 +35,26 @@ Run all commands from the repository root.
 python scripts/verify_key_results.py
 ```
 
-The audit checks:
+The audit recalculates and checks:
 
 - 984,968 common candidate centres;
-- land-screening retention rates of 24.49%, 22.81% and 21.33% for 10, 25 and 50 ha;
-- dry-bulb candidate-area counts of 82, 72 and 29;
-- wet-bulb candidate-area counts of 38, 17 and 2;
-- 50 ha dry-bulb footprint classifications of 4, 19 and 6;
+- land-screening retention rates of 24.35%, 22.76% and 21.33% for 10, 25 and 50 ha;
+- dry-bulb candidate-area counts of 85, 72 and 28;
+- wet-bulb candidate-area counts of 36, 17 and 1;
+- 50 ha dry-bulb footprint classifications of 3 robust, 20 sensitive and 5 compact-only areas;
 - water-risk study-area-set differences of 60/120, 120/120 and 120/120.
 
-## Full workflow
+The included supplementary audit tables also report temperature-threshold sensitivity at 28/30/32 °C dry bulb and 19/21/23 °C wet bulb, and clustering-distance sensitivity at 500/750/1,000 m.
 
-The intended execution order is:
+## Spatial-workflow status
 
-```bash
-python scripts/run_newbuild_land_screening.py --config config/analysis.yml
-python scripts/build_window_land_metrics_250m.py --config config/analysis.yml
-python scripts/postprocess_screening.py --config config/analysis.yml
-python scripts/cluster_and_shape_recovery.py --config config/analysis.yml
-python scripts/run_sensitivity.py --config config/analysis.yml
-python scripts/audit_window_metrics.py --config config/analysis.yml
-python scripts/validate_results.py --config config/analysis.yml
-```
+The compact public package supports immediate numerical audit from frozen derived summaries. The included post-processing scripts document Pareto comparison, spatial clustering, sensitivity analysis, and figure generation. Exact building–footprint intersections and the complete land-screening partitions were computed in the frozen full-data workflow but are not redistributed because the combined window-level output is approximately 1.15 GB and the source datasets remain subject to provider terms.
 
-The staged scripts are being converted from the frozen local workflow to configuration-driven paths. Until that conversion is complete, use `scripts/verify_key_results.py` for the reviewer audit and consult `docs/reproducibility_audit.md` for the status of each stage.
+A raw-data-to-spatial-output rerun requires the third-party datasets listed in `data/README.md` and the full-data preprocessing environment. Consult `docs/reproducibility_audit.md` and `docs/exact_building_v3_audit.md` for the verified release boundary and corrected result ledger.
 
 ## Data disclosure
 
-No raw ERA5-Land, Annual NLCD, 3DEP, PAD-US, Aqueduct, Microsoft building-footprint, TIGER/Line, NAIP or NWI files are redistributed. Reviewers obtain these datasets from the official providers listed in `data/README.md`.
+No raw ERA5-Land, Annual NLCD, 3DEP, PAD-US, Aqueduct, Microsoft building-footprint, National Transportation Dataset, NAIP or NWI files are redistributed. Reviewers obtain these datasets from the official providers listed in `data/README.md`.
 
 No manuscript, publication figure, author identity, contact details, credentials, private attachments or local computer paths are intentionally included.
 
@@ -73,4 +65,3 @@ The numerical audit requires less than 1 GB RAM and normally completes in second
 ## License
 
 Repository code is released under the MIT License. This license does not apply to third-party source datasets. Users must follow each provider's terms.
-

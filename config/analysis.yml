@@ -32,4 +32,14 @@ scenarios:
 climate:
   dry_bulb_threshold_c: 30
   wet_bulb_threshold_c: 21
+  dry_bulb_sensitivity_thresholds_c: [28, 30, 32]
+  wet_bulb_sensitivity_thresholds_c: [19, 21, 23]
 
+building_occupation:
+  method: exact_polygon_footprint_intersection
+  calculation_crs: EPSG:5070
+  union_intersections_within_footprint: true
+  denominator: nominal_gross_project_area
+
+clustering_sensitivity:
+  center_distances_m: [500, 750, 1000]

@@ -1,0 +1,7 @@
+﻿temperature_scenario,threshold_c,pareto_windows_n,candidate_regions_n
+dry_bulb,28.0,46,18
+dry_bulb,30.0,58,28
+dry_bulb,32.0,14,11
+wet_bulb,19.0,2,1
+wet_bulb,21.0,2,1
+wet_bulb,23.0,2,1

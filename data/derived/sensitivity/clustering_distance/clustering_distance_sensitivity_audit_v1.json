@@ -1,0 +1,17 @@
+{
+  "pareto_source": "data/local/full_results/pareto/global_pareto_windows_v2.parquet",
+  "source_pareto_windows": {
+    "dry_bulb": 58,
+    "wet_bulb": 2
+  },
+  "pareto_counts_constant_across_distances": true,
+  "same_study_area_only": true,
+  "one_cluster_per_window_per_distance": true,
+  "baseline_750_main_dry": 28,
+  "baseline_750_main_wet": 1,
+  "cluster_distance_m": [
+    500.0,
+    750.0,
+    1000.0
+  ]
+}

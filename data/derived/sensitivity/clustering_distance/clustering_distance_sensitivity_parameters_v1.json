@@ -1,0 +1,21 @@
+{
+  "analysis": {
+    "area_ha": 50.0,
+    "aspect_ratio": 1,
+    "orientation": 0,
+    "land_scenario": "newbuild",
+    "profile": "baseline",
+    "water_scenario": "baseline_water_stress"
+  },
+  "clustering_distances_m": [
+    500.0,
+    750.0,
+    1000.0
+  ],
+  "baseline_distance_m": 750.0,
+  "candidate_spacing_m": 250,
+  "adjacency_rule": "same study area and centre distance <= threshold; transitive connected components",
+  "pareto_set_recomputed": false,
+  "land_screening_recomputed": false,
+  "interpretation_boundary": "Clustering distances are survey-area generation parameters, not cadastral boundaries, engineering buffers, or industry standards."
+}

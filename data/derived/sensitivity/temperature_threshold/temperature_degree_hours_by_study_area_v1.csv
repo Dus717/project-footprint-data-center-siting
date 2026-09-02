@@ -1,0 +1,49 @@
+﻿study_area,temperature_scenario,threshold_c,annual_mean_degree_hours
+Atlanta,dry_bulb,28.0,1987.0012233886896
+Atlanta,dry_bulb,30.0,800.3628654785249
+Atlanta,dry_bulb,32.0,248.13045947266016
+Atlanta,wet_bulb,19.0,7537.145388997708
+Atlanta,wet_bulb,21.0,3012.8328968317296
+Atlanta,wet_bulb,23.0,605.1912367982266
+Chicago,dry_bulb,28.0,527.1812770996155
+Chicago,dry_bulb,30.0,163.2702399902368
+Chicago,dry_bulb,32.0,39.0918251953132
+Chicago,wet_bulb,19.0,3165.6598571535146
+Chicago,wet_bulb,21.0,1174.0483341958625
+Chicago,wet_bulb,23.0,263.1941058531404
+Columbus,dry_bulb,28.0,673.7443381347737
+Columbus,dry_bulb,30.0,198.08802270508127
+Columbus,dry_bulb,32.0,38.95895825195396
+Columbus,wet_bulb,19.0,3388.2260685640103
+Columbus,wet_bulb,21.0,1128.4521653339239
+Columbus,wet_bulb,23.0,197.2101273523915
+Dallas-Fort Worth,dry_bulb,28.0,6562.390809814493
+Dallas-Fort Worth,dry_bulb,30.0,3659.6977468261994
+Dallas-Fort Worth,dry_bulb,32.0,1806.3296179199385
+Dallas-Fort Worth,wet_bulb,19.0,12349.718057345355
+Dallas-Fort Worth,wet_bulb,21.0,6070.00806622507
+Dallas-Fort Worth,wet_bulb,23.0,1759.6420889844073
+Hillsboro-Portland,dry_bulb,28.0,621.3312626953173
+Hillsboro-Portland,dry_bulb,30.0,297.6159821777371
+Hillsboro-Portland,dry_bulb,32.0,128.74343188476695
+Hillsboro-Portland,wet_bulb,19.0,132.79684590369763
+Hillsboro-Portland,wet_bulb,21.0,16.81285206838826
+Hillsboro-Portland,wet_bulb,23.0,0.7617650797370102
+Northern Virginia,dry_bulb,28.0,1537.8219213867321
+Northern Virginia,dry_bulb,30.0,661.6053076171945
+Northern Virginia,dry_bulb,32.0,224.9287656250031
+Northern Virginia,wet_bulb,19.0,5046.274960609878
+Northern Virginia,wet_bulb,21.0,1975.999339642421
+Northern Virginia,wet_bulb,23.0,428.4617416979456
+Phoenix,dry_bulb,28.0,20762.828394531323
+Phoenix,dry_bulb,30.0,14832.127997558655
+Phoenix,dry_bulb,32.0,10073.166469238327
+Phoenix,wet_bulb,19.0,4944.030459202877
+Phoenix,wet_bulb,21.0,2041.0044070514361
+Phoenix,wet_bulb,23.0,421.46618464399506
+Silicon Valley,dry_bulb,28.0,1237.5994489746183
+Silicon Valley,dry_bulb,30.0,610.4873625488333
+Silicon Valley,dry_bulb,32.0,266.0758395996121
+Silicon Valley,wet_bulb,19.0,195.94894942054032
+Silicon Valley,wet_bulb,21.0,21.26554157846207
+Silicon Valley,wet_bulb,23.0,1.8274124412898027
