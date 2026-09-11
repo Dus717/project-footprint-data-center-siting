@@ -1,0 +1,60 @@
+{
+  "baseline_parcel_check": "PASS all 407 baseline environmental-pass windows",
+  "baseline_gate_comparison": "all baseline NWI fractions reproduced across 26925 evaluated windows",
+  "results": [
+    {
+      "area_ha": 10,
+      "scenario": "baseline",
+      "county_pass": 338,
+      "S0_windows": 273,
+      "S0_combinations": 243,
+      "S1_windows": 22,
+      "S1_combinations": 21
+    },
+    {
+      "area_ha": 10,
+      "scenario": "classified",
+      "county_pass": 342,
+      "S0_windows": 276,
+      "S0_combinations": 244,
+      "S1_windows": 22,
+      "S1_combinations": 21
+    },
+    {
+      "area_ha": 25,
+      "scenario": "baseline",
+      "county_pass": 63,
+      "S0_windows": 48,
+      "S0_combinations": 46,
+      "S1_windows": 2,
+      "S1_combinations": 2
+    },
+    {
+      "area_ha": 25,
+      "scenario": "classified",
+      "county_pass": 65,
+      "S0_windows": 49,
+      "S0_combinations": 47,
+      "S1_windows": 2,
+      "S1_combinations": 2
+    },
+    {
+      "area_ha": 50,
+      "scenario": "baseline",
+      "county_pass": 6,
+      "S0_windows": 3,
+      "S0_combinations": 3,
+      "S1_windows": 0,
+      "S1_combinations": 0
+    },
+    {
+      "area_ha": 50,
+      "scenario": "classified",
+      "county_pass": 6,
+      "S0_windows": 3,
+      "S0_combinations": 3,
+      "S1_windows": 0,
+      "S1_combinations": 0
+    }
+  ]
+}

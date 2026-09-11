@@ -1,0 +1,18 @@
+{
+  "baseline": {
+    "aquatic_inventory": "union(all NWI types, county wetland model)",
+    "maximum_fraction": 0.05,
+    "mapped_county_water_maximum_fraction": 0.05
+  },
+  "alternative": {
+    "added_to_water": [
+      "Freshwater Pond",
+      "Lake",
+      "Riverine"
+    ],
+    "wetland": "other NWI types plus county wetland model",
+    "both_maximum_fraction": 0.05
+  },
+  "continuity": "identical union of all obstacle features",
+  "result_role": "sensitivity; original county baseline retained"
+}

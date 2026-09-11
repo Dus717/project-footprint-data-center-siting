@@ -8,7 +8,7 @@ The repository is designed for reviewer reproducibility. It does not include man
 
 1. **Audit reproduction**: recalculate and verify the reported numerical results from the included compact derived tables.
 2. **Figure reproduction**: regenerate figures locally after the required public source data and derived spatial files are placed as described in `data/README.md`. Generated figures are intentionally not committed.
-3. **Full spatial reproduction**: download the public source datasets, build the 250 m candidate lattice and project footprints, calculate land, climate and water indicators, run Pareto comparison, and cluster candidate areas.
+3. **Spatial workflow reference**: post-processing parameters and county/IAD11 implementations are supplied. Raw-data preprocessing and restored input layouts are required; this release is not a one-command raw-data-to-figure reconstruction.
 
 ## Repository structure
 
@@ -48,9 +48,11 @@ The included supplementary audit tables also report temperature-threshold sensit
 
 ## Spatial-workflow status
 
+The handoff extension preserves all land-retained windows, labels missing data explicitly, and recomputes Pareto priorities after documented project-specific restrictions. Run `python scripts/verify_investigation_handoff.py` for its independent regression checks. See [complete candidate handoff](docs/investigation_handoff.md) for input requirements and usage. This extension leaves the frozen audit tables unchanged.
+
 The compact public package supports immediate numerical audit from frozen derived summaries. The included post-processing scripts document Pareto comparison, spatial clustering, sensitivity analysis, and figure generation. Exact building–footprint intersections and the complete land-screening partitions were computed in the frozen full-data workflow but are not redistributed because the combined window-level output is approximately 1.15 GB and the source datasets remain subject to provider terms.
 
-A raw-data-to-spatial-output rerun requires the third-party datasets listed in `data/README.md` and the full-data preprocessing environment. Consult `docs/reproducibility_audit.md` and `docs/exact_building_v3_audit.md` for the verified release boundary and corrected result ledger.
+The original regional raster/geometry preprocessing is not packaged as a complete automated entry point. The post-processing parameter adapter is self-contained; restoring its 192 metric partitions remains a separate prerequisite. A raw-data-to-spatial-output rerun requires the third-party datasets listed in `data/README.md` and reconstruction of that preprocessing environment. Consult `docs/reproducibility_audit.md` and `docs/exact_building_v3_audit.md` for the verified release boundary and corrected result ledger.
 
 ## Data disclosure
 
@@ -65,3 +67,7 @@ The numerical audit requires less than 1 GB RAM and normally completes in second
 ## License
 
 Repository code is released under the MIT License. This license does not apply to third-party source datasets. Users must follow each provider's terms.
+
+## County and retrospective case audit
+
+Run `python scripts/verify_case_results.py` for all county row decisions, staged counts, parcel links, and compact IAD11 evidence. See [case reproduction boundary](docs/case_reproducibility.md) for the code/input layout and aquatic-inventory classification sensitivity. The case records and audit scripts accompany the manuscript review corrections; cite the corresponding repository commit for a fixed version.

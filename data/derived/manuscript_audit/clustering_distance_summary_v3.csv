@@ -1,0 +1,7 @@
+climate_scenario,clustering_distance_m,pareto_windows_n,candidate_regions_n,min_windows_per_region,max_windows_per_region,median_windows_per_region,mean_windows_per_region,regions_by_study_area
+dry_bulb,500.0,58,28,1,13,1.0,2.0714285714285716,Chicago=17;Columbus=10;Hillsboro-Portland=1
+dry_bulb,750.0,58,28,1,13,1.0,2.0714285714285716,Chicago=17;Columbus=10;Hillsboro-Portland=1
+dry_bulb,1000.0,58,27,1,13,1.0,2.1481481481481484,Chicago=16;Columbus=10;Hillsboro-Portland=1
+wet_bulb,500.0,2,1,2,2,2.0,2.0,Chicago=0;Columbus=0;Hillsboro-Portland=1
+wet_bulb,750.0,2,1,2,2,2.0,2.0,Chicago=0;Columbus=0;Hillsboro-Portland=1
+wet_bulb,1000.0,2,1,2,2,2.0,2.0,Chicago=0;Columbus=0;Hillsboro-Portland=1

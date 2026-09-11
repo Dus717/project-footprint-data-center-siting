@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "created_utc": "2026-09-11T03:08:15.705297+00:00",
+  "rule": "COM_AIRPORT in LU_USE excludes a complete connected parcel combination.",
+  "old_airport_combinations": 3,
+  "airport_excluded_links": 35,
+  "airport_excluded_windows": 35,
+  "new_candidate_combinations": 277,
+  "new_candidate_windows": 324,
+  "candidate_combos_with_airport_land_use": 0,
+  "retention_policy": "A footprint is retained only if at least one complete connected parcel combination remains after the exclusion.",
+  "scope": "Only parcel-combination eligibility changed; regional and county spatial window metrics were not recomputed."
+}

@@ -1,0 +1,40 @@
+{
+  "baseline_reproduction": "PASS all regional-retained wet fractions within 1e-7",
+  "classification": {
+    "water": [
+      "Freshwater Pond",
+      "Lake",
+      "Riverine"
+    ],
+    "wetland": "remaining NWI categories plus county wetland model"
+  },
+  "continuity": "unchanged: union of all obstacle geometries identical under this reassignment",
+  "scope": "county environmental stage before parcel and S1 gates; baseline frozen",
+  "areas": [
+    {
+      "area_ha": 10,
+      "evaluated": 9109,
+      "baseline_count": 338,
+      "classified_count": 342,
+      "gained": 4,
+      "lost": 0
+    },
+    {
+      "area_ha": 25,
+      "evaluated": 8978,
+      "baseline_count": 63,
+      "classified_count": 65,
+      "gained": 2,
+      "lost": 0
+    },
+    {
+      "area_ha": 50,
+      "evaluated": 8838,
+      "baseline_count": 6,
+      "classified_count": 6,
+      "gained": 0,
+      "lost": 0
+    }
+  ],
+  "elapsed_seconds": 138.95751404762268
+}

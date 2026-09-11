@@ -1,0 +1,16 @@
+scenario,area_ha,candidate_windows,unique_combinations
+S0_spatial_base,50,3,3
+S0_spatial_base,25,48,46
+S0_spatial_base,10,273,243
+S1_mapped_water,50,0,0
+S1_mapped_water,25,2,2
+S1_mapped_water,10,22,21
+S2_mapped_central_water,50,0,0
+S2_mapped_central_water,25,2,2
+S2_mapped_central_water,10,22,21
+S3_central_water_and_reclaimed,50,0,0
+S3_central_water_and_reclaimed,25,0,0
+S3_central_water_and_reclaimed,10,1,1
+S4_mapped_water_and_sewer,50,0,0
+S4_mapped_water_and_sewer,25,2,2
+S4_mapped_water_and_sewer,10,22,21

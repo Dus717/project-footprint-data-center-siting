@@ -1,0 +1,43 @@
+{
+  "case": "Microsoft IAD11 / STMP-2021-0001",
+  "cutoff": "2021-01 site-plan application",
+  "search_extent": "2020 Census Loudoun County boundary",
+  "project_area_ha": 26.20689132494863,
+  "test_footprint": {
+    "area_ha": 25.0,
+    "shape": "1:1 square",
+    "orientation_degrees": 0,
+    "side_m": 500.0
+  },
+  "candidate_lattice": {
+    "crs": "EPSG:5070",
+    "spacing_m": 250.0,
+    "origin_x_m": 0.0,
+    "origin_y_m": 0.0,
+    "rule": "Only complete footprints covered by the county geometry are tested."
+  },
+  "baseline_land_screen": {
+    "open_water_fraction_max": 0.05,
+    "wetland_fraction_max": 0.05,
+    "protected_overlap": false,
+    "mean_slope_percent_max": 10.0,
+    "dense_development_fraction_max": 0.10,
+    "building_fraction_max": 0.02,
+    "major_road_crossing": false,
+    "maximum_contiguous_available_land_min_ha": 20.0,
+    "continuity_connectivity": 8,
+    "road_buffer_m": 20.0
+  },
+  "recovery_assessment": {
+    "primary": "At least one baseline land-screen-retained footprint covers at least 50% of the official project parcel and has a centre no farther than 1 km from the project centroid.",
+    "secondary": "Apply the same spatial criterion to Pareto candidate windows separately under baseline water stress, baseline water depletion, and drought risk.",
+    "report_regardless_of_outcome": [
+      "nearest retained-window centre distance",
+      "maximum parcel coverage by a retained footprint",
+      "maximum footprint-project intersection over union",
+      "project-neighbourhood window metrics and failure reasons",
+      "number and distribution of alternative retained and Pareto windows"
+    ]
+  },
+  "anti_tuning": "The search extent, lattice origin, footprint scenario, baseline thresholds, and recovery criteria are frozen before calculation. No parameter may be changed in response to the result."
+}

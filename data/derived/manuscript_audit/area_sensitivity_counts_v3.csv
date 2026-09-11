@@ -1,0 +1,7 @@
+area_ha,climate_scenario,candidate_regions_n,pareto_windows_n
+10.0,dry_bulb,85,361
+10.0,wet_bulb,36,105
+25.0,dry_bulb,72,183
+25.0,wet_bulb,17,36
+50.0,dry_bulb,28,58
+50.0,wet_bulb,1,2

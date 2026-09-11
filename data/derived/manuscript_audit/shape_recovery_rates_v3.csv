@@ -1,0 +1,17 @@
+climate_scenario,alternative_geometry,baseline_regions_n,recovered_regions_n,recovery_rate_pct
+dry_bulb,r1_o0,28,28,100.0
+dry_bulb,r1_o45,28,17,60.71428571428571
+dry_bulb,r2_o0,28,15,53.57142857142857
+dry_bulb,r2_o45,28,11,39.285714285714285
+dry_bulb,r2_o90,28,13,46.42857142857143
+dry_bulb,r3_o0,28,12,42.857142857142854
+dry_bulb,r3_o45,28,12,42.857142857142854
+dry_bulb,r3_o90,28,8,28.57142857142857
+wet_bulb,r1_o0,1,1,100.0
+wet_bulb,r1_o45,1,1,100.0
+wet_bulb,r2_o0,1,1,100.0
+wet_bulb,r2_o45,1,0,0.0
+wet_bulb,r2_o90,1,0,0.0
+wet_bulb,r3_o0,1,1,100.0
+wet_bulb,r3_o45,1,0,0.0
+wet_bulb,r3_o90,1,0,0.0

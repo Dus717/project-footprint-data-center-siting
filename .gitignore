@@ -21,7 +21,7 @@ cache/
 *.png
 *.jpg
 *.jpeg
-manuscript*/
+/manuscript*/
 figures/
 
 # Python and GIS temporary files

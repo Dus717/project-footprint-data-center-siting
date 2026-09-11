@@ -1,0 +1,37 @@
+{
+  "protocol_sha256": "eebd2af70dac6ba83677a97ef02dad78ca6eb81f2365a05fdd77c9ce5c448a15",
+  "script_sha256": "f9ac3f1a7c6e65febeed9e510730d2e6ea6a187d155977bc198cfc39e6fe25a1",
+  "climate_treatment": "One regional climate value is common to all windows; adding either finite dry-bulb or wet-bulb value leaves dominance unchanged. No climate degree-hours were calculated in this land/water case test.",
+  "rasterization": "Pixel-centre footprint mask; all-touched buildings, protected areas, roads and road buffers. Case raster resolution approximately 30 m, not the original 29.4628 m grid.",
+  "candidate_windows": 20716,
+  "land_screen_retained_windows": 8672,
+  "primary_recovery_success": true,
+  "primary_recovery_hits": 1,
+  "nearest_retained_center_m": 169.99750060123952,
+  "maximum_retained_project_coverage_fraction": 0.5642867261592925,
+  "maximum_retained_project_iou": 0.4060607545051942,
+  "pareto": {
+    "bws_score": {
+      "windows": 7,
+      "recovery_success": false,
+      "recovery_hits": 0,
+      "nearest_center_m": 7180.553937095321,
+      "maximum_project_coverage_fraction": 0.0
+    },
+    "bwd_score": {
+      "windows": 7,
+      "recovery_success": false,
+      "recovery_hits": 0,
+      "nearest_center_m": 7180.553937095321,
+      "maximum_project_coverage_fraction": 0.0
+    },
+    "drr_score": {
+      "windows": 6,
+      "recovery_success": false,
+      "recovery_hits": 0,
+      "nearest_center_m": 6249.873486825182,
+      "maximum_project_coverage_fraction": 0.0
+    }
+  },
+  "interpretation": "Primary recovery tests the land-screening module. Pareto recovery is a stricter secondary diagnostic because actual development also depends on excluded infrastructure, ownership, and permitting information."
+}

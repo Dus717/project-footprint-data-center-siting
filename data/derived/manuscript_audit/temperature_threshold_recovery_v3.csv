@@ -1,0 +1,7 @@
+temperature_scenario,threshold_c,baseline_regions_n,reproduced_regions_n,reproduction_rate_pct
+dry_bulb,28.0,28,18,64.28571428571429
+dry_bulb,30.0,28,28,100.0
+dry_bulb,32.0,28,11,39.28571428571428
+wet_bulb,19.0,1,1,100.0
+wet_bulb,21.0,1,1,100.0
+wet_bulb,23.0,1,1,100.0

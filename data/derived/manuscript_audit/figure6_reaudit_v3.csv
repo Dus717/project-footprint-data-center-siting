@@ -1,0 +1,10 @@
+selection_group,study_area,window_id,area_ha,aspect_ratio,orientation,old_retained,new_retained,old_building_fraction,new_building_fraction,new_building_area_ha,new_failure_reason
+area_sensitive,Northern Virginia,window::Northern Virginia::+001_+124::a10::r1::o0,10.0,1,0,True,True,0.0,0.0,0.0,none
+area_sensitive,Northern Virginia,window::Northern Virginia::+001_+124::a25::r1::o0,25.0,1,0,True,True,0.0,0.0,0.0,none
+area_sensitive,Northern Virginia,window::Northern Virginia::+001_+124::a50::r1::o0,50.0,1,0,False,False,0.0,0.0,0.0,water
+orientation_sensitive,Hillsboro-Portland,window::Hillsboro-Portland::+010_-119::a50::r3::o0,50.0,3,0,True,True,0.012672045,0.011770382764202,0.5885191382101002,none
+orientation_sensitive,Hillsboro-Portland,window::Hillsboro-Portland::+010_-119::a50::r3::o45,50.0,3,45,True,True,0.019630844,0.0184729308449262,0.9236465422463136,none
+orientation_sensitive,Hillsboro-Portland,window::Hillsboro-Portland::+010_-119::a50::r3::o90,50.0,3,90,False,False,0.025790231,0.0239594049345099,1.197970246725499,building
+aspect_ratio_sensitive,Northern Virginia,window::Northern Virginia::+010_+047::a50::r1::o0,50.0,1,0,True,True,0.0013064565,0.0014965106363091,0.0748255318154579,none
+aspect_ratio_sensitive,Northern Virginia,window::Northern Virginia::+010_+047::a50::r2::o0,50.0,2,0,False,False,0.003210449,0.0037285912367877,0.186429561839385,wetland
+aspect_ratio_sensitive,Northern Virginia,window::Northern Virginia::+010_+047::a50::r3::o0,50.0,3,0,False,False,0.0071960106,0.0070969849681612,0.354849248408065,wetland

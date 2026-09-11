@@ -1,0 +1,16 @@
+climate_scenario,water_scenario,study_area,candidate_regions_n,pareto_windows_n
+dry_bulb,baseline_water_depletion,Chicago,17,44
+dry_bulb,baseline_water_depletion,Columbus,10,12
+dry_bulb,baseline_water_depletion,Hillsboro-Portland,3,4
+dry_bulb,baseline_water_stress,Chicago,17,44
+dry_bulb,baseline_water_stress,Columbus,10,12
+dry_bulb,baseline_water_stress,Hillsboro-Portland,1,2
+dry_bulb,drought_risk,Chicago,17,44
+dry_bulb,drought_risk,Columbus,10,12
+dry_bulb,drought_risk,Hillsboro-Portland,3,4
+dry_bulb,drought_risk,Phoenix,3,4
+wet_bulb,baseline_water_depletion,Columbus,1,1
+wet_bulb,baseline_water_depletion,Hillsboro-Portland,3,4
+wet_bulb,baseline_water_stress,Hillsboro-Portland,1,2
+wet_bulb,drought_risk,Hillsboro-Portland,3,4
+wet_bulb,drought_risk,Phoenix,3,4

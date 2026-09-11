@@ -2,7 +2,6 @@
 """Lightweight screening, paired-area, and global Pareto post-processing."""
 from __future__ import annotations
 
-import importlib.util
 import json
 from pathlib import Path
 
@@ -12,7 +11,6 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 STUDY = ROOT
-SOURCE_SCRIPT = STUDY / "scripts" / "run_newbuild_land_screening_v1.py"
 RESULTS = STUDY / "results" / "newbuild_screening_v2"
 METRICS = RESULTS / "window_metrics_250m"
 FLAGS = RESULTS / "screening_flags_250m"
@@ -25,13 +23,13 @@ BUFFER = {"strict": 30, "baseline": 20, "relaxed": 10}
 
 
 def load_source():
-    spec = importlib.util.spec_from_file_location("land_screen", SOURCE_SCRIPT)
-    source = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(source)
-    return source
+    from screening_parameters import source_module
+    return source_module()
 
 
 def pareto_mask(values: np.ndarray) -> np.ndarray:
+    if not np.isfinite(values).all():
+        raise ValueError("Pareto objectives must be finite; separate incomplete records first")
     keep = np.ones(len(values), dtype=bool)
     for i in range(len(values)):
         dominated = np.all(values <= values[i], axis=1) & np.any(values < values[i], axis=1)
@@ -42,7 +40,7 @@ def pareto_mask(values: np.ndarray) -> np.ndarray:
 
 def local_water_land_front(frame: pd.DataFrame, water_col: str) -> pd.DataFrame:
     """Return all windows tied on the 2-D water/land nondominated objective pairs."""
-    valid = frame.dropna(subset=[water_col, "land_conversion_fraction"]).copy()
+    valid = frame.loc[np.isfinite(frame[[water_col, "land_conversion_fraction"]]).all(axis=1)].copy()
     if valid.empty:
         return valid
     pairs = valid[[water_col, "land_conversion_fraction"]].drop_duplicates().sort_values(
@@ -59,6 +57,14 @@ def flag_columns(frame: pd.DataFrame, scenario: str, profile: str, limits: dict)
     prefix = f"{scenario}_{profile}"
     continuity_col = f"{scenario}_max_contiguous_{BUFFER[profile]}m_ha"
     flags = pd.DataFrame(index=frame.index)
+    fractions = frame[["water_fraction", "wetland_fraction", "dense_developed_fraction", "building_fraction"]]
+    valid_fractions = (np.isfinite(fractions) & fractions.ge(0) & fractions.le(1)).all(axis=1)
+    valid_slope = np.isfinite(frame.mean_slope_percent) & frame.mean_slope_percent.ge(0)
+    valid_area = np.isfinite(frame.area_ha) & frame.area_ha.gt(0)
+    valid_boolean = frame[["protected_overlap", "major_road_crossing"]].isin([True, False]).all(axis=1)
+    flags[f"{prefix}_fail_basic_data"] = ~(valid_fractions & valid_slope & valid_area & valid_boolean)
+    valid_continuity = np.isfinite(frame[continuity_col]) & frame[continuity_col].ge(0)
+    flags[f"{prefix}_fail_continuity_data"] = ~valid_continuity
     flags[f"{prefix}_fail_water"] = frame.water_fraction > limits["water"]
     flags[f"{prefix}_fail_wetland"] = frame.wetland_fraction > limits["wetland"]
     flags[f"{prefix}_fail_protected"] = frame.protected_overlap
@@ -68,7 +74,7 @@ def flag_columns(frame: pd.DataFrame, scenario: str, profile: str, limits: dict)
     flags[f"{prefix}_fail_road"] = frame.major_road_crossing
     flags[f"{prefix}_fail_continuity"] = frame[continuity_col] < frame.area_ha * limits["continuity"]
     fail_cols = list(flags.columns)
-    basic_cols = [c for c in fail_cols if not c.endswith("fail_continuity")]
+    basic_cols = [c for c in fail_cols if "_fail_continuity" not in c]
     flags[f"{prefix}_basic_retained"] = ~flags[basic_cols].any(axis=1)
     flags[f"{prefix}_retained"] = ~flags[fail_cols].any(axis=1)
     return flags

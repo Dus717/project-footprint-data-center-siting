@@ -44,7 +44,6 @@ def recalculate_checks():
     for name, left, right in comparisons:
         count = sum(sets.get(c + (left,), ()) != sets.get(c + (right,), ()) for c in configurations)
         pairwise.append({"comparison": name, "different_n": count, "denominator_n": len(configurations)})
-    pd.DataFrame(pairwise).to_csv(DATA / "water_risk_pairwise_120.csv", index=False)
 
     base_transitions = transitions[
         (transitions.aspect_ratio == 1)

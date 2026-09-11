@@ -1,0 +1,14 @@
+{
+  "purpose": "Conditional public mapped-service screening; outside a mapped service area does not establish engineering infeasibility",
+  "full_footprint_coverage_fraction_min": 0.9999999,
+  "scenarios": {
+    "S0_spatial_base": [],
+    "S1_mapped_water": ["water_service_fraction"],
+    "S2_mapped_central_water": ["central_water_service_fraction"],
+    "S3_central_water_and_reclaimed": ["central_water_service_fraction", "reclaimed_service_fraction"],
+    "S4_mapped_water_and_sewer": ["water_service_fraction", "sewer_service_fraction"]
+  },
+  "electricity": "Report exact Built and Approved line proximity and mapped substation-land distance; no invented distance cutoff, capacity or connection status",
+  "pressure_zone": "Report labels and coverage; zone assignment does not establish head or surplus",
+  "capacity": "unknown_request_required"
+}

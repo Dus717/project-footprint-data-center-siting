@@ -1,0 +1,398 @@
+scenario,window_id,area_ha,water_service_fraction,sewer_service_fraction,central_water_service_fraction,reclaimed_service_fraction,distance_power_built_m,distance_power_approved_m,distance_substation_m,distance_reclaimed_pipe_m,pressure_zone_labels,sewershed_labels,capacity_status
+S0_spatial_base,window::Northern Virginia::-097_-009::a50::r1::o0,50,0.0,0.0,0.0,0.0,11350.010032806471,20173.633030203884,5692.098288899042,25044.262757541273,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-084_-020::a50::r1::o0,50,0.0,0.0,0.0,0.0,12887.179164920819,17940.788432843012,8205.006535861387,21841.50429771972,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-065_+062::a50::r1::o0,50,0.0,0.0,0.0,0.0,6813.425471157853,16807.850986877645,3250.8338882554235,22981.254783541153,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-136_-044::a25::r1::o0,25,0.0,0.0,0.0,0.0,24252.95098005477,32394.30788798964,6762.479942483148,35714.8205854163,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-126_-032::a25::r1::o0,25,0.0,0.0,0.0,0.0,20348.0964738912,28931.513649844503,2869.062001303471,32720.21362085421,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-103_+084::a25::r1::o0,25,0.0,0.0,0.0,0.0,754.8797656614761,27701.70465165977,8058.27453426931,34076.451727227126,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-102_+084::a25::r1::o0,25,0.0,0.0,0.0,0.0,819.3887792222897,27508.477205785184,7886.635691757292,33867.849008552126,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-098_-009::a25::r1::o0,25,0.0,0.0,0.0,0.0,11614.070952354245,20541.364584660565,5615.088153641306,25400.09371434825,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-097_-010::a25::r1::o0,25,0.0,0.0,0.0,0.0,11709.964084121284,20355.62472019442,5716.029534534341,25145.15837603375,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-097_-009::a25::r1::o0,25,0.0,0.0,0.0,0.0,11490.727380153006,20297.73876962813,5832.655765708892,25150.17120309742,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-097_-008::a25::r1::o0,25,0.0,0.0,0.0,0.0,11272.771291860112,20242.775021491976,5957.495524366384,25157.66748596541,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-096_-010::a25::r1::o0,25,0.0,0.0,0.0,0.0,11593.033705208043,20112.85653281273,5940.425232907415,24895.18709717317,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-094_-024::a25::r1::o0,25,0.0,0.0,0.0,0.0,14617.078283200883,20768.334032374813,5872.172755027894,24532.683930353935,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-094_-007::a25::r1::o0,25,0.0,0.0,0.0,0.0,10697.637327382672,19456.83176834725,6731.315435241209,24418.423529499258,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-094_-006::a25::r1::o0,25,0.0,0.0,0.0,0.0,10475.113424770092,19405.9280600656,6858.023558599436,24431.261315275835,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-093_-007::a25::r1::o0,25,0.0,0.0,0.0,0.0,10587.238356950806,19212.46581316111,6949.911207836457,24168.693769284266,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-088_+004::a25::r1::o0,25,0.0,0.0,0.0,0.0,7567.3376976153295,17574.43310436764,5309.263054935727,23218.65311409818,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-087_+004::a25::r1::o0,25,0.0,0.0,0.0,0.0,7460.882753966142,17325.16202233072,5309.263054935727,22972.205015632655,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-084_+032::a25::r1::o0,25,0.0,0.0,0.0,0.0,2307.1115163192153,17310.60843160479,1303.1466478648251,24327.3265776975,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-083_+106::a25::r1::o0,25,0.0,0.0,0.0,0.0,1780.512540131483,28296.54725234669,2905.211922747518,33729.72656147677,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-081_-022::a25::r1::o0,25,0.0,0.0,0.0,0.0,13390.792455535608,17611.053443311543,7630.369272111645,21248.397243601936,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-081_+057::a25::r1::o0,25,0.0,0.0,0.0,0.0,6102.513704450113,19252.569358685916,376.9921544529087,25904.871133330114,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-080_-035::a25::r1::o0,25,0.0,0.0,0.0,0.0,12249.8313732507,19073.258620857763,4484.037435416512,21571.582070135042,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-080_-021::a25::r1::o0,25,0.0,0.0,0.0,0.0,13114.955245806073,17276.327299341363,7808.302601658833,20975.88753923509,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-080_+062::a25::r1::o0,25,0.0,0.0,0.0,0.0,7269.003043694004,19779.28286030893,295.8803789257072,26289.445393351278,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-080_+063::a25::r1::o0,25,0.0,0.0,0.0,0.0,7515.062391498214,19932.144281658395,545.8803789257072,26416.077119653884,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-079_-035::a25::r1::o0,25,0.0,0.0,0.0,0.0,12027.512337916565,18870.266965609524,4387.181379380723,21329.54532698737,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-077_+039::a25::r1::o0,25,0.0,0.0,0.0,0.0,1507.2542919348216,16220.287410012383,1420.3766244389205,23174.822413019923,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-075_+068::a25::r1::o0,25,0.0,0.0,0.0,0.0,7165.626975045525,19793.976091619494,1988.4406438453298,26034.846987052522,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-073_-021::a25::r1::o0,25,0.0,0.0,0.0,0.0,12854.145479439054,15722.603667166275,7588.1467205537,19233.494586026172,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-072_-045::a25::r1::o0,25,0.0,0.0,0.0,0.0,9427.192163880307,19164.803592756296,1587.571113836486,20466.25861986417,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-072_-021::a25::r1::o0,25,0.0,0.0,0.0,0.0,12675.911258898914,15504.057734506407,7587.571113836486,18984.695542413505,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-071_-045::a25::r1::o0,25,0.0,0.0,0.0,0.0,9191.008457203397,18989.141046507968,1587.571113836486,20235.713299575124,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-071_-021::a25::r1::o0,25,0.0,0.0,0.0,0.0,12500.135858476784,15286.475931195702,7587.571113836486,18735.928471404142,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-069_-039::a25::r1::o0,25,0.0,0.0,0.0,0.0,9351.99123683667,17580.872749820686,3114.2203028780764,19228.352117985007,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-067_+049::a25::r1::o0,25,0.0,0.0,0.0,0.0,3664.5380098489113,15235.483299354817,3707.510301533777,21877.310074482157,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-065_+061::a25::r1::o0,25,0.0,0.0,0.0,0.0,6670.668133554008,16778.046634593396,3348.89733360673,22983.36920490905,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-065_+062::a25::r1::o0,25,0.0,0.0,0.0,0.0,6920.446687384953,16954.29721543561,3361.809074810421,23125.407051783208,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-064_+061::a25::r1::o0,25,0.0,0.0,0.0,0.0,6686.050406640442,16600.74475576338,3598.8731430602124,22777.442660606263,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-063_+094::a25::r1::o0,25,0.0,0.0,0.0,0.0,1798.5699777804386,23064.864957587248,1801.1378025328752,28136.04167708822,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-062_+062::a25::r1::o0,25,0.0,0.0,0.0,0.0,6967.409155595058,16433.770924214903,4109.389723776899,22514.20337819657,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-061_+035::a25::r1::o0,25,0.0,0.0,0.0,0.0,365.71852972521447,12160.443415068808,2015.4182864359461,19078.130099901595,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-051_+007::a25::r1::o0,25,0.0,0.0,0.0,0.0,4127.79789879024,8294.329936545004,3894.2727834262846,14406.324970507481,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-032_+003::a25::r1::o0,25,0.0,0.0,0.0,0.0,1375.055333360858,3862.5388665748856,1221.3092150963093,9604.39368726687,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-025_+046::a25::r1::o0,25,0.0,0.0,0.0,0.0,4729.630364065656,8095.293903995637,4880.287686443029,12867.119196167978,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-024_+046::a25::r1::o0,25,0.0,0.0,0.0,0.0,4573.448492547254,7993.556178392324,4729.656756681889,12694.069109487267,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-023_-063::a25::r1::o0,25,1.0,1.0,1.0,0.0,365.7608630471611,16526.175900477658,2252.52608972641,13149.559900238508,510 Zone|600 Zone,Foley,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-008_+081::a25::r1::o0,25,0.0,0.0,0.0,0.0,11612.97908151525,16101.126306213106,11826.913646072479,18583.25139682907,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-008_+082::a25::r1::o0,25,0.0,0.0,0.0,0.0,11477.778316256125,16351.06769922542,11792.527700937577,18825.154017411183,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-007_+081::a25::r1::o0,25,0.0,0.0,0.0,0.0,11822.825035619408,16108.520270765806,12074.22036670585,18521.308447995623,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::+006_-070::a25::r1::o0,25,1.0,1.0,1.0,0.0,2184.272632570273,15070.080004230398,3295.9908412396994,12342.02314532362,510 Zone,Elklick,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-138_-039::a10::r1::o0,10,0.0,0.0,0.0,0.0,23759.164657554913,32483.126490322637,6301.466518080545,36067.895595419744,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-137_-044::a10::r1::o0,10,0.0,0.0,0.0,0.0,24541.068940238347,32743.76447397317,7044.68378338071,36068.44336559407,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-136_-044::a10::r1::o0,10,0.0,0.0,0.0,0.0,24382.233148539017,32515.899326770115,6891.160256464351,35824.26572319394,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-134_-044::a10::r1::o0,10,0.0,0.0,0.0,0.0,24069.207516453094,32061.15879427774,6601.827763973183,35336.15471700183,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-133_-046::a10::r1::o0,10,0.0,0.0,0.0,0.0,24311.94668100607,32048.33698695077,6896.96147592329,35205.495032895684,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-133_-045::a10::r1::o0,10,0.0,0.0,0.0,0.0,24113.03309903534,31940.51818586129,6680.670905604608,35148.01643396164,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-132_-039::a10::r1::o0,10,0.0,0.0,0.0,0.0,22781.533677650154,31097.525451328613,5291.181409966036,34593.21522229102,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-131_-041::a10::r1::o0,10,0.0,0.0,0.0,0.0,23016.130814190034,31068.21671086538,5566.017291418791,34445.22593543406,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-127_-031::a10::r1::o0,10,0.0,0.0,0.0,0.0,20444.0781187991,29195.64113907367,2946.2671746430246,33036.97940500632,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-126_-031::a10::r1::o0,10,0.0,0.0,0.0,0.0,20283.97295176031,28961.440893422285,2791.2381368893734,32789.2881288349,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-121_+004::a10::r1::o0,10,0.0,0.0,0.0,0.0,13549.06584000809,25904.94135213517,6129.094178348103,31485.618106905342,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-120_-011::a10::r1::o0,10,0.0,0.0,0.0,0.0,15605.838858923315,26132.998455525554,2370.7967012574127,30984.97349758482,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-120_-010::a10::r1::o0,10,0.0,0.0,0.0,0.0,15436.476939566643,26084.6584533645,2620.200577503914,30987.766093957463,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-119_-011::a10::r1::o0,10,0.0,0.0,0.0,0.0,15423.891696678389,25887.993459867124,2364.548135317629,30734.979915968303,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-118_-042::a10::r1::o0,10,0.0,0.0,0.0,0.0,20877.773124422816,28245.67318302397,4986.192065854325,31325.831389901574,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-118_-041::a10::r1::o0,10,0.0,0.0,0.0,0.0,20925.836729835413,28132.16756516245,4736.192065854324,31269.216347701094,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-117_-015::a10::r1::o0,10,0.0,0.0,0.0,0.0,15787.95227288405,25620.67926836935,1389.4274118441897,30237.723885718333,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-116_-040::a10::r1::o0,10,0.0,0.0,0.0,0.0,20488.12723669274,27573.1544163848,4513.225423044587,30726.38744317358,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-116_-012::a10::r1::o0,10,0.0,0.0,0.0,0.0,15069.555633671602,25206.173813786365,2175.5940382494728,29984.184422117196,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-116_+019::a10::r1::o0,10,0.0,0.0,0.0,0.0,10877.683641211976,24697.762617125303,7119.975536945159,30962.350673606576,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-112_-038::a10::r1::o0,10,0.0,0.0,0.0,0.0,19631.194240628225,26455.12860639021,4256.699326873307,29642.53487685171,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-111_-038::a10::r1::o0,10,0.0,0.0,0.0,0.0,19389.18586791197,26232.20209365328,4350.70207390878,29398.133983542415,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-111_+043::a10::r1::o0,10,0.0,0.0,0.0,0.0,9482.416412029255,24675.5731565648,6943.925145627323,31681.706706029676,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-109_-013::a10::r1::o0,10,0.0,0.0,0.0,0.0,14113.946763485996,23559.12943404283,2912.5008328486,28234.184422117192,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-109_-012::a10::r1::o0,10,0.0,0.0,0.0,0.0,13917.474880796753,23500.178255540148,3082.285483440471,28234.184422117192,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-109_+064::a10::r1::o0,10,0.0,0.0,0.0,0.0,5459.576560727685,26275.422603541574,7245.014850456249,33085.99048369317,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-108_-013::a10::r1::o0,10,0.0,0.0,0.0,0.0,13961.83089077863,23316.564429426668,3105.521287631723,27984.184422117196,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-108_+041::a10::r1::o0,10,0.0,0.0,0.0,0.0,8632.0810611583,23811.953671197836,6042.891072024013,30821.82515466427,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-107_+041::a10::r1::o0,10,0.0,0.0,0.0,0.0,8389.03001721608,23572.65517828212,5840.933156177318,30581.56980862032,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-107_+042::a10::r1::o0,10,0.0,0.0,0.0,0.0,8451.89476905187,23646.59299792305,5994.141601152869,30651.90023592089,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-106_-019::a10::r1::o0,10,0.0,0.0,0.0,0.0,14914.271557555765,23250.08776073276,2976.6640725163115,27523.0760734355,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-106_+069::a10::r1::o0,10,0.0,0.0,0.0,0.0,4301.777826853038,26257.60990295238,6785.943518935129,32958.31475296748,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-105_+069::a10::r1::o0,10,0.0,0.0,0.0,0.0,4360.650671771514,26045.594873808153,6549.146543522193,32736.1604719494,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-104_-009::a10::r1::o0,10,0.0,0.0,0.0,0.0,12562.646671931909,22115.238153969938,4512.422712316536,26993.818495438332,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-104_+047::a10::r1::o0,10,0.0,0.0,0.0,0.0,8181.81101737445,23350.066493060414,6357.735714318678,30322.258935045746,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-103_+048::a10::r1::o0,10,0.0,0.0,0.0,0.0,8069.308103223503,23208.356856970593,6295.044560576839,30170.24144968206,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-103_+079::a10::r1::o0,10,0.0,0.0,0.0,0.0,2075.03322682676,27057.48997805793,7340.96280748083,33532.3564370938,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-103_+084::a10::r1::o0,10,0.0,0.0,0.0,0.0,867.3641168321103,27830.993607646644,8188.201950404611,34203.7220200419,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-102_-042::a10::r1::o0,10,0.0,0.0,0.0,0.0,16964.352965836006,24756.647737287614,6388.119211177676,27448.756563669787,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-102_+084::a10::r1::o0,10,0.0,0.0,0.0,0.0,932.508042103026,27637.838911604267,8016.479413493238,33995.224533952525,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-101_+076::a10::r1::o0,10,0.0,0.0,0.0,0.0,2928.6527199451766,26207.456346941508,6484.99554430402,32715.744028271885,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-100_+077::a10::r1::o0,10,0.14492376011706798,0.0,0.0,0.0,2752.4171663720945,26157.847597747717,6444.28750630763,32631.591024235313,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-098_-040::a10::r1::o0,10,0.0,0.00018694303720221843,0.0,0.0,16121.715206386472,23642.897290708534,6703.982894028488,26353.429103419545,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-098_-010::a10::r1::o0,10,0.0,0.0,0.0,0.0,11956.289101130484,20709.551971598987,5618.161997850018,25488.538970496735,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-098_-009::a10::r1::o0,10,0.0,0.0,0.0,0.0,11739.696030345222,20651.54573431583,5740.781038688915,25494.38533674262,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-097_-010::a10::r1::o0,10,0.0,0.0,0.0,0.0,11834.571291347867,20466.80580759932,5839.550119716083,25238.582104378846,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-097_-009::a10::r1::o0,10,0.0,0.0,0.0,0.0,11615.708823187973,20408.109621377484,5957.614312857135,25244.486358158654,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-097_+011::a10::r1::o0,10,0.0,0.0,0.0,0.0,7650.292005336959,19865.808502784952,4250.332521824437,25874.608952465016,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-096_-029::a10::r1::o0,10,0.0,0.0,0.0,0.0,16079.541154629844,21871.318395931332,5729.4756994531945,25296.482109684435,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-096_-028::a10::r1::o0,10,0.0,0.0,0.0,0.0,15844.376212351392,21761.90172591502,5657.1042392479585,25258.52699300534,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-096_-010::a10::r1::o0,10,0.0,0.0,0.0,0.0,11716.923923546603,20224.23637786117,6063.163115673709,24988.626101256817,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-096_+011::a10::r1::o0,10,0.0,0.0,0.0,0.0,7467.007188097931,19615.808537272806,4127.939989537046,25630.856330445225,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-095_-025::a10::r1::o0,10,0.0,0.0,0.0,0.0,15054.113311118179,21219.38639279048,5750.412114760549,24910.98412021703,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-095_+023::a10::r1::o0,10,0.23625065876234294,0.0,0.0,0.0,5592.118624313254,19598.38654845371,1797.9309043442881,26226.665479894695,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-095_+038::a10::r1::o0,10,0.0,0.0,0.0,0.0,5296.76667012681,20484.80953212691,3221.243774494504,27491.503355717054,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-095_+075::a10::r1::o0,10,0.0,0.0,0.0,0.0,3736.8409570850426,24863.22760646985,5181.94268588436,31305.49343966168,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-094_-024::a10::r1::o0,10,0.0,0.0,0.0,0.0,14734.251592098628,20889.417281014383,5971.162151480016,24633.995135938487,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-094_-007::a10::r1::o0,10,0.0,0.0,0.0,0.0,10821.164670950222,19566.075905183017,6856.647708661892,24514.616957024944,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-094_-006::a10::r1::o0,10,0.0,0.0,0.0,0.0,10599.066876424218,19514.280019502698,6984.371160010214,24528.340942620664,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-094_-002::a10::r1::o0,10,0.0,0.0,0.0,0.0,9724.231276110218,19338.05362719521,7046.912955119246,24608.571043207405,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-094_-001::a10::r1::o0,10,0.0,0.0,0.0,0.0,9509.378934839642,19301.84230690057,6802.2722388231305,24634.931167680825,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-094_+020::a10::r1::o0,10,0.9976037140881727,0.0,0.0,0.0,5702.909594522728,19248.981765192722,1999.0851172043099,25749.062030293117,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-093_-007::a10::r1::o0,10,0.0,0.0,0.0,0.0,10709.894183230983,19321.902686562862,7074.617952037295,24264.93050347757,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-092_+027::a10::r1::o0,10,0.0,0.0,0.0,0.0,4557.4713736480135,19042.880152018977,925.0659097232391,25879.36368909153,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-091_-001::a10::r1::o0,10,0.0,0.0,0.0,0.0,9144.177025130402,18559.36172785374,6685.4015320312465,23889.664229603488,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-091_+027::a10::r1::o0,10,0.0,0.0,0.0,0.0,4316.659183322879,18798.56062537183,675.0663403815059,25647.84343256194,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-091_+032::a10::r1::o0,10,0.0,0.0,0.0,0.0,4148.997633310734,19104.300665861392,1421.928817703563,26135.384528579583,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-090_-019::a10::r1::o0,10,0.0,0.0,0.0,0.0,13232.654812072073,19484.35614814418,6960.326922354262,23529.688505528076,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-090_+031::a10::r1::o0,10,0.0,0.0,0.0,0.0,3903.691259543975,18795.909570012394,1087.9410781195336,25815.683990963647,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-089_-019::a10::r1::o0,10,0.0,0.0,0.0,0.0,13160.827555881042,19252.13576747644,7209.906534251299,23280.17716762743,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-089_+045::a10::r1::o0,10,0.0,0.0,0.0,0.0,4719.0728071785,19689.00826460434,4089.1376557039603,26627.782974172722,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-089_+098::a10::r1::o0,10,0.0,0.0,0.0,0.0,374.3535215310333,27774.90457177102,4400.689319452057,33558.250197499285,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-088_-022::a10::r1::o0,10,0.0,0.0,0.0,0.0,13818.783198623025,19315.717269996236,7448.238637758099,23090.442190496888,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-088_+023::a10::r1::o0,10,0.0,0.0,0.0,0.0,4031.3013742061303,17871.176094873103,651.1491719272453,24583.141311006002,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-088_+098::a10::r1::o0,10,0.0,0.0,0.0,0.0,306.7032485636025,27613.06318549077,4152.7218457805875,33371.94701253598,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-087_+054::a10::r1::o0,10,0.0,0.0,0.0,0.0,6115.468546440755,20255.258817664835,2071.4440829615246,27044.53043883584,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-087_+098::a10::r1::o0,10,0.0,0.0,0.0,0.0,239.0529755961717,27452.544381183037,3905.0135685432974,33186.481261156,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-086_+004::a10::r1::o0,10,0.0,0.0,0.0,0.0,7481.656597525679,17174.891120887067,5407.302733933574,22832.17948831943,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-086_+054::a10::r1::o0,10,0.0,0.0,0.0,0.0,5990.572320392337,20038.998085870157,1874.008598343535,26817.668014700066,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-085_-020::a10::r1::o0,10,0.0,0.0,0.0,0.0,13162.70042435367,18427.21687243231,8199.776521278829,22300.047116118218,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-085_+004::a10::r1::o0,10,0.0,0.0,0.0,0.0,7387.788168557833,16925.763856202982,5424.976588386134,22586.03170049524,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-085_+034::a10::r1::o0,10,0.0,0.0,0.0,0.0,2660.065179975271,17801.590201321178,1801.6367786645005,24812.426589358638,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-085_+041::a10::r1::o0,10,0.0,0.0,0.0,0.0,3314.641860493284,18380.30553289043,3217.666497025341,25343.68848541223,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-085_+064::a10::r1::o0,10,0.0,0.0,0.0,0.0,7175.2219890061,21207.551988684423,1484.9997763487172,27747.42064474105,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-084_-020::a10::r1::o0,10,0.0,0.0,0.0,0.0,13114.339901095438,18198.679039020273,8449.729958141002,22050.793844440923,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-084_-012::a10::r1::o0,10,0.0,0.0,0.0,0.0,11154.677115999286,17478.509821569656,8720.121442169146,21984.184422117196,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-084_-002::a10::r1::o0,10,0.0,0.0,0.0,0.0,8730.862483919673,16871.01920763816,6942.59026818661,22122.63200159511,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-084_+032::a10::r1::o0,10,0.0,0.0,0.0,0.0,2398.997633310734,17423.40298851598,1427.7993659316146,24439.53492029821,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-084_+106::a10::r1::o0,10,0.0,0.0,0.0,0.0,1961.485286441217,28571.05707857939,3258.8916844758514,34034.11063397563,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-084_+107::a10::r1::o0,10,0.0,0.0,0.0,0.0,2202.1581776596345,28773.626654328335,3342.2192821844037,34213.16736295679,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-083_-007::a10::r1::o0,10,0.0,0.0,0.0,0.0,9880.238823927317,16889.54985916508,8212.806044881796,21768.461825035098,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-083_+033::a10::r1::o0,10,0.0,0.0,0.0,0.0,2148.9976333107334,17251.150525990404,1770.8061767963861,24263.55186959707,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-083_+057::a10::r1::o0,10,0.0,0.0,0.0,0.0,6366.08686305854,19796.290374612156,822.1419111769492,26472.906793461665,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-083_+106::a10::r1::o0,10,0.0,0.0,0.0,0.0,1893.8350134737866,28424.746913602594,3021.2714353909123,33859.657082363396,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-082_-039::a10::r1::o0,10,0.0,0.0,0.0,0.0,12412.767391653137,20196.46969323444,4004.9808153052827,22435.14940585013,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-082_+089::a10::r1::o0,10,0.0,0.0,0.0,0.0,1837.5581399170503,24927.901461581645,3828.1603370312755,30759.385310906553,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-081_-022::a10::r1::o0,10,0.0,0.0,0.0,0.0,13493.0859758556,17734.263823620746,7744.196760663684,21349.15396626453,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-081_+000::a10::r1::o0,10,0.0,0.0,0.0,0.0,8063.862169199712,16049.818600648385,6569.294827171599,21441.040080658324,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-081_+057::a10::r1::o0,10,0.0,0.0,0.0,0.0,6215.147972067583,19380.144004258567,492.9225068629601,26028.852765237392,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-081_+058::a10::r1::o0,10,0.0,0.0,0.0,0.0,6456.528856287232,19521.302976006285,276.79353031746297,26145.674797839984,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-081_+066::a10::r1::o0,10,0.0,0.0,0.0,0.0,7070.881504877475,20724.661056888068,1400.7693804038518,27145.11715786826,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-081_+096::a10::r1::o0,10,0.0,0.0,0.0,0.0,219.37208482991824,26122.31275327419,2586.9535617805614,31746.439427349214,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-080_-035::a10::r1::o0,10,0.0,0.0,0.0,0.0,12373.44761046982,19201.43196872926,4605.804722560908,21683.5527385131,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-080_-022::a10::r1::o0,10,0.0,0.0,0.0,0.0,13464.493964944048,17510.959724338503,7677.395987100469,21100.516175302677,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-080_-021::a10::r1::o0,10,0.0,0.0,0.0,0.0,13215.907518861746,17399.267479396487,7919.573079286559,21075.767165040626,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-080_+018::a10::r1::o0,10,0.0,0.0,0.0,0.0,3673.846803513448,15714.71569838558,2553.091744859299,22274.50952971782,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-080_+039::a10::r1::o0,10,0.0,0.0,0.0,0.0,2045.5941594826886,17034.016776630542,1956.8802311515542,23998.477541149798,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-080_+052::a10::r1::o0,10,0.0,0.0,0.0,0.0,4944.447664923836,18494.444432438482,1705.866734197829,25247.399778273437,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-080_+062::a10::r1::o0,10,0.0,0.0,0.0,0.0,7376.284178697976,19908.09778499395,387.76649591722526,26415.100589699596,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-080_+063::a10::r1::o0,10,0.0,0.0,0.0,0.0,7621.894045595491,20061.122742062907,637.7664959172254,26541.9982956059,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-079_-035::a10::r1::o0,10,0.0,0.0,0.0,0.0,12151.49978711285,18998.600672851968,4506.4689965911075,21441.708587536126,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-079_+018::a10::r1::o0,10,0.0,0.0,0.0,0.0,3584.8819946923722,15466.314576611585,2725.604686057443,22039.151131076516,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-079_+073::a10::r1::o0,10,0.0,0.0,0.0,0.0,5731.419114726778,21509.241333421283,3137.7664959172253,27698.550651856884,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-078_-034::a10::r1::o0,10,0.0,0.0,0.0,0.0,12050.9302791205,18649.487844438736,4656.212742940701,21137.01619606127,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-078_+057::a10::r1::o0,10,0.0,0.0,0.0,0.0,6059.4610209761795,18763.602670344397,496.9985014143304,25366.675965586266,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-078_+058::a10::r1::o0,10,0.0,0.0,0.0,0.0,6306.803344175528,18909.36470180286,285.6118752943857,25486.533383397804,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-078_+087::a10::r1::o0,10,0.0,0.0,0.0,0.0,2588.1972254078287,23899.506957833542,3669.4611105928675,29676.544278992642,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-077_-022::a10::r1::o0,10,0.0,0.0,0.0,0.0,13406.322612327836,16845.548425986926,7523.422503579331,20354.80302609274,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-077_+013::a10::r1::o0,10,0.0,0.0,0.0,0.0,4687.405145789919,14874.564142861449,3994.7447627657334,21168.955428111778,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-077_+038::a10::r1::o0,10,0.0,0.0,0.0,0.0,1401.6984190508517,16244.975925991837,1323.7506526558466,23208.0345239361,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-077_+039::a10::r1::o0,10,0.0,0.0,0.0,0.0,1627.4086811073569,16340.60987513278,1542.9679500152995,23292.58342429064,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-077_+072::a10::r1::o0,10,0.0,0.0,0.0,0.0,6170.982305337297,20975.653589673035,2923.546336585009,27146.380164445134,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-076_+020::a10::r1::o0,10,0.0,0.0,0.0,0.0,2919.639067865046,14789.558709640873,2861.984136832664,21515.262853166074,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-076_+030::a10::r1::o0,10,0.0,0.0,0.0,0.0,570.4651063138784,15362.450042526161,505.1989880131853,22378.17605731974,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-076_+068::a10::r1::o0,10,0.0,0.0,0.0,0.0,7179.52065071309,20107.183418071054,2012.3322135563121,26369.03695022126,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-075_+030::a10::r1::o0,10,0.0,0.0,0.0,0.0,423.8620267319154,15121.699832493396,360.00611074758643,22136.62733451555,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-075_+033::a10::r1::o0,10,0.0,0.0,0.0,0.0,148.99763331073336,15342.41410566566,49.277392455842346,22342.784027224738,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-075_+039::a10::r1::o0,10,0.0,0.0,0.0,0.0,1499.8204499315423,15881.196432294526,1394.1156443392215,22823.550441751704,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-075_+068::a10::r1::o0,10,0.0,0.0,0.0,0.0,7288.999083093864,19923.8490137541,2111.2078403165406,26162.603096245657,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-075_+079::a10::r1::o0,10,0.0,0.0,0.0,0.0,4716.242922457762,21894.38125023014,4734.5208983910015,27812.37635894617,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-075_+080::a10::r1::o0,10,0.0,0.0,0.0,0.0,4475.463478929784,22081.784769027658,4979.786953297935,27970.938723819523,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-073_-052::a10::r1::o0,10,0.0,0.0,0.0,0.0,9365.75930550232,20737.705273834206,139.6289932074432,21547.372820438202,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-073_-027::a10::r1::o0,10,0.0,0.0,0.0,0.0,11987.839679448258,16625.6397897303,6182.236309765573,19543.381072189793,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-073_+035::a10::r1::o0,10,0.0,0.0,0.0,0.0,481.6133824429936,15039.751199073451,381.49111844855366,22018.359668774436,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-073_+046::a10::r1::o0,10,0.0,0.0,0.0,0.0,3171.7071934355454,16224.157510872179,3131.4911184485536,23031.505096949488,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-073_+049::a10::r1::o0,10,0.0,0.0,0.0,0.0,3898.7419544076665,16611.657102868696,2850.948121940439,23344.92728861682,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-072_-045::a10::r1::o0,10,0.0,0.0,0.0,0.0,9544.046004591912,19294.75001386463,1679.4572308280042,20586.474549263243,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-072_-021::a10::r1::o0,10,0.0,0.0,0.0,0.0,12805.857727750597,15629.18058096964,7679.457230828005,19085.36674802284,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-072_+045::a10::r1::o0,10,0.0,0.0,0.0,0.0,2868.058095366527,15882.944726884754,2892.022310202024,22702.10967642347,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-072_+068::a10::r1::o0,10,0.0,0.0,0.0,0.0,7566.626950091627,19382.790383936634,2535.813748465527,25547.972014238796,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-071_-045::a10::r1::o0,10,0.0,0.0,0.0,0.0,9308.35943896287,19119.079893506445,1679.4572308280042,20356.162264936007,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-071_-041::a10::r1::o0,10,0.0,0.0,0.0,0.0,9691.877232010238,18417.604127594244,2679.4572308280044,19986.196663687253,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-071_-021::a10::r1::o0,10,0.0,0.0,0.0,0.0,12630.072023618502,15411.874731329095,7679.457230828005,18836.70968336767,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-071_-020::a10::r1::o0,10,0.0,0.0,0.0,0.0,12584.03031769962,15288.939828724528,7929.457230828005,18812.304761146945,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-070_-043::a10::r1::o0,10,0.0,0.0,0.0,0.0,9258.55070568856,18587.644196193414,2193.569715773982,19933.793101337626,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-070_-020::a10::r1::o0,10,0.0,0.0,0.0,0.0,12357.203628956067,15070.875163306906,7933.347732986547,18563.356868174826,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-070_+050::a10::r1::o0,10,0.0,0.0,0.0,0.0,4034.4170532095286,16122.073176340466,3113.9894468309594,22782.621397447896,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-069_-039::a10::r1::o0,10,0.0,0.0,0.0,0.0,9477.047605261763,17710.76735964679,3218.2874873884048,19345.57391547368,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-069_+044::a10::r1::o0,10,0.0,0.0,0.0,0.0,2520.7749053555553,15108.257625775374,2813.8795882165873,21914.783199224392,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-069_+045::a10::r1::o0,10,0.0,0.0,0.0,0.0,2770.272544941528,15235.673163402804,3048.9611175294162,22016.535990682238,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-069_+050::a10::r1::o0,10,0.0,0.0,0.0,0.0,4017.7607428713923,15916.41222192349,3295.2111350160626,22559.998422628476,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-069_+051::a10::r1::o0,10,0.0,0.0,0.0,0.0,4267.258382457365,16060.77414925657,3133.3660905222887,22675.397751505883,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-068_-037::a10::r1::o0,10,0.0,0.0,0.0,0.0,9513.866796984736,17186.69779968015,3754.802707756133,18946.87297074603,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-068_+044::a10::r1::o0,10,0.0,0.0,0.0,0.0,2507.0490323124136,14892.796345942506,2911.8222166681026,21686.13413586101,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-068_+082::a10::r1::o0,10,0.0,0.0,0.0,0.0,4464.794939134773,21367.95115823129,3212.823061699221,26982.003621645745,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-068_+083::a10::r1::o0,10,0.0,0.0,0.0,0.0,4224.015495606795,21568.625940374382,3100.910171161963,27152.323174979017,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-068_+084::a10::r1::o0,10,0.0,0.0,0.0,0.0,3983.236052078819,21770.321844451984,3005.6705996241626,27323.86846986534,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-068_+092::a10::r1::o0,10,0.0,0.0,0.0,0.0,2057.000503855003,23417.455439327394,2121.0249382937577,28737.690635096104,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-068_+098::a10::r1::o0,10,0.0,0.0,0.0,0.0,612.3238426871416,24687.04009767635,693.5515663990225,29842.095589929373,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-067_+049::a10::r1::o0,10,0.0,0.0,0.0,0.0,3756.4241268404294,15363.520390613614,3836.90266883997,22001.01762755755,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-067_+067::a10::r1::o0,10,0.0,0.0,0.0,0.0,8143.756641663133,18330.465007385585,3366.949574980226,24390.206951317025,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-067_+069::a10::r1::o0,10,0.0,0.0,0.0,0.0,7662.197754607179,18697.955072612956,3636.8295762009398,24692.052645498523,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-067_+071::a10::r1::o0,10,0.0,0.0,0.0,0.0,7180.638867551224,19071.473472385867,3951.798235259524,25000.254650064424,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-066_-049::a10::r1::o0,10,0.0,0.0,0.0,0.0,7811.3592380143145,19026.415309552,1377.8666118480382,19647.535880561023,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-066_+063::a10::r1::o0,10,0.0,0.0,0.0,0.0,7257.54943635308,17437.795986906593,3254.029378480831,23601.53276331068,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-066_+069::a10::r1::o0,10,0.0,0.0,0.0,0.0,7729.467804215884,18531.040402858427,3841.7765387418735,24494.45151330438,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-066_+071::a10::r1::o0,10,0.0,0.0,0.0,0.0,7247.908917159931,18907.856433843488,4141.186653544835,24805.10882172494,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-066_+072::a10::r1::o0,10,0.0,0.0,0.0,0.0,7007.129473631954,19098.385355261562,4304.882909259329,24962.743399266335,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-065_+036::a10::r1::o0,10,0.0,0.0,0.0,0.0,539.4916880344265,13293.715827586118,2060.476684210011,20219.910666850712,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-065_+058::a10::r1::o0,10,0.0,0.0,0.0,0.0,6018.294048534643,16390.735862667403,3452.939459244751,22695.536302700206,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-065_+060::a10::r1::o0,10,0.0,0.0,0.0,0.0,6517.383476631395,16733.61283854137,3440.435214595171,22970.690820852127,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-065_+061::a10::r1::o0,10,0.0,0.0,0.0,0.0,6766.9786053221815,16907.98884803953,3443.289833494059,23111.096277484954,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-065_+062::a10::r1::o0,10,0.0,0.0,0.0,0.0,7016.602561661046,17084.243475807223,3462.489688125979,23253.34181375179,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-065_+063::a10::r1::o0,10,0.0,0.0,0.0,0.0,7266.252374623976,17262.31917778994,3499.4892203454388,23397.393869129442,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-065_+085::a10::r1::o0,10,0.0,0.0,0.0,0.0,3944.266757376959,21544.628217052436,2215.613893892388,26961.194257434996,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-064_-022::a10::r1::o0,10,0.0,0.0,0.0,0.0,11263.86722846581,14060.841514409938,7632.418998773513,17127.70584425341,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-064_+060::a10::r1::o0,10,0.0,0.0,0.0,0.0,6536.618572132481,16554.447533672494,3690.435214595171,22763.640479429665,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-064_+062::a10::r1::o0,10,0.0,0.0,0.0,0.0,7034.494385450032,16908.793855730233,3711.0042370868186,23048.83069912064,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-064_+077::a10::r1::o0,10,0.0,0.0,0.0,0.0,5937.77235520948,19768.071061286424,3324.062458231314,25400.30732091062,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-064_+087::a10::r1::o0,10,0.0,0.0,0.0,0.0,3529.9779199297113,21824.630948458118,1843.346890209733,27143.175120031403,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-064_+088::a10::r1::o0,10,0.0,0.0,0.0,0.0,3289.1984764017343,22035.330818747163,1821.0819919694038,27323.928889467752,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-064_+089::a10::r1::o0,10,0.0,0.0,0.0,0.0,3048.4190328737577,22246.844552584556,1820.6817936436275,27505.767110129633,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-064_+093::a10::r1::o0,10,0.0,0.0,0.0,0.0,2085.30125876185,23100.589723377012,2022.52054902743,28243.5437181081,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-063_+039::a10::r1::o0,10,0.0,0.0,0.0,0.0,1332.120723752216,13186.872802152486,2846.7101561611653,20040.821537677948,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-062_+035::a10::r1::o0,10,0.0,0.0,0.0,0.0,433.2081973759923,12508.572891986407,2361.0340901028035,19430.150013485792,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-062_+036::a10::r1::o0,10,0.0,0.0,0.0,0.0,683.2081973759923,12617.673480058429,2389.3719042374696,19521.457570066104,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-062_+094::a10::r1::o0,10,0.0,0.0,0.0,0.0,1979.0721327590818,23066.75969556326,1728.9797412357912,28102.122309458755,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-061_+035::a10::r1::o0,10,0.0,0.0,0.0,0.0,474.3509640452232,12283.131942182168,2111.556232874534,19197.089249190478,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-061_+036::a10::r1::o0,10,0.0,0.0,0.0,0.0,719.140935984765,12394.217142050098,2143.1952423246726,19289.500039003444,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-060_+057::a10::r1::o0,10,0.0,0.0,0.0,0.0,5854.159690364273,15316.481529355631,4720.037944643538,21515.01078677228,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-059_+094::a10::r1::o0,10,0.0,0.0,0.0,0.0,2225.7830209029676,22708.659282256576,1243.587067840071,27619.220690751314,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-059_+095::a10::r1::o0,10,0.0,0.0,0.0,0.0,1990.1941955552127,22930.318241421126,1468.7404365195973,27812.613791666972,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-058_-036::a10::r1::o0,10,0.0,0.0,0.0,0.0,7681.781087672214,15256.332832030346,5086.29373492029,16504.370693540397,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-058_+091::a10::r1::o0,10,0.0,0.0,0.0,0.0,3016.2029808621164,21928.754550745438,483.2036025231577,26882.92468415552,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-057_+096::a10::r1::o0,10,0.0,0.0,0.0,0.0,1921.9123380392266,22928.969709472785,1598.6345155568565,27696.0827999831,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-055_+004::a10::r1::o0,10,0.0,0.0,0.0,0.0,5405.530820803055,9473.351844231329,4686.794642842376,15259.949595068068,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-055_+005::a10::r1::o0,10,0.0,0.0,0.0,0.0,5192.1931776076535,9439.025029990122,4436.794642842376,15326.908575828471,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-054_-053::a10::r1::o0,10,0.0,0.0,0.0,0.0,4654.170172633388,18127.537290710512,4170.153596941848,17579.69979044156,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-053_+065::a10::r1::o0,10,0.0,0.0,0.0,0.0,7584.9157061780525,15725.026361993298,5776.807861043579,21351.149890854987,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-053_+107::a10::r1::o0,10,0.0,0.0,0.0,0.0,0.0,24997.019019716285,4301.270824082306,29351.18813236867,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-052_+003::a10::r1::o0,10,0.0,0.0,0.0,0.0,5253.623941311315,8776.809677627038,4958.177298257746,14470.805788312415,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-052_+007::a10::r1::o0,10,0.0,0.0,0.0,0.0,4381.25706899511,8642.082013380987,3963.575763786247,14759.62328632411,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-052_+103::a10::r1::o0,10,0.0,0.0,0.0,0.0,684.4962205860722,23985.199921212316,3434.324410654016,28379.436189453332,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-051_+007::a10::r1::o0,10,0.0,0.0,0.0,0.0,4252.853837536223,8392.864744985764,4000.302786897913,14522.977908925646,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-050_+017::a10::r1::o0,10,0.0,0.0,0.0,0.0,2058.2350532827563,8255.1510016819,1727.9868993255732,15296.010709003373,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-048_-024::a10::r1::o0,10,0.0,0.0,0.0,0.0,7849.554633794227,11353.671112406877,5761.918863626011,13264.519390039939,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-048_-022::a10::r1::o0,10,0.0,0.0,0.0,0.0,7794.746462577656,10988.18959801611,5391.713209659262,13171.364094517125,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-047_-037::a10::r1::o0,10,0.0,0.0,0.0,0.0,5776.411704266873,13799.317978412912,5463.723942626409,14061.029796474935,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-045_+063::a10::r1::o0,10,0.0,0.0,0.0,0.0,7281.097701434723,14228.715813251336,6755.080070517514,19539.750808496734,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-044_-022::a10::r1::o0,10,0.0,0.0,0.0,0.0,6800.772490347206,10319.77045040066,4751.962628788827,12186.73308422321,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-044_+015::a10::r1::o0,10,0.0,0.0,0.0,0.0,1718.2027270433837,6692.513110331547,1922.3105722407347,13740.242379522346,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-041_-053::a10::r1::o0,10,0.0,0.0,0.0,0.0,1680.1951735951325,16729.659309857245,1253.9785381534439,14818.405736469911,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-041_-027::a10::r1::o0,10,0.0,0.0,0.0,0.0,6192.312439215792,10884.829741254794,5489.377352379229,11755.71320588212,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-041_-026::a10::r1::o0,10,0.0,0.0,0.0,0.0,6164.908353607507,10675.169785662823,5260.803520908815,11684.518462895507,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-041_-024::a10::r1::o0,10,0.0,0.0,0.0,0.0,6110.100182390938,10261.272477913035,4809.748505814565,11557.046732246754,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-037_+004::a10::r1::o0,10,0.0,0.0,0.0,0.0,2716.151710486971,5069.728098605825,2510.1376495349405,10977.631886930958,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-036_+044::a10::r1::o0,10,0.0,0.0,0.0,0.0,4049.7093903743557,8996.959902051209,4169.201733089537,14740.099342409894,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-036_+067::a10::r1::o0,10,0.0,0.0,0.0,0.0,8931.773698956362,14140.721736975112,7123.09404105872,18753.896099319765,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-036_+085::a10::r1::o0,10,0.0,0.0,0.0,0.0,6137.913246659013,18286.952306602027,4862.037753930537,22428.687821271586,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-034_+073::a10::r1::o0,10,0.0,0.0,0.0,0.0,9082.436679650857,15306.435800106598,6504.328964216303,19649.19355197994,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-034_+074::a10::r1::o0,10,0.0,0.0,0.0,0.0,8850.018356522207,15538.47053404246,6363.508906484331,19854.11649011783,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-034_+080::a10::r1::o0,10,0.0,0.0,0.0,0.0,7479.3608106747015,16941.416834032254,5678.639588130167,21104.069459778617,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-034_+092::a10::r1::o0,10,0.0,0.0,0.0,0.0,4967.581361911399,19790.06518328534,5321.797611921492,23691.20849773485,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-033_+034::a10::r1::o0,10,0.0,0.0,0.0,0.0,3295.6429490396217,6520.368737391104,3418.337520077458,12739.162385838883,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-033_+073::a10::r1::o0,10,0.0,0.0,0.0,0.0,9176.301421243817,15214.440207557238,6710.168222089867,19506.319446085126,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-033_+074::a10::r1::o0,10,0.0,0.0,0.0,0.0,8946.32196181392,15447.856824292981,6573.759038549176,19712.727682710916,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-033_+080::a10::r1::o0,10,0.0,0.0,0.0,0.0,7593.068541104483,16858.345656409492,5913.290950552046,20971.109623782646,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-033_+084::a10::r1::o0,10,0.0,0.0,0.0,0.0,6725.575466349445,17806.801419936837,5645.183202099023,21827.001083353243,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-032_-047::a10::r1::o0,10,0.4110261279696453,0.4110261279696453,0.4110261279696453,0.0,2616.262466857646,14621.095384902392,2364.208959103908,12114.243578575744,600 Zone|Other,Upper Broad Run,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-032_+002::a10::r1::o0,10,0.0,0.0,0.0,0.0,1516.7464201302446,4095.5502435624744,1379.5591816465947,9631.423108455881,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-032_+003::a10::r1::o0,10,0.0,0.0,0.0,0.0,1472.6772615018758,3984.260301451642,1326.3050346911248,9724.318790634343,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-032_+052::a10::r1::o0,10,0.0,0.0,0.0,0.0,6171.939768936124,10332.924638293513,6231.4201554739075,15293.932387136285,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-032_+069::a10::r1::o0,10,0.0,0.0,0.0,0.0,9775.54564524157,14192.18257414271,7507.970334923888,18544.45070586543,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-031_+052::a10::r1::o0,10,0.0,0.0,0.0,0.0,6339.75707199512,10237.90683477309,6410.4259642421885,15118.202900869032,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-030_-063::a10::r1::o0,10,1.0,1.0,1.0,0.0,0.0,17708.086140785515,1336.354952086003,14379.416407691264,600 Zone,Foley,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-030_-062::a10::r1::o0,10,1.0,1.0,1.0,0.0,0.0,17515.43278597288,1161.6814127771208,14193.941361729625,600 Zone,Foley,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-030_+037::a10::r1::o0,10,0.0,0.0,0.0,0.0,3604.186229111194,6724.7213163075585,4478.996707585459,12501.549289644623,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-030_+051::a10::r1::o0,10,0.0,0.0,0.0,0.0,6337.326073913687,9898.225126229552,6429.479964868862,14764.674587724405,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-029_+001::a10::r1::o0,10,1.0,1.0,1.0,0.0,939.675018596463,3596.394556024591,834.762162228435,8841.802396182351,538 Zone,North Lower Sycolin,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-028_+000::a10::r1::o0,10,1.0,1.0,1.0,0.0,731.3148766808074,3564.570131549257,908.996507741809,8519.08519468441,538 Zone,North Lower Sycolin,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-028_+001::a10::r1::o0,10,1.0,1.0,1.0,0.0,689.675018596463,3400.1311267885853,682.9543481086207,8609.464408549311,538 Zone,North Lower Sycolin,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-028_+050::a10::r1::o0,10,0.0,0.0,0.0,0.0,6107.591376818869,9444.691570829613,6258.992222331478,14237.691649298122,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-027_+001::a10::r1::o0,10,1.0,1.0,1.0,0.0,439.67501859646296,3211.34388630522,600.8539054650889,8378.14330212958,538 Zone,North Lower Sycolin,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-026_-017::a10::r1::o0,10,1.0,1.0,1.0,0.0,2190.869187268754,6994.955411840714,2833.5810501014093,7545.839722722665,600 Zone,Mercure,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-026_+046::a10::r1::o0,10,0.0,0.0,0.0,0.0,5023.390316203598,8326.660085719546,5168.375494411062,13172.612050751217,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-026_+047::a10::r1::o0,10,0.0,0.0,0.0,0.0,5211.362407820214,8550.751886099606,5360.720649853413,13350.574616831847,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-026_+073::a10::r1::o0,10,0.0,0.0,0.0,0.0,9985.062338768827,14673.945901330706,8219.902288151345,18569.769410511246,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-025_+046::a10::r1::o0,10,0.0,0.0,0.0,0.0,4859.067291540964,8217.389008052647,5009.351986665763,12997.05348643087,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-025_+049::a10::r1::o0,10,0.0,0.0,0.0,0.0,5455.004910526119,8902.064424234823,5616.428511956708,13544.69646795899,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-025_+050::a10::r1::o0,10,0.0,0.0,0.0,0.0,5661.7953381041325,9132.570319890681,5826.189995567965,13731.49433853211,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-025_+074::a10::r1::o0,10,0.0,0.0,0.0,0.0,9911.987213150871,14855.099860864302,8335.154842528096,18663.792792707125,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-024_+046::a10::r1::o0,10,0.0,0.0,0.0,0.0,4702.299396945967,8114.35123939147,4857.994380543855,12823.965471674255,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-023_-063::a10::r1::o0,10,1.0,1.0,1.0,0.0,490.07976221294547,16654.00002359267,2382.278866412044,13277.937295057382,510 Zone|600 Zone,Foley,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-023_-031::a10::r1::o0,10,1.0,1.0,1.0,0.0,1829.045906611904,10257.615436892249,2537.7640013927207,8078.639629090889,600 Zone,Mercure|Upper Broad Run,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-023_-001::a10::r1::o0,10,1.0,1.0,1.0,0.0,139.19583658207287,2997.602066631936,506.3765748215374,7263.180202308899,538 Zone,North Lower Sycolin,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-023_+046::a10::r1::o0,10,0.0,0.0,0.0,0.0,4553.866960431931,8017.787098867324,4715.0409835418295,12653.449391697195,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-023_+047::a10::r1::o0,10,0.0,0.0,0.0,0.0,4760.415125808586,8250.272698358778,4925.122547816969,12838.610355807234,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-023_+048::a10::r1::o0,10,0.0,0.0,0.0,0.0,4970.9556472313025,8483.754430192164,5138.779305005335,13025.93759497716,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-021_-023::a10::r1::o0,10,1.0,1.0,1.0,0.0,1112.8262356303997,8211.893926352497,3825.2388576742524,6702.959322639376,600 Zone,Mercure,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-020_-032::a10::r1::o0,10,1.0,1.0,1.0,0.0,1110.9695130473508,10434.052742094347,1800.9358297812128,7617.050800194737,600 Zone,Mercure|Upper Broad Run,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-018_-029::a10::r1::o0,10,1.0,1.0,1.0,0.0,531.7702701072707,9655.345266395065,2151.4585563004725,6766.004335131199,600 Zone,Mercure,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-016_+002::a10::r1::o0,10,1.0,1.0,1.0,0.0,445.47157069607937,1916.5547427265033,273.4853820895225,6073.782653105098,538 Zone,North Lower Sycolin,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-015_-067::a10::r1::o0,10,1.0,1.0,1.0,0.0,161.65487246685697,16475.05148633199,578.6053587719798,13093.364775671782,510 Zone,Foley,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-013_-066::a10::r1::o0,10,1.0,1.0,1.0,0.0,0.0,16010.783902497782,854.7848405642033,12649.840605324232,510 Zone,Foley,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-010_+012::a10::r1::o0,10,1.0,1.0,1.0,0.0,816.012613965698,0.0,144.7396508243447,5277.29058047471,538 Zone,Russell Branch,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-009_+082::a10::r1::o0,10,0.0,0.0,0.0,0.0,11394.141881661515,16440.314513820722,11647.91106875199,19002.349689495604,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-008_+082::a10::r1::o0,10,0.0,0.0,0.0,0.0,11604.538808289066,16445.152518504816,11895.61626802789,18937.264449001665,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-007_+081::a10::r1::o0,10,0.0,0.0,0.0,0.0,11949.770031922302,16204.013446239338,12178.69699103954,18632.781368893167,Other,,unknown_request_required
+S0_spatial_base,window::Northern Virginia::-006_-071::a10::r1::o0,10,1.0,1.0,1.0,0.0,678.9960402988612,16355.061521231968,962.4734109855078,13197.602299670705,510 Zone,Foley|Lower Bull Run,unknown_request_required
+S0_spatial_base,window::Northern Virginia::+006_-070::a10::r1::o0,10,1.0,1.0,1.0,0.0,2308.547172517448,15180.205275142747,3403.9334665979013,12438.61414607744,510 Zone,Elklick,unknown_request_required
+S0_spatial_base,window::Northern Virginia::+007_-071::a10::r1::o0,10,1.0,1.0,1.0,0.0,2205.231532472041,15370.135709204642,3602.2141916285236,12676.941401171383,510 Zone,Elklick,unknown_request_required
+S0_spatial_base,window::Northern Virginia::+015_+000::a10::r1::o0,10,1.0,1.0,1.0,1.0,501.9960706754282,101.1667758332483,1123.3471011256215,42.948344316579366,510 Zone,Beaumeade Corporate Park 2,unknown_request_required
+S0_spatial_base,window::Northern Virginia::+032_-005::a10::r1::o0,10,1.0,1.0,1.0,0.0,2688.7112251715266,2939.308154903342,3038.414053387839,2724.9762309645234,510 Zone,Cabin Branch|Hughes Branch,unknown_request_required
+S1_mapped_water,window::Northern Virginia::-023_-063::a25::r1::o0,25,1.0,1.0,1.0,0.0,365.7608630471611,16526.175900477658,2252.52608972641,13149.559900238508,510 Zone|600 Zone,Foley,unknown_request_required
+S1_mapped_water,window::Northern Virginia::+006_-070::a25::r1::o0,25,1.0,1.0,1.0,0.0,2184.272632570273,15070.080004230398,3295.9908412396994,12342.02314532362,510 Zone,Elklick,unknown_request_required
+S1_mapped_water,window::Northern Virginia::-030_-063::a10::r1::o0,10,1.0,1.0,1.0,0.0,0.0,17708.086140785515,1336.354952086003,14379.416407691264,600 Zone,Foley,unknown_request_required
+S1_mapped_water,window::Northern Virginia::-030_-062::a10::r1::o0,10,1.0,1.0,1.0,0.0,0.0,17515.43278597288,1161.6814127771208,14193.941361729625,600 Zone,Foley,unknown_request_required
+S1_mapped_water,window::Northern Virginia::-029_+001::a10::r1::o0,10,1.0,1.0,1.0,0.0,939.675018596463,3596.394556024591,834.762162228435,8841.802396182351,538 Zone,North Lower Sycolin,unknown_request_required
+S1_mapped_water,window::Northern Virginia::-028_+000::a10::r1::o0,10,1.0,1.0,1.0,0.0,731.3148766808074,3564.570131549257,908.996507741809,8519.08519468441,538 Zone,North Lower Sycolin,unknown_request_required
+S1_mapped_water,window::Northern Virginia::-028_+001::a10::r1::o0,10,1.0,1.0,1.0,0.0,689.675018596463,3400.1311267885853,682.9543481086207,8609.464408549311,538 Zone,North Lower Sycolin,unknown_request_required
+S1_mapped_water,window::Northern Virginia::-027_+001::a10::r1::o0,10,1.0,1.0,1.0,0.0,439.67501859646296,3211.34388630522,600.8539054650889,8378.14330212958,538 Zone,North Lower Sycolin,unknown_request_required
+S1_mapped_water,window::Northern Virginia::-026_-017::a10::r1::o0,10,1.0,1.0,1.0,0.0,2190.869187268754,6994.955411840714,2833.5810501014093,7545.839722722665,600 Zone,Mercure,unknown_request_required
+S1_mapped_water,window::Northern Virginia::-023_-063::a10::r1::o0,10,1.0,1.0,1.0,0.0,490.07976221294547,16654.00002359267,2382.278866412044,13277.937295057382,510 Zone|600 Zone,Foley,unknown_request_required
+S1_mapped_water,window::Northern Virginia::-023_-031::a10::r1::o0,10,1.0,1.0,1.0,0.0,1829.045906611904,10257.615436892249,2537.7640013927207,8078.639629090889,600 Zone,Mercure|Upper Broad Run,unknown_request_required
+S1_mapped_water,window::Northern Virginia::-023_-001::a10::r1::o0,10,1.0,1.0,1.0,0.0,139.19583658207287,2997.602066631936,506.3765748215374,7263.180202308899,538 Zone,North Lower Sycolin,unknown_request_required
+S1_mapped_water,window::Northern Virginia::-021_-023::a10::r1::o0,10,1.0,1.0,1.0,0.0,1112.8262356303997,8211.893926352497,3825.2388576742524,6702.959322639376,600 Zone,Mercure,unknown_request_required
+S1_mapped_water,window::Northern Virginia::-020_-032::a10::r1::o0,10,1.0,1.0,1.0,0.0,1110.9695130473508,10434.052742094347,1800.9358297812128,7617.050800194737,600 Zone,Mercure|Upper Broad Run,unknown_request_required
+S1_mapped_water,window::Northern Virginia::-018_-029::a10::r1::o0,10,1.0,1.0,1.0,0.0,531.7702701072707,9655.345266395065,2151.4585563004725,6766.004335131199,600 Zone,Mercure,unknown_request_required
+S1_mapped_water,window::Northern Virginia::-016_+002::a10::r1::o0,10,1.0,1.0,1.0,0.0,445.47157069607937,1916.5547427265033,273.4853820895225,6073.782653105098,538 Zone,North Lower Sycolin,unknown_request_required
+S1_mapped_water,window::Northern Virginia::-015_-067::a10::r1::o0,10,1.0,1.0,1.0,0.0,161.65487246685697,16475.05148633199,578.6053587719798,13093.364775671782,510 Zone,Foley,unknown_request_required
+S1_mapped_water,window::Northern Virginia::-013_-066::a10::r1::o0,10,1.0,1.0,1.0,0.0,0.0,16010.783902497782,854.7848405642033,12649.840605324232,510 Zone,Foley,unknown_request_required
+S1_mapped_water,window::Northern Virginia::-010_+012::a10::r1::o0,10,1.0,1.0,1.0,0.0,816.012613965698,0.0,144.7396508243447,5277.29058047471,538 Zone,Russell Branch,unknown_request_required
+S1_mapped_water,window::Northern Virginia::-006_-071::a10::r1::o0,10,1.0,1.0,1.0,0.0,678.9960402988612,16355.061521231968,962.4734109855078,13197.602299670705,510 Zone,Foley|Lower Bull Run,unknown_request_required
+S1_mapped_water,window::Northern Virginia::+006_-070::a10::r1::o0,10,1.0,1.0,1.0,0.0,2308.547172517448,15180.205275142747,3403.9334665979013,12438.61414607744,510 Zone,Elklick,unknown_request_required
+S1_mapped_water,window::Northern Virginia::+007_-071::a10::r1::o0,10,1.0,1.0,1.0,0.0,2205.231532472041,15370.135709204642,3602.2141916285236,12676.941401171383,510 Zone,Elklick,unknown_request_required
+S1_mapped_water,window::Northern Virginia::+015_+000::a10::r1::o0,10,1.0,1.0,1.0,1.0,501.9960706754282,101.1667758332483,1123.3471011256215,42.948344316579366,510 Zone,Beaumeade Corporate Park 2,unknown_request_required
+S1_mapped_water,window::Northern Virginia::+032_-005::a10::r1::o0,10,1.0,1.0,1.0,0.0,2688.7112251715266,2939.308154903342,3038.414053387839,2724.9762309645234,510 Zone,Cabin Branch|Hughes Branch,unknown_request_required
+S2_mapped_central_water,window::Northern Virginia::-023_-063::a25::r1::o0,25,1.0,1.0,1.0,0.0,365.7608630471611,16526.175900477658,2252.52608972641,13149.559900238508,510 Zone|600 Zone,Foley,unknown_request_required
+S2_mapped_central_water,window::Northern Virginia::+006_-070::a25::r1::o0,25,1.0,1.0,1.0,0.0,2184.272632570273,15070.080004230398,3295.9908412396994,12342.02314532362,510 Zone,Elklick,unknown_request_required
+S2_mapped_central_water,window::Northern Virginia::-030_-063::a10::r1::o0,10,1.0,1.0,1.0,0.0,0.0,17708.086140785515,1336.354952086003,14379.416407691264,600 Zone,Foley,unknown_request_required
+S2_mapped_central_water,window::Northern Virginia::-030_-062::a10::r1::o0,10,1.0,1.0,1.0,0.0,0.0,17515.43278597288,1161.6814127771208,14193.941361729625,600 Zone,Foley,unknown_request_required
+S2_mapped_central_water,window::Northern Virginia::-029_+001::a10::r1::o0,10,1.0,1.0,1.0,0.0,939.675018596463,3596.394556024591,834.762162228435,8841.802396182351,538 Zone,North Lower Sycolin,unknown_request_required
+S2_mapped_central_water,window::Northern Virginia::-028_+000::a10::r1::o0,10,1.0,1.0,1.0,0.0,731.3148766808074,3564.570131549257,908.996507741809,8519.08519468441,538 Zone,North Lower Sycolin,unknown_request_required
+S2_mapped_central_water,window::Northern Virginia::-028_+001::a10::r1::o0,10,1.0,1.0,1.0,0.0,689.675018596463,3400.1311267885853,682.9543481086207,8609.464408549311,538 Zone,North Lower Sycolin,unknown_request_required
+S2_mapped_central_water,window::Northern Virginia::-027_+001::a10::r1::o0,10,1.0,1.0,1.0,0.0,439.67501859646296,3211.34388630522,600.8539054650889,8378.14330212958,538 Zone,North Lower Sycolin,unknown_request_required
+S2_mapped_central_water,window::Northern Virginia::-026_-017::a10::r1::o0,10,1.0,1.0,1.0,0.0,2190.869187268754,6994.955411840714,2833.5810501014093,7545.839722722665,600 Zone,Mercure,unknown_request_required
+S2_mapped_central_water,window::Northern Virginia::-023_-063::a10::r1::o0,10,1.0,1.0,1.0,0.0,490.07976221294547,16654.00002359267,2382.278866412044,13277.937295057382,510 Zone|600 Zone,Foley,unknown_request_required
+S2_mapped_central_water,window::Northern Virginia::-023_-031::a10::r1::o0,10,1.0,1.0,1.0,0.0,1829.045906611904,10257.615436892249,2537.7640013927207,8078.639629090889,600 Zone,Mercure|Upper Broad Run,unknown_request_required
+S2_mapped_central_water,window::Northern Virginia::-023_-001::a10::r1::o0,10,1.0,1.0,1.0,0.0,139.19583658207287,2997.602066631936,506.3765748215374,7263.180202308899,538 Zone,North Lower Sycolin,unknown_request_required
+S2_mapped_central_water,window::Northern Virginia::-021_-023::a10::r1::o0,10,1.0,1.0,1.0,0.0,1112.8262356303997,8211.893926352497,3825.2388576742524,6702.959322639376,600 Zone,Mercure,unknown_request_required
+S2_mapped_central_water,window::Northern Virginia::-020_-032::a10::r1::o0,10,1.0,1.0,1.0,0.0,1110.9695130473508,10434.052742094347,1800.9358297812128,7617.050800194737,600 Zone,Mercure|Upper Broad Run,unknown_request_required
+S2_mapped_central_water,window::Northern Virginia::-018_-029::a10::r1::o0,10,1.0,1.0,1.0,0.0,531.7702701072707,9655.345266395065,2151.4585563004725,6766.004335131199,600 Zone,Mercure,unknown_request_required
+S2_mapped_central_water,window::Northern Virginia::-016_+002::a10::r1::o0,10,1.0,1.0,1.0,0.0,445.47157069607937,1916.5547427265033,273.4853820895225,6073.782653105098,538 Zone,North Lower Sycolin,unknown_request_required
+S2_mapped_central_water,window::Northern Virginia::-015_-067::a10::r1::o0,10,1.0,1.0,1.0,0.0,161.65487246685697,16475.05148633199,578.6053587719798,13093.364775671782,510 Zone,Foley,unknown_request_required
+S2_mapped_central_water,window::Northern Virginia::-013_-066::a10::r1::o0,10,1.0,1.0,1.0,0.0,0.0,16010.783902497782,854.7848405642033,12649.840605324232,510 Zone,Foley,unknown_request_required
+S2_mapped_central_water,window::Northern Virginia::-010_+012::a10::r1::o0,10,1.0,1.0,1.0,0.0,816.012613965698,0.0,144.7396508243447,5277.29058047471,538 Zone,Russell Branch,unknown_request_required
+S2_mapped_central_water,window::Northern Virginia::-006_-071::a10::r1::o0,10,1.0,1.0,1.0,0.0,678.9960402988612,16355.061521231968,962.4734109855078,13197.602299670705,510 Zone,Foley|Lower Bull Run,unknown_request_required
+S2_mapped_central_water,window::Northern Virginia::+006_-070::a10::r1::o0,10,1.0,1.0,1.0,0.0,2308.547172517448,15180.205275142747,3403.9334665979013,12438.61414607744,510 Zone,Elklick,unknown_request_required
+S2_mapped_central_water,window::Northern Virginia::+007_-071::a10::r1::o0,10,1.0,1.0,1.0,0.0,2205.231532472041,15370.135709204642,3602.2141916285236,12676.941401171383,510 Zone,Elklick,unknown_request_required
+S2_mapped_central_water,window::Northern Virginia::+015_+000::a10::r1::o0,10,1.0,1.0,1.0,1.0,501.9960706754282,101.1667758332483,1123.3471011256215,42.948344316579366,510 Zone,Beaumeade Corporate Park 2,unknown_request_required
+S2_mapped_central_water,window::Northern Virginia::+032_-005::a10::r1::o0,10,1.0,1.0,1.0,0.0,2688.7112251715266,2939.308154903342,3038.414053387839,2724.9762309645234,510 Zone,Cabin Branch|Hughes Branch,unknown_request_required
+S3_central_water_and_reclaimed,window::Northern Virginia::+015_+000::a10::r1::o0,10,1.0,1.0,1.0,1.0,501.9960706754282,101.1667758332483,1123.3471011256215,42.948344316579366,510 Zone,Beaumeade Corporate Park 2,unknown_request_required
+S4_mapped_water_and_sewer,window::Northern Virginia::-023_-063::a25::r1::o0,25,1.0,1.0,1.0,0.0,365.7608630471611,16526.175900477658,2252.52608972641,13149.559900238508,510 Zone|600 Zone,Foley,unknown_request_required
+S4_mapped_water_and_sewer,window::Northern Virginia::+006_-070::a25::r1::o0,25,1.0,1.0,1.0,0.0,2184.272632570273,15070.080004230398,3295.9908412396994,12342.02314532362,510 Zone,Elklick,unknown_request_required
+S4_mapped_water_and_sewer,window::Northern Virginia::-030_-063::a10::r1::o0,10,1.0,1.0,1.0,0.0,0.0,17708.086140785515,1336.354952086003,14379.416407691264,600 Zone,Foley,unknown_request_required
+S4_mapped_water_and_sewer,window::Northern Virginia::-030_-062::a10::r1::o0,10,1.0,1.0,1.0,0.0,0.0,17515.43278597288,1161.6814127771208,14193.941361729625,600 Zone,Foley,unknown_request_required
+S4_mapped_water_and_sewer,window::Northern Virginia::-029_+001::a10::r1::o0,10,1.0,1.0,1.0,0.0,939.675018596463,3596.394556024591,834.762162228435,8841.802396182351,538 Zone,North Lower Sycolin,unknown_request_required
+S4_mapped_water_and_sewer,window::Northern Virginia::-028_+000::a10::r1::o0,10,1.0,1.0,1.0,0.0,731.3148766808074,3564.570131549257,908.996507741809,8519.08519468441,538 Zone,North Lower Sycolin,unknown_request_required
+S4_mapped_water_and_sewer,window::Northern Virginia::-028_+001::a10::r1::o0,10,1.0,1.0,1.0,0.0,689.675018596463,3400.1311267885853,682.9543481086207,8609.464408549311,538 Zone,North Lower Sycolin,unknown_request_required
+S4_mapped_water_and_sewer,window::Northern Virginia::-027_+001::a10::r1::o0,10,1.0,1.0,1.0,0.0,439.67501859646296,3211.34388630522,600.8539054650889,8378.14330212958,538 Zone,North Lower Sycolin,unknown_request_required
+S4_mapped_water_and_sewer,window::Northern Virginia::-026_-017::a10::r1::o0,10,1.0,1.0,1.0,0.0,2190.869187268754,6994.955411840714,2833.5810501014093,7545.839722722665,600 Zone,Mercure,unknown_request_required
+S4_mapped_water_and_sewer,window::Northern Virginia::-023_-063::a10::r1::o0,10,1.0,1.0,1.0,0.0,490.07976221294547,16654.00002359267,2382.278866412044,13277.937295057382,510 Zone|600 Zone,Foley,unknown_request_required
+S4_mapped_water_and_sewer,window::Northern Virginia::-023_-031::a10::r1::o0,10,1.0,1.0,1.0,0.0,1829.045906611904,10257.615436892249,2537.7640013927207,8078.639629090889,600 Zone,Mercure|Upper Broad Run,unknown_request_required
+S4_mapped_water_and_sewer,window::Northern Virginia::-023_-001::a10::r1::o0,10,1.0,1.0,1.0,0.0,139.19583658207287,2997.602066631936,506.3765748215374,7263.180202308899,538 Zone,North Lower Sycolin,unknown_request_required
+S4_mapped_water_and_sewer,window::Northern Virginia::-021_-023::a10::r1::o0,10,1.0,1.0,1.0,0.0,1112.8262356303997,8211.893926352497,3825.2388576742524,6702.959322639376,600 Zone,Mercure,unknown_request_required
+S4_mapped_water_and_sewer,window::Northern Virginia::-020_-032::a10::r1::o0,10,1.0,1.0,1.0,0.0,1110.9695130473508,10434.052742094347,1800.9358297812128,7617.050800194737,600 Zone,Mercure|Upper Broad Run,unknown_request_required
+S4_mapped_water_and_sewer,window::Northern Virginia::-018_-029::a10::r1::o0,10,1.0,1.0,1.0,0.0,531.7702701072707,9655.345266395065,2151.4585563004725,6766.004335131199,600 Zone,Mercure,unknown_request_required
+S4_mapped_water_and_sewer,window::Northern Virginia::-016_+002::a10::r1::o0,10,1.0,1.0,1.0,0.0,445.47157069607937,1916.5547427265033,273.4853820895225,6073.782653105098,538 Zone,North Lower Sycolin,unknown_request_required
+S4_mapped_water_and_sewer,window::Northern Virginia::-015_-067::a10::r1::o0,10,1.0,1.0,1.0,0.0,161.65487246685697,16475.05148633199,578.6053587719798,13093.364775671782,510 Zone,Foley,unknown_request_required
+S4_mapped_water_and_sewer,window::Northern Virginia::-013_-066::a10::r1::o0,10,1.0,1.0,1.0,0.0,0.0,16010.783902497782,854.7848405642033,12649.840605324232,510 Zone,Foley,unknown_request_required
+S4_mapped_water_and_sewer,window::Northern Virginia::-010_+012::a10::r1::o0,10,1.0,1.0,1.0,0.0,816.012613965698,0.0,144.7396508243447,5277.29058047471,538 Zone,Russell Branch,unknown_request_required
+S4_mapped_water_and_sewer,window::Northern Virginia::-006_-071::a10::r1::o0,10,1.0,1.0,1.0,0.0,678.9960402988612,16355.061521231968,962.4734109855078,13197.602299670705,510 Zone,Foley|Lower Bull Run,unknown_request_required
+S4_mapped_water_and_sewer,window::Northern Virginia::+006_-070::a10::r1::o0,10,1.0,1.0,1.0,0.0,2308.547172517448,15180.205275142747,3403.9334665979013,12438.61414607744,510 Zone,Elklick,unknown_request_required
+S4_mapped_water_and_sewer,window::Northern Virginia::+007_-071::a10::r1::o0,10,1.0,1.0,1.0,0.0,2205.231532472041,15370.135709204642,3602.2141916285236,12676.941401171383,510 Zone,Elklick,unknown_request_required
+S4_mapped_water_and_sewer,window::Northern Virginia::+015_+000::a10::r1::o0,10,1.0,1.0,1.0,1.0,501.9960706754282,101.1667758332483,1123.3471011256215,42.948344316579366,510 Zone,Beaumeade Corporate Park 2,unknown_request_required
+S4_mapped_water_and_sewer,window::Northern Virginia::+032_-005::a10::r1::o0,10,1.0,1.0,1.0,0.0,2688.7112251715266,2939.308154903342,3038.414053387839,2724.9762309645234,510 Zone,Cabin Branch|Hughes Branch,unknown_request_required

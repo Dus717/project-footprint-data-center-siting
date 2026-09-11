@@ -1,0 +1,209 @@
+{
+  "checks": {
+    "full_raster_reference_32_windows": true,
+    "independent_pareto": true,
+    "all_land_flags_recomputed": true,
+    "all_footprints_inside_county": true,
+    "all_footprints_25ha": true,
+    "centres_on_original_250m_lattice": true,
+    "unchanged_candidate_set": true
+  },
+  "sample_checks": [
+    {
+      "window_id": "iad11_1573750_1922500",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1573750_1922250",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1573500_1922500",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1573500_1922250",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1574000_1922500",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1574000_1922250",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1573750_1922750",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1573500_1922750",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1573750_1922000",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1574000_1922750",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1573500_1922000",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1573250_1922500",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1571750_1939750",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1569750_1940500",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1543500_1928750",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1554500_1930000",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1579000_1924500",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1557750_1959500",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1544250_1925500",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1583250_1924500",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1559500_1939000",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1551000_1941000",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1551750_1936000",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1581000_1925750",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1557000_1942000",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1550500_1952500",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1565500_1936250",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1568500_1936750",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1560750_1956000",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1566500_1942750",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1570750_1936000",
+      "mismatches": []
+    },
+    {
+      "window_id": "iad11_1553000_1933500",
+      "mismatches": []
+    }
+  ],
+  "pareto_checks": {
+    "bws": true,
+    "bwd": true,
+    "drr": true
+  },
+  "changed_land_decisions": 172,
+  "newly_retained": 148,
+  "newly_excluded": 24,
+  "sampled_cell_range": [
+    256,
+    289
+  ],
+  "project_overlap_windows": [
+    {
+      "window_id": "iad11_1573750_1922250",
+      "sampled_cells": 272,
+      "x_5070": 1573750.0,
+      "y_5070": 1922250.0,
+      "distance_to_project_centroid_m": 169.99750060123952,
+      "project_coverage_fraction": 0.5642867261592925,
+      "project_iou": 0.4060607545051942,
+      "open_water_fraction": 0.03308823529411765,
+      "wetland_fraction": 0.0,
+      "protected_overlap": false,
+      "mean_slope_percent": 2.892095901082297,
+      "dense_developed_fraction": 0.07352941176470588,
+      "building_area_ha": 0.12322623656847449,
+      "building_fraction": 0.0049290494627389795,
+      "major_road_crossing": false,
+      "max_contiguous_available_ha": 22.136243680391175,
+      "land_conversion_fraction": 0.7316176470588236,
+      "land_screen_retained": true,
+      "failure_reasons": "",
+      "bws_score": 0.102300972289526,
+      "bwd_score": 0.23830674465499,
+      "drr_score": 1.92834616556237,
+      "pareto_bws": false,
+      "pareto_bwd": false,
+      "pareto_drr": false
+    },
+    {
+      "window_id": "iad11_1573750_1922500",
+      "sampled_cells": 272,
+      "x_5070": 1573750.0,
+      "y_5070": 1922500.0,
+      "distance_to_project_centroid_m": 84.771284471248,
+      "project_coverage_fraction": 0.6705377048225115,
+      "project_iou": 0.522465760105974,
+      "open_water_fraction": 0.10661764705882353,
+      "wetland_fraction": 0.0,
+      "protected_overlap": false,
+      "mean_slope_percent": 3.371579051401247,
+      "dense_developed_fraction": 0.022058823529411766,
+      "building_area_ha": 0.10025248822300761,
+      "building_fraction": 0.004010099528920305,
+      "major_road_crossing": false,
+      "max_contiguous_available_ha": 20.87645745467786,
+      "land_conversion_fraction": 0.9338235294117647,
+      "land_screen_retained": false,
+      "failure_reasons": "open_water",
+      "bws_score": 0.102300972289526,
+      "bwd_score": 0.23830674465499,
+      "drr_score": 1.92834616556237,
+      "pareto_bws": false,
+      "pareto_bwd": false,
+      "pareto_drr": false
+    }
+  ]
+}

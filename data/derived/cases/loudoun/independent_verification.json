@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "implementation": "Shapely 2 / PROJ / rasterio independent of QGIS production implementation; GEOS kernel is shared",
+  "checks": 46625,
+  "errors": [],
+  "geometry_samples": 541,
+  "all_candidate_geometry_checked": true,
+  "all_combinations_checked": true,
+  "all_pareto_sets_checked": true,
+  "elapsed_s": 67.70961213111877,
+  "scope": {
+    "50": {
+      "county_windows": 20333,
+      "regional_retained": 8838,
+      "county_fail": 8832,
+      "spatial_pass": 6,
+      "parcel_covered_windows": 3,
+      "unique_combinations": 3,
+      "whole_county_lattice_windows": 20333,
+      "outside_original_regional_search": 0
+    },
+    "25": {
+      "county_windows": 20713,
+      "regional_retained": 8978,
+      "county_fail": 8915,
+      "spatial_pass": 63,
+      "parcel_covered_windows": 48,
+      "unique_combinations": 46,
+      "whole_county_lattice_windows": 20713,
+      "outside_original_regional_search": 0
+    },
+    "10": {
+      "county_windows": 21030,
+      "regional_retained": 9109,
+      "county_fail": 8771,
+      "spatial_pass": 338,
+      "parcel_covered_windows": 273,
+      "unique_combinations": 243,
+      "whole_county_lattice_windows": 21030,
+      "outside_original_regional_search": 0
+    }
+  }
+}

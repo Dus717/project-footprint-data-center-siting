@@ -1,0 +1,5 @@
+climate_scenario,shape_category,candidate_regions_n
+dry_bulb,aspect_or_orientation_sensitive,20
+dry_bulb,compact_only,5
+dry_bulb,shape_robust,3
+wet_bulb,aspect_or_orientation_sensitive,1
