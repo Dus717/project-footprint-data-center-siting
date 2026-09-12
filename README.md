@@ -71,3 +71,7 @@ Repository code is released under the MIT License. This license does not apply t
 ## County and retrospective case audit
 
 Run `python scripts/verify_case_results.py` for all county row decisions, staged counts, parcel links, and compact IAD11 evidence. See [case reproduction boundary](docs/case_reproducibility.md) for the code/input layout and aquatic-inventory classification sensitivity. The case records and audit scripts accompany the manuscript review corrections; cite the corresponding repository commit for a fixed version.
+
+## Corrected contiguous-US inventory and precision diagnostics
+
+The descriptive inventory extension uses a common Census 2025 boundary for both sources and keeps coordinate groups distinct from facility IDs. Run `python scripts/verify_us_inventory.py` for aggregate checks. See [inventory reproduction](docs/us_inventory_reproduction.md) for dated input hashes, full filtering rules, Figure 1 regeneration, and the one-cell land-objective diagnostic. These additions preserve all frozen regional and county results.

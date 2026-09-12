@@ -1,0 +1,355 @@
+GEOID,NAME,STATE_NAME,n
+06085,Santa Clara,California,89
+17031,Cook,Illinois,59
+48113,Dallas,Texas,58
+51107,Loudoun,Virginia,56
+06037,Los Angeles,California,48
+04013,Maricopa,Arizona,43
+13121,Fulton,Georgia,39
+48201,Harris,Texas,37
+36061,New York,New York,34
+53033,King,Washington,34
+12086,Miami-Dade,Florida,29
+39049,Franklin,Ohio,27
+51059,Fairfax,Virginia,27
+17043,DuPage,Illinois,25
+32003,Clark,Nevada,25
+25017,Middlesex,Massachusetts,24
+48453,Travis,Texas,23
+06073,San Diego,California,22
+34017,Hudson,New Jersey,21
+48085,Collin,Texas,21
+49035,Salt Lake,Utah,21
+06059,Orange,California,19
+48029,Bexar,Texas,19
+06075,San Francisco,California,17
+26125,Oakland,Michigan,17
+08031,Denver,Colorado,16
+42101,Philadelphia,Pennsylvania,16
+08005,Arapahoe,Colorado,14
+12057,Hillsborough,Florida,14
+27053,Hennepin,Minnesota,14
+37119,Mecklenburg,North Carolina,14
+41067,Washington,Oregon,14
+34023,Middlesex,New Jersey,13
+36029,Erie,New York,13
+40143,Tulsa,Oklahoma,13
+06067,Sacramento,California,12
+18097,Marion,Indiana,12
+08035,Douglas,Colorado,11
+29510,St. Louis,Missouri,11
+39035,Cuyahoga,Ohio,11
+39061,Hamilton,Ohio,11
+42003,Allegheny,Pennsylvania,11
+47037,Davidson,Tennessee,11
+06001,Alameda,California,10
+48439,Tarrant,Texas,10
+13135,Gwinnett,Georgia,9
+21111,Jefferson,Kentucky,9
+25025,Suffolk,Massachusetts,9
+36119,Westchester,New York,9
+37183,Wake,North Carolina,9
+09190,Western Connecticut,Connecticut,8
+11001,District of Columbia,District of Columbia,8
+12031,Duval,Florida,8
+13067,Cobb,Georgia,8
+20091,Johnson,Kansas,8
+29095,Jackson,Missouri,8
+31153,Sarpy,Nebraska,8
+36103,Suffolk,New York,8
+47157,Shelby,Tennessee,8
+53025,Grant,Washington,8
+55079,Milwaukee,Wisconsin,8
+16001,Ada,Idaho,7
+24510,Baltimore,Maryland,7
+34035,Somerset,New Jersey,7
+35001,Bernalillo,New Mexico,7
+40109,Oklahoma,Oklahoma,7
+48121,Denton,Texas,7
+51153,Prince William,Virginia,7
+08041,El Paso,Colorado,6
+12011,Broward,Florida,6
+12095,Orange,Florida,6
+12099,Palm Beach,Florida,6
+13089,DeKalb,Georgia,6
+13097,Douglas,Georgia,6
+18141,St. Joseph,Indiana,6
+19153,Polk,Iowa,6
+34003,Bergen,New Jersey,6
+34013,Essex,New Jersey,6
+36055,Monroe,New York,6
+37063,Durham,North Carolina,6
+41051,Multnomah,Oregon,6
+47187,Williamson,Tennessee,6
+49049,Utah,Utah,6
+04019,Pima,Arizona,5
+05119,Pulaski,Arkansas,5
+24033,Prince George's,Maryland,5
+25009,Essex,Massachusetts,5
+25027,Worcester,Massachusetts,5
+26081,Kent,Michigan,5
+31055,Douglas,Nebraska,5
+33011,Hillsborough,New Hampshire,5
+34027,Morris,New Jersey,5
+34031,Passaic,New Jersey,5
+36001,Albany,New York,5
+39017,Butler,Ohio,5
+42091,Montgomery,Pennsylvania,5
+47093,Knox,Tennessee,5
+48141,El Paso,Texas,5
+48309,McLennan,Texas,5
+50007,Chittenden,Vermont,5
+51087,Henrico,Virginia,5
+23005,Cumberland,Maine,4
+24031,Montgomery,Maryland,4
+26161,Washtenaw,Michigan,4
+27037,Dakota,Minnesota,4
+27123,Ramsey,Minnesota,4
+31109,Lancaster,Nebraska,4
+36067,Onondaga,New York,4
+36087,Rockland,New York,4
+42077,Lehigh,Pennsylvania,4
+45079,Richland,South Carolina,4
+46099,Minnehaha,South Dakota,4
+53061,Snohomish,Washington,4
+53063,Spokane,Washington,4
+55025,Dane,Wisconsin,4
+56021,Laramie,Wyoming,4
+08001,Adams,Colorado,3
+08013,Boulder,Colorado,3
+09140,Naugatuck Valley,Connecticut,3
+13215,Muscogee,Georgia,3
+18003,Allen,Indiana,3
+19049,Dallas,Iowa,3
+24003,Anne Arundel,Maryland,3
+24005,Baltimore,Maryland,3
+24021,Frederick,Maryland,3
+25021,Norfolk,Massachusetts,3
+26045,Eaton,Michigan,3
+26163,Wayne,Michigan,3
+27019,Carver,Minnesota,3
+28049,Hinds,Mississippi,3
+29165,Platte,Missouri,3
+29189,St. Louis,Missouri,3
+30111,Yellowstone,Montana,3
+32031,Washoe,Nevada,3
+34025,Monmouth,New Jersey,3
+36047,Kings,New York,3
+36059,Nassau,New York,3
+37027,Caldwell,North Carolina,3
+37035,Catawba,North Carolina,3
+39151,Stark,Ohio,3
+39165,Warren,Ohio,3
+41013,Crook,Oregon,3
+42095,Northampton,Pennsylvania,3
+44007,Providence,Rhode Island,3
+45045,Greenville,South Carolina,3
+48215,Hidalgo,Texas,3
+48339,Montgomery,Texas,3
+48479,Webb,Texas,3
+51810,Virginia Beach,Virginia,3
+55133,Waukesha,Wisconsin,3
+01073,Jefferson,Alabama,2
+01089,Madison,Alabama,2
+01097,Mobile,Alabama,2
+06013,Contra Costa,California,2
+06079,San Luis Obispo,California,2
+06083,Santa Barbara,California,2
+08059,Jefferson,Colorado,2
+08069,Larimer,Colorado,2
+09110,Capitol,Connecticut,2
+10003,New Castle,Delaware,2
+12009,Brevard,Florida,2
+12105,Polk,Florida,2
+16055,Kootenai,Idaho,2
+17089,Kane,Illinois,2
+17093,Kendall,Illinois,2
+17111,McHenry,Illinois,2
+18057,Hamilton,Indiana,2
+18163,Vanderburgh,Indiana,2
+19013,Black Hawk,Iowa,2
+19105,Jones,Iowa,2
+19113,Linn,Iowa,2
+19163,Scott,Iowa,2
+21067,Fayette,Kentucky,2
+22033,East Baton Rouge,Louisiana,2
+22071,Orleans,Louisiana,2
+22103,St. Tammany,Louisiana,2
+25023,Plymouth,Massachusetts,2
+26049,Genesee,Michigan,2
+26077,Kalamazoo,Michigan,2
+29021,Buchanan,Missouri,2
+29047,Clay,Missouri,2
+33015,Rockingham,New Hampshire,2
+34001,Atlantic,New Jersey,2
+36007,Broome,New York,2
+36063,Niagara,New York,2
+37021,Buncombe,North Carolina,2
+37045,Cleveland,North Carolina,2
+37081,Guilford,North Carolina,2
+39041,Delaware,Ohio,2
+39089,Licking,Ohio,2
+39095,Lucas,Ohio,2
+39099,Mahoning,Ohio,2
+39113,Montgomery,Ohio,2
+39153,Summit,Ohio,2
+41017,Deschutes,Oregon,2
+41059,Umatilla,Oregon,2
+42027,Centre,Pennsylvania,2
+42043,Dauphin,Pennsylvania,2
+47065,Hamilton,Tennessee,2
+48041,Brazos,Texas,2
+48491,Williamson,Texas,2
+51041,Chesterfield,Virginia,2
+51047,Culpeper,Virginia,2
+51061,Fauquier,Virginia,2
+51117,Mecklenburg,Virginia,2
+53053,Pierce,Washington,2
+53073,Whatcom,Washington,2
+01071,Jackson,Alabama,1
+01101,Montgomery,Alabama,1
+04005,Coconino,Arizona,1
+05031,Craighead,Arkansas,1
+06019,Fresno,California,1
+06065,Riverside,California,1
+06071,San Bernardino,California,1
+06081,San Mateo,California,1
+06099,Stanislaus,California,1
+06113,Yolo,California,1
+08014,Broomfield,Colorado,1
+08071,Las Animas,Colorado,1
+09120,Greater Bridgeport,Connecticut,1
+12073,Leon,Florida,1
+12097,Osceola,Florida,1
+12117,Seminole,Florida,1
+13045,Carroll,Georgia,1
+13117,Forsyth,Georgia,1
+13217,Newton,Georgia,1
+13285,Troup,Georgia,1
+17037,DeKalb,Illinois,1
+17113,McLean,Illinois,1
+18005,Bartholomew,Indiana,1
+18019,Clark,Indiana,1
+18089,Lake,Indiana,1
+18157,Tippecanoe,Indiana,1
+19059,Dickinson,Iowa,1
+19061,Dubuque,Iowa,1
+19155,Pottawattamie,Iowa,1
+20209,Wyandotte,Kansas,1
+21015,Boone,Kentucky,1
+21043,Carter,Kentucky,1
+21117,Kenton,Kentucky,1
+21185,Oldham,Kentucky,1
+22015,Bossier,Louisiana,1
+22017,Caddo,Louisiana,1
+22055,Lafayette,Louisiana,1
+22073,Ouachita,Louisiana,1
+22079,Rapides,Louisiana,1
+22083,Richland,Louisiana,1
+23019,Penobscot,Maine,1
+23023,Sagadahoc,Maine,1
+23031,York,Maine,1
+25005,Bristol,Massachusetts,1
+26025,Calhoun,Michigan,1
+26065,Ingham,Michigan,1
+27007,Beltrami,Minnesota,1
+27041,Douglas,Minnesota,1
+27137,St. Louis,Minnesota,1
+27139,Scott,Minnesota,1
+27145,Stearns,Minnesota,1
+28035,Forrest,Mississippi,1
+28105,Oktibbeha,Mississippi,1
+28121,Rankin,Mississippi,1
+29077,Greene,Missouri,1
+29139,Montgomery,Missouri,1
+30029,Flathead,Montana,1
+30031,Gallatin,Montana,1
+30049,Lewis and Clark,Montana,1
+30063,Missoula,Montana,1
+31081,Hamilton,Nebraska,1
+32029,Storey,Nevada,1
+33001,Belknap,New Hampshire,1
+33003,Carroll,New Hampshire,1
+33005,Cheshire,New Hampshire,1
+33009,Grafton,New Hampshire,1
+34007,Camden,New Jersey,1
+34011,Cumberland,New Jersey,1
+34021,Mercer,New Jersey,1
+34029,Ocean,New Jersey,1
+34039,Union,New Jersey,1
+35045,San Juan,New Mexico,1
+35061,Valencia,New Mexico,1
+36027,Dutchess,New York,1
+36065,Oneida,New York,1
+36081,Queens,New York,1
+36085,Richmond,New York,1
+36089,St. Lawrence,New York,1
+36091,Saratoga,New York,1
+36099,Seneca,New York,1
+36107,Tioga,New York,1
+36115,Washington,New York,1
+37025,Cabarrus,North Carolina,1
+37037,Chatham,North Carolina,1
+37067,Forsyth,North Carolina,1
+37161,Rutherford,North Carolina,1
+38021,Dickey,North Dakota,1
+38035,Grand Forks,North Dakota,1
+39025,Clermont,Ohio,1
+39031,Coshocton,Ohio,1
+39063,Hancock,Ohio,1
+39103,Medina,Ohio,1
+39109,Miami,Ohio,1
+39155,Trumbull,Ohio,1
+39173,Wood,Ohio,1
+40097,Mayes,Oklahoma,1
+41019,Douglas,Oregon,1
+41029,Jackson,Oregon,1
+41049,Morrow,Oregon,1
+41065,Wasco,Oregon,1
+42011,Berks,Pennsylvania,1
+42017,Bucks,Pennsylvania,1
+42029,Chester,Pennsylvania,1
+42069,Lackawanna,Pennsylvania,1
+42071,Lancaster,Pennsylvania,1
+42081,Lycoming,Pennsylvania,1
+45003,Aiken,South Carolina,1
+45015,Berkeley,South Carolina,1
+45019,Charleston,South Carolina,1
+45073,Oconee,South Carolina,1
+45091,York,South Carolina,1
+46083,Lincoln,South Dakota,1
+47125,Montgomery,Tennessee,1
+47165,Sumner,Tennessee,1
+48027,Bell,Texas,1
+48061,Cameron,Texas,1
+48097,Cooke,Texas,1
+48183,Gregg,Texas,1
+48209,Hays,Texas,1
+48277,Lamar,Texas,1
+48355,Nueces,Texas,1
+48423,Smith,Texas,1
+48441,Taylor,Texas,1
+48451,Tom Green,Texas,1
+49053,Washington,Utah,1
+50015,Lamoille,Vermont,1
+51011,Appomattox,Virginia,1
+51029,Buckingham,Virginia,1
+51033,Caroline,Virginia,1
+51085,Hanover,Virginia,1
+51119,Middlesex,Virginia,1
+51147,Prince Edward,Virginia,1
+51167,Russell,Virginia,1
+51185,Tazewell,Virginia,1
+51660,Harrisonburg,Virginia,1
+51683,Manassas,Virginia,1
+51710,Norfolk,Virginia,1
+51760,Richmond,Virginia,1
+51840,Winchester,Virginia,1
+53007,Chelan,Washington,1
+53017,Douglas,Washington,1
+53071,Walla Walla,Washington,1
+54027,Hampshire,West Virginia,1
+55027,Dodge,Wisconsin,1
+56001,Albany,Wyoming,1
+56025,Natrona,Wyoming,1
+56033,Sheridan,Wyoming,1

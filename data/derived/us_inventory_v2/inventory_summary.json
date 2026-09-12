@@ -1,0 +1,72 @@
+{
+  "datacente_n": 1870,
+  "peeringdb_n": 1341,
+  "top10_states_percent": 59.46524064171123,
+  "top10_counties_percent": 26.577540106951872,
+  "market_counts": [
+    {
+      "market": "Northern Virginia",
+      "datacente_locations": 109,
+      "peeringdb_facilities": 81
+    },
+    {
+      "market": "Dallas\u2013Fort Worth",
+      "datacente_locations": 96,
+      "peeringdb_facilities": 59
+    },
+    {
+      "market": "Chicago",
+      "datacente_locations": 87,
+      "peeringdb_facilities": 68
+    },
+    {
+      "market": "Phoenix",
+      "datacente_locations": 43,
+      "peeringdb_facilities": 26
+    },
+    {
+      "market": "Atlanta",
+      "datacente_locations": 69,
+      "peeringdb_facilities": 42
+    },
+    {
+      "market": "Silicon Valley",
+      "datacente_locations": 95,
+      "peeringdb_facilities": 57
+    },
+    {
+      "market": "Hillsboro\u2013Portland",
+      "datacente_locations": 20,
+      "peeringdb_facilities": 28
+    },
+    {
+      "market": "Columbus",
+      "datacente_locations": 31,
+      "peeringdb_facilities": 21
+    }
+  ],
+  "flow": [
+    {
+      "source": "Datacente.rs",
+      "country_label_records": 2098,
+      "valid_coordinates": 2098,
+      "after_coordinate_grouping": 1877,
+      "included_conus": 1870,
+      "outside_conus": 7
+    },
+    {
+      "source": "PeeringDB",
+      "country_label_records": 1376,
+      "valid_coordinates": 1353,
+      "after_coordinate_grouping": 1353,
+      "included_conus": 1341,
+      "outside_conus": 12
+    }
+  ],
+  "geographic_rule": "Point intersects 2025 Census 1:500,000 county/county-equivalent polygons in the contiguous 48 states and DC; identical for both sources; no snapping.",
+  "sources_sha256": {
+    "cb_2025_us_county_500k.zip": "aa976c00b181939755d0da757f4c7c2dc0103c3b3b4530fb2a91c2bb62fc777c",
+    "datacente_rs_geo_world_20260912.json": "3d8649f9bb03cafc88aa028b53940e222041ecb717df724761b3971d44542f66",
+    "peeringdb_facilities_us_20260912.json": "aad879580c330b0e5058f04d5f055c00892b2b6b502abafbddc281fa1e67fdd0"
+  }
+}

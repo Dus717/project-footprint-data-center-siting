@@ -1,0 +1,11 @@
+Dataset,Period or version,Spatial unit,Use in this study,Not interpreted as
+"ERA5-Land 2 m air temperature, 2 m dew-point temperature, and surface pressure","Hourly, 2000-2024",0.1 degree grid cell containing each study-area reference point,Calculate dry-bulb and wet-bulb exposure from air and dew-point temperatures,Equipment inlet temperature or window-scale microclimate
+WRI Aqueduct 4.0,Public version accessed in 2026,Basin polygons,Describe basin-scale water-risk context,"Actual supply, water rights, or permit outcome"
+Annual NLCD,2024,Approximately 30 m raster,Calculate land-cover shares within windows,Land ownership or confirmation of developability
+USGS 3DEP,Version available at acquisition,Raster elevation,Calculate mean slope within windows,Geotechnical bearing capacity or construction difficulty
+PAD-US,Version available at acquisition,Protected-area polygons,Exclude windows overlapping GAP status 1 or 2 lands,All planning and permitting restrictions
+Microsoft Global ML Building Footprints,3 February 2026 release,Building polygons,"Calculate exact polygon–footprint intersection area, building count, and occupied-land mask",Historical building status or land ownership
+USGS The National Map transportation data,Frozen download accessed in 2026,Road centre lines,Identify controlled-access and secondary-highway crossings and buffers,"Road access, redesign feasibility, or right-of-way disposition"
+NAIP aerial imagery,Latest historical imagery available for local context,High-resolution image tiles,Map context in Fig. 7 and project-level evidence review,Screening metric or manual relocation of test footprints
+National Wetlands Inventory,Current inventory accessed in 2026,Aquatic-inventory polygons,County aquatic constraint; contextual project-level comparison,Field wetland delineation or replacement for regional Annual NLCD
+"Project permit, planning, and environmental documents",Project-specific public records,"Project boundaries, text, maps, and permits",Project-level public-data consistency checks,New screening inputs or changes to main-analysis thresholds

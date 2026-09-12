@@ -1,0 +1,9 @@
+direction,threshold_km,numerator,denominator,percent
+Datacente.rs → PeeringDB,1,1196,1870,63.957219251336895
+Datacente.rs → PeeringDB,5,1480,1870,79.14438502673798
+Datacente.rs → PeeringDB,10,1626,1870,86.95187165775401
+Datacente.rs → PeeringDB,25,1735,1870,92.7807486631016
+PeeringDB → Datacente.rs,1,1036,1341,77.25577926920208
+PeeringDB → Datacente.rs,5,1175,1341,87.62117822520507
+PeeringDB → Datacente.rs,10,1210,1341,90.23117076808353
+PeeringDB → Datacente.rs,25,1251,1341,93.28859060402685
